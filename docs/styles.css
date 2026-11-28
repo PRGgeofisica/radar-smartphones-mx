@@ -491,6 +491,98 @@ html, body {
   line-height: 1.45;
 }
 
+.upgrade-box {
+  border-radius: 11px;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  border: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.upgrade-box.emerald {
+  background: var(--emerald-bg);
+  border-color: var(--emerald-border);
+}
+
+.upgrade-box.amber {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+}
+
+.upgrade-box.cobalt {
+  background: var(--cobalt-bg);
+  border-color: var(--cobalt-border);
+}
+
+.upgrade-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.upgrade-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--ink-secondary);
+}
+
+.upgrade-verdict {
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.upgrade-box.emerald .upgrade-verdict { color: var(--emerald); }
+.upgrade-box.amber .upgrade-verdict { color: var(--amber); }
+.upgrade-box.cobalt .upgrade-verdict { color: var(--cobalt); }
+
+.badge-bbva {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+
+.install-banner {
+  background: var(--surface);
+  border: 1px solid var(--cobalt-border);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow-sm);
+  display: none;
+}
+
+.install-banner.open {
+  display: block;
+}
+
+.install-steps {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.code-chip {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 7px;
+  background: var(--ink);
+  color: #ffffff;
+  letter-spacing: 0.04em;
+}
+
 .quick-links {
   display: flex;
   flex-wrap: wrap;

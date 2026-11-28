@@ -1,4 +1,4 @@
-const CACHE_NAME = "radar-mx-v2";
+const CACHE_NAME = "radar-mx-v3";
 const STATIC_ASSETS = [
   "./",
   "./index.html",

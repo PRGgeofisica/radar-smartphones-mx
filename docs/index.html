@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Radar MX" />
-  <meta name="description" content="Radar automático de precios reales en México con garantía nacional y calculadora Banamex para smartphones compactos — Líneas Manuel y Jael." />
+  <meta name="description" content="Radar diario de precios reales en México con garantía nacional, códigos Banamex y BBVA (Bancomer), y comparativa real de generaciones — Líneas Manuel y Jael." />
   <title>Radar Smartphones MX — Manuel &amp; Jael</title>
   <link rel="manifest" href="manifest.json" />
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
@@ -27,24 +27,42 @@
           </div>
           <div>
             <h1>Radar Compactos MX</h1>
-            <p class="brand-sub" id="updated-label">Cargando última lectura automática…</p>
+            <p class="brand-sub" id="updated-label">Cargando última lectura diaria…</p>
           </div>
         </div>
-        <button class="refresh-pill" id="btn-refresh" type="button" title="Recargar datos del radar">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
-          Actualizar
-        </button>
+        <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+          <button class="refresh-pill" id="btn-install-help" type="button">
+            📲 Poner en inicio
+          </button>
+          <button class="refresh-pill" id="btn-refresh" type="button" title="Recargar datos del radar">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            Actualizar
+          </button>
+        </div>
+      </div>
+
+      <div class="install-banner" id="install-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+          <strong>Cómo poner Radar MX como app en tu iPhone (y en el Galaxy de Jael)</strong>
+          <button type="button" class="btn-secondary" id="btn-close-install" style="padding:4px 9px; font-size:0.75rem;">Cerrar</button>
+        </div>
+        <ol class="install-steps">
+          <li><strong>Importante en iPhone:</strong> si abriste el enlace desde otra app (como WhatsApp o el chat), primero ábrelo en <strong>Safari</strong> (toca el ícono de brújula de Safari abajo a la derecha, o copia la dirección y pégala en Safari).</li>
+          <li>Ya en <strong>Safari</strong>, toca el botón <strong>Compartir</strong> abajo al centro (el cuadrito con una flecha apuntando hacia arriba <code>↑</code>).</li>
+          <li>Desliza ese menú hacia abajo y toca <strong>"Agregar a inicio"</strong> (o <em>"Agregar a pantalla de inicio"</em>) → luego <strong>"Agregar"</strong> arriba a la derecha.</li>
+          <li><strong>En Android (Galaxy S23 de Jael):</strong> abre el enlace en <strong>Chrome</strong> → menú <code>⋮</code> arriba a la derecha → <strong>"Instalar aplicación"</strong> o <strong>"Agregar a la pantalla principal"</strong>.</li>
+        </ol>
       </div>
 
       <div class="controls-bar">
         <div class="segmented" role="tablist" aria-label="Seleccionar línea">
-          <button type="button" class="active" data-line="manuel">Manuel</button>
-          <button type="button" data-line="jael">Jael</button>
+          <button type="button" class="active" data-line="manuel">Manuel (Banamex)</button>
+          <button type="button" data-line="jael">Jael (BBVA)</button>
           <button type="button" data-line="ambos">Ambos</button>
         </div>
 
-        <div class="banamex-bar" aria-label="Simular bonificación Banamex">
-          <span>Banamex:</span>
+        <div class="banamex-bar" aria-label="Simular bonificación o cupón bancario">
+          <span id="bank-bar-label">Banamex:</span>
           <div class="banamex-chips">
             <button type="button" class="active" data-cashback="0">0%</button>
             <button type="button" data-cashback="10">10%</button>
@@ -69,7 +87,7 @@
 
       <div class="section-head">
         <h3>Próximas generaciones 2027 (anti-sobrepago)</h3>
-        <span>Para comparar si vale la pena esperar o comprar el anterior</span>
+        <span>Para evaluar si traen salto real o conviene el modelo anterior</span>
       </div>
       <div class="models-grid" id="upcoming-grid"></div>
     </main>
@@ -80,7 +98,7 @@
         <div class="chip-group" id="deal-filters">
           <button type="button" class="chip active" data-filter="priced">Con precio</button>
           <button type="button" class="chip active" data-filter="mxOnly">Garantía MX</button>
-          <button type="button" class="chip" data-filter="bankOnly">Banamex / Bancos</button>
+          <button type="button" class="chip" data-filter="bankOnly">Banamex / BBVA</button>
           <button type="button" class="chip" data-filter="includeNews">Noticias 2027</button>
         </div>
         <div style="display:flex; gap:6px; flex-wrap:wrap;">
@@ -104,7 +122,7 @@
           </div>
           <div class="field">
             <label for="m-price">Precio etiqueta (MXN)</label>
-            <input id="m-price" type="number" min="4000" max="45000" step="1" placeholder="Ej. 14999" required />
+            <input id="m-price" type="number" min="7000" max="45000" step="1" placeholder="Ej. 14999" required />
           </div>
           <div class="field">
             <label for="m-store">Tienda en México</label>
@@ -119,8 +137,8 @@
             </select>
           </div>
           <div class="field">
-            <label for="m-note">Promo / Cupón / Banamex</label>
-            <input id="m-note" type="text" placeholder="Ej. 15% bonificación Banamex a 12 MSI" />
+            <label for="m-note">Promo / Cupón / Banco</label>
+            <input id="m-note" type="text" placeholder="Ej. Cupón BBVA -$2,500 o 15% Banamex" />
           </div>
           <div class="field">
             <label for="m-url">Enlace (opcional)</label>
@@ -133,50 +151,72 @@
       </form>
 
       <div class="section-head">
-        <h3>Ofertas detectadas automáticamente y manuales</h3>
+        <h3>Ofertas verificadas (filtro estricto anti-falsos precios)</h3>
         <span id="deals-count-label"></span>
       </div>
       <div class="deals-list" id="deals-list"></div>
-
-      <div class="section-head">
-        <h3>Radar de promociones Banamex en México</h3>
-        <span>Bonificaciones y campañas bancarias recientes</span>
-      </div>
-      <div class="deals-list" id="banamex-list"></div>
     </section>
 
-    <!-- VISTA 3: CALCULADORA BANAMEX DE PRECIO REAL -->
-    <section id="view-banamex" class="view">
+    <!-- VISTA 3: CÓDIGOS BANAMEX & BBVA + CALCULADORA DE PRECIO REAL -->
+    <section id="view-bancos" class="view">
+      <div class="section-head" style="margin-top:2px;">
+        <h3>Radar de códigos y cupones Banamex &amp; BBVA (Bancomer)</h3>
+        <span id="bank-codes-count"></span>
+      </div>
+
+      <div class="filter-row">
+        <div class="chip-group" id="bank-filters">
+          <button type="button" class="chip active" data-bfilter="todos">Todos</button>
+          <button type="button" class="chip" data-bfilter="banamex">Banamex (Manuel)</button>
+          <button type="button" class="chip" data-bfilter="bbva">BBVA / Bancomer (Jael)</button>
+          <button type="button" class="chip" data-bfilter="cupones">Solo Cupones</button>
+        </div>
+        <div class="quick-links">
+          <a href="https://www.promodescuentos.com/cupones" target="_blank" rel="noopener noreferrer">Cupones Hoy ↗</a>
+          <a href="https://www.promodescuentos.com/search?q=banamex+cupon" target="_blank" rel="noopener noreferrer">Banamex ↗</a>
+          <a href="https://www.promodescuentos.com/search?q=bbva+cupon" target="_blank" rel="noopener noreferrer">BBVA ↗</a>
+        </div>
+      </div>
+
+      <div class="deals-list" id="bank-codes-list" style="margin-bottom:22px;"></div>
+
       <div class="calc-layout">
         <div class="card-panel">
-          <h2>Calculadora Banamex de Precio Real</h2>
+          <h2>Calculadora Banamex / BBVA de Precio Real</h2>
           <p style="margin:0 0 14px; font-size:0.83rem; color:var(--ink-secondary);">
-            Calcula cuánto pagarías realmente combinando cupón de tienda, bonificación Banamex (con tope) y la venta opcional de tu teléfono actual.
+            Simula cuánto pagarías combinando un código bancario limitado (que suele bajar $2,000–$3,000 MXN), bonificación de tarjeta y la venta opcional de tu equipo actual.
           </p>
 
           <div class="form-grid">
+            <div class="field">
+              <label for="c-bank">Tarjeta a usar</label>
+              <select id="c-bank">
+                <option value="Banamex">Banamex (Manuel)</option>
+                <option value="BBVA">BBVA / Bancomer (Jael)</option>
+              </select>
+            </div>
             <div class="field">
               <label for="c-model">Modelo objetivo</label>
               <select id="c-model"></select>
             </div>
             <div class="field">
               <label for="c-price">Precio oferta en tienda (MXN)</label>
-              <input id="c-price" type="number" value="16999" min="1000" step="100" />
+              <input id="c-price" type="number" value="17999" min="1000" step="100" />
             </div>
             <div class="field">
-              <label for="c-coupon-pct">Cupón tienda / PayPal (%)</label>
+              <label for="c-coupon-pct">Cupón % (tienda / banco)</label>
               <input id="c-coupon-pct" type="number" value="0" min="0" max="50" step="1" />
             </div>
             <div class="field">
-              <label for="c-coupon-mxn">Cupón fijo extra ($ MXN)</label>
+              <label for="c-coupon-mxn">Código fijo ($ MXN, ej. 2500)</label>
               <input id="c-coupon-mxn" type="number" value="0" min="0" step="100" />
             </div>
             <div class="field">
-              <label for="c-bank-pct">Bonificación Banamex (%)</label>
+              <label for="c-bank-pct">Bonificación bancaria (%)</label>
               <input id="c-bank-pct" type="number" value="15" min="0" max="40" step="1" />
             </div>
             <div class="field">
-              <label for="c-bank-cap">Tope bonificación Banamex ($ MXN)</label>
+              <label for="c-bank-cap">Tope bonificación ($ MXN)</label>
               <input id="c-bank-cap" type="number" value="4000" min="0" step="250" />
             </div>
             <div class="field">
@@ -195,10 +235,12 @@
           </div>
 
           <div style="margin-top:14px; display:flex; gap:6px; flex-wrap:wrap;">
-            <button type="button" class="chip" data-preset="hotsale">Preset Hot Sale (15% Banamex · tope $4k)</button>
-            <button type="button" class="chip" data-preset="buenfin">Preset Buen Fin (20% Banamex · tope $5k)</button>
-            <button type="button" class="chip" data-preset="iphone14">Sumar venta iPhone 14 (~$6,500)</button>
-            <button type="button" class="chip" data-preset="s23">Sumar venta Galaxy S23 (~$5,000)</button>
+            <button type="button" class="chip" data-preset="flash20">Cupón relámpago 20% (tope $3k)</button>
+            <button type="button" class="chip" data-preset="code2500">Código bancario -$2,500 MXN</button>
+            <button type="button" class="chip" data-preset="hotsale">Banamex Hot Sale (15% · tope $4k)</button>
+            <button type="button" class="chip" data-preset="bbva15">BBVA 10% + código -$2,000</button>
+            <button type="button" class="chip" data-preset="iphone14">+ Venta iPhone 14 (~$6,500)</button>
+            <button type="button" class="chip" data-preset="s23">+ Venta Galaxy S23 (~$5,000)</button>
           </div>
         </div>
 
@@ -219,8 +261,8 @@
             <tr>
               <th>Equipo</th>
               <th>Tamaño y peso</th>
-              <th>Gemini AI Pro + Drive/Office</th>
-              <th>Procesador y temperatura</th>
+              <th>Mejora real vs gen. anterior</th>
+              <th>Gemini AI + Drive/Office</th>
               <th>Batería y soporte</th>
               <th>Para quién</th>
             </tr>
@@ -228,59 +270,59 @@
           <tbody>
             <tr>
               <td><strong>iPhone 14 base</strong><br><span style="color:var(--ink-muted)">Actual de Manuel</span></td>
-              <td>6.1" · 172 g<br>146.7 × 71.5 mm</td>
-              <td>Ecosistema poco orgánico con Office + Gemini</td>
-              <td>A15 Bionic (estable)</td>
+              <td>6.1" · 172 g</td>
+              <td>Referencia actual</td>
+              <td>Poco orgánico con Office + Gemini</td>
               <td>3,279 mAh</td>
               <td><span class="badge badge-neutral">Referencia</span></td>
             </tr>
             <tr>
               <td><strong>Galaxy S23 base</strong><br><span style="color:var(--ink-muted)">Actual de Jael (~3 años)</span></td>
-              <td>6.1" · 168 g<br>146.3 × 70.9 mm</td>
+              <td>6.1" · 168 g</td>
+              <td>Referencia actual</td>
               <td>Excelente con Office, OneDrive y Drive</td>
-              <td>Snapdragon 8 Gen 2 (le ha durado impecable)</td>
               <td>3,900 mAh</td>
               <td><span class="badge badge-neutral">Referencia</span></td>
             </tr>
             <tr>
               <td><strong>Google Pixel 11 Pro</strong><br><span style="color:var(--emerald)">Meta: $13k–$15k</span></td>
-              <td>6.3" · 199 g<br>152.8 × 72.0 mm</td>
-              <td><strong>10/10 Gemini nativo</strong> + Drive nativo + Office fluido</td>
-              <td>Tensor G6 (TSMC): sobrado sin gaming, estable en videollamadas</td>
+              <td>6.3" · 199 g</td>
+              <td><strong>+10–15% real</strong> vs 10 Pro (eficiencia + 256 GB base)</td>
+              <td><strong>10/10 Gemini nativo</strong> + Drive + Office fluido</td>
               <td>~4,950 mAh · 7 años (2033)</td>
-              <td><span class="badge badge-emerald">Top Manuel</span></td>
+              <td><span class="badge badge-emerald">Top Manuel · Alt Jael</span></td>
             </tr>
             <tr>
               <td><strong>Google Pixel 10 Pro</strong><br><span style="color:var(--emerald)">Meta: $11.5k–$13.5k</span></td>
-              <td>6.3" · 207 g<br>152.8 × 72.0 mm</td>
+              <td>6.3" · 207 g</td>
+              <td><strong>Salto real</strong> vs 9 Pro (TSMC 3nm + Qi2)</td>
               <td><strong>10/10 Gemini nativo</strong> + 16 GB RAM</td>
-              <td>Tensor G5 (TSMC 3nm): casi idéntico en uso diario al 11 Pro</td>
               <td>4,870 mAh · 7 años (2032)</td>
               <td><span class="badge badge-cobalt">Mejor valor Manuel</span></td>
             </tr>
             <tr>
               <td><strong>Samsung Galaxy S26</strong><br><span style="color:var(--emerald)">Meta: $12k–$14k</span></td>
-              <td><strong>6.3" · 167 g</strong><br>149.6 × 71.7 mm</td>
-              <td><strong>10/10 Office/OneDrive + 9.5/10 Gemini</strong> + Link to Windows + DeX</td>
-              <td>Snapdragon 8 Elite Gen 5 + Vapor Chamber (+29% disipación)</td>
+              <td><strong>6.3" · 167 g</strong></td>
+              <td><strong>Mejora real</strong> vs S25 (+batería/frío) · <strong>+50% vs S23</strong></td>
+              <td><strong>10/10 Office/OneDrive + 9.5/10 Gemini</strong> + DeX</td>
               <td>4,300 mAh · 7 años (2033)</td>
               <td><span class="badge badge-emerald">Top Jael · Alt Manuel</span></td>
             </tr>
             <tr>
-              <td><strong>Samsung Galaxy S25</strong><br><span style="color:var(--emerald)">Meta: $10.5k–$12k</span></td>
-              <td><strong>6.2" · 162 g</strong><br>146.9 × 70.5 mm</td>
-              <td>Mismo ecosistema Samsung + Microsoft + Gemini</td>
-              <td>Snapdragon 8 Elite (3nm): potencia de sobra por 4+ años</td>
-              <td>4,000 mAh · 7 años (2032)</td>
-              <td><span class="badge badge-cobalt">Ganga Jael (256 GB)</span></td>
+              <td><strong>Xiaomi 17 (Compacto)</strong><br><span style="color:var(--emerald)">Meta: $12.5k–$14.5k</span></td>
+              <td><strong>6.3" · 191 g</strong></td>
+              <td><strong>Salto enorme en batería (+30%)</strong> vs Xiaomi 15</td>
+              <td>Gemini + Drive + Office fluidos (HyperOS)</td>
+              <td>Silicio-carbono gigante + carga rápida</td>
+              <td><span class="badge badge-emerald">Top #2 Jael · Alt Manuel</span></td>
             </tr>
             <tr>
-              <td><strong>Xiaomi 17 (Compacto)</strong><br><span style="color:var(--emerald)">Meta: $12.5k–$14.5k</span></td>
-              <td><strong>6.3" · ~191 g</strong><br>Compacto Leica</td>
-              <td>Gemini + Drive + Office fluidos (HyperOS)</td>
-              <td>Snapdragon 8 Elite Gen 5: potencia tope para 4+ años</td>
-              <td>Silicio-carbono gigante + carga ultrarrápida</td>
-              <td><span class="badge badge-emerald">Top #2 Jael · Alt Manuel</span></td>
+              <td><strong>Samsung Galaxy S25</strong><br><span style="color:var(--emerald)">Meta: $10.5k–$12k</span></td>
+              <td><strong>6.2" · 162 g</strong></td>
+              <td><strong>+35–40% real</strong> vs S23 (12 GB RAM)</td>
+              <td>Mismo ecosistema Samsung + Microsoft + Gemini</td>
+              <td>4,000 mAh · 7 años (2032)</td>
+              <td><span class="badge badge-cobalt">Ganga Jael (256 GB)</span></td>
             </tr>
           </tbody>
         </table>
@@ -289,11 +331,11 @@
       <div class="card-panel" style="margin-top:16px;">
         <h3>Regla anti-sobrepago (Pixel 12 vs 11 Pro · Galaxy S27 vs S26)</h3>
         <p style="margin:0 0 8px; font-size:0.82rem; color:var(--ink-secondary);">
-          Cuando salga la generación nueva en 2027, marca cuántos de estos saltos REALES cumple. Si cumple menos de 2, <strong>no pagues sobreprecio</strong> y caza la generación anterior con descuento:
+          Cuando salga la generación nueva en 2027, marca cuántos saltos REALES cumple. Si cumple menos de 2, <strong>no pagues sobreprecio</strong> y caza la generación anterior con descuento + cupón bancario:
         </p>
         <div class="checklist" id="gen-checklist">
           <label class="check-item"><input type="checkbox" /> <span><strong>Batería notablemente mayor:</strong> al menos +15% de autonomía real (ej. salto a batería silicio-carbono ≥5,000 mAh en cuerpo compacto).</span></label>
-          <label class="check-item"><input type="checkbox" /> <span><strong>Diferencia de precio pequeña:</strong> cuesta menos de $3,500 MXN extra ya con Banamex frente al modelo inmediato anterior.</span></label>
+          <label class="check-item"><input type="checkbox" /> <span><strong>Diferencia de precio pequeña:</strong> cuesta menos de $3,500 MXN extra ya con Banamex/BBVA frente al modelo inmediato anterior.</span></label>
           <label class="check-item"><input type="checkbox" /> <span><strong>Almacenamiento base útil:</strong> incluye 256 GB reales de entrada y garantía oficial en México (no importado).</span></label>
           <label class="check-item"><input type="checkbox" /> <span><strong>Mejora térmica / productividad real:</strong> mejor eficiencia en videollamadas largas o funciones de IA útiles en tu flujo diario (Drive/OneDrive/Office).</span></label>
         </div>
@@ -305,14 +347,6 @@
         <span>Cuándo esperar las caídas reales de precio</span>
       </div>
       <div class="timeline-list" id="calendar-list"></div>
-
-      <div class="card-panel" style="margin-top:16px;">
-        <h3>Cómo usarlo como app en tu iPhone y recibir alertas push</h3>
-        <p style="margin:4px 0 8px; font-size:0.83rem; color:var(--ink-secondary);">
-          <strong>1. Instalar en iPhone (10 segundos):</strong> Abre esta página en <strong>Safari</strong> → toca el botón <strong>Compartir</strong> (cuadro con flecha arriba) → <strong>"Agregar a pantalla de inicio"</strong>. Se abrirá a pantalla completa con su propio ícono, igual que una app nativa.<br>
-          <strong>2. Alertas push gratis (opcional):</strong> Instala la app gratuita <strong>ntfy</strong> en tu iPhone, suscríbete a un canal privado (ej. <code>radar-manuel-jael-xxxx</code>) y agrégalo como secreto <code>NTFY_TOPIC</code> en GitHub Settings → Secrets → Actions. Cada vez que el monitor automático detecte un compacto con garantía MX abajo de tu meta, te llega notificación directa al iPhone.
-        </p>
-      </div>
     </section>
   </div>
 
@@ -327,9 +361,9 @@
         <svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
         <span>Ofertas</span>
       </button>
-      <button type="button" class="nav-btn" data-tab="banamex">
+      <button type="button" class="nav-btn" data-tab="bancos">
         <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-        <span>Banamex</span>
+        <span>Bancos</span>
       </button>
       <button type="button" class="nav-btn" data-tab="generaciones">
         <svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 9l7-6 7 6"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>

@@ -7,6 +7,7 @@
     line: "manuel", // manuel | jael | ambos
     cashbackPct: 0, // 0 | 10 | 15 | 20
     tab: "radar",
+    bankFilter: "todos", // todos | banamex | bbva | cupones
     filters: {
       priced: true,
       mxOnly: true,
@@ -28,7 +29,7 @@
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state.manualDeals));
     } catch {
-      // ignore storage quota issues
+      // ignore storage quota errors
     }
   }
 
@@ -42,7 +43,13 @@
     return "$" + Math.round(Number(n)).toLocaleString("es-MX");
   }
 
-  function applyBanamex(price, pct = state.cashbackPct, cap = DEFAULT_BANK_CAP) {
+  function activeBankName() {
+    if (state.line === "manuel") return "Banamex";
+    if (state.line === "jael") return "BBVA";
+    return "Banamex/BBVA";
+  }
+
+  function applyBankDiscount(price, pct = state.cashbackPct, cap = DEFAULT_BANK_CAP) {
     if (!price || pct <= 0) return price;
     const bonus = Math.min(Math.round((price * pct) / 100), cap);
     return Math.max(0, price - bonus);
@@ -85,6 +92,8 @@
 
   function renderProfileBanner() {
     const el = document.getElementById("profile-banner");
+    const bankLabel = document.getElementById("bank-bar-label");
+    bankLabel.textContent = `${activeBankName()}:`;
     if (!state.data) return;
     const p = state.data.profiles;
 
@@ -97,7 +106,7 @@
         </div>
         <div class="profile-meta">
           <span class="meta-tag">Actual: ${esc(m.current_phone)}</span>
-          <span class="meta-tag">Meta: ${esc(m.target_range)}</span>
+          <span class="meta-tag">TDC: Banamex · Meta ${esc(m.target_range)}</span>
         </div>
       `;
     } else if (state.line === "jael") {
@@ -109,14 +118,14 @@
         </div>
         <div class="profile-meta">
           <span class="meta-tag">Actual: ${esc(j.current_phone)}</span>
-          <span class="meta-tag">Meta: ${esc(j.target_range)}</span>
+          <span class="meta-tag">TDC: BBVA (Bancomer) · Meta ${esc(j.target_range)}</span>
         </div>
       `;
     } else {
       el.innerHTML = `
         <div>
-          <h2>Vista Familiar · Manuel &amp; Jael (Garantía Nacional MX)</h2>
-          <p>Seguimiento simultáneo de smartphones compactos (6.2"–6.3") sin versiones XL ni Ultra, con simulador de tarjeta Banamex.</p>
+          <h2>Vista Familiar · Manuel (Banamex) &amp; Jael (BBVA)</h2>
+          <p>Seguimiento diario de smartphones compactos (6.2"–6.3") con garantía nacional MX y cupones bancarios.</p>
         </div>
         <div class="profile-meta">
           <span class="meta-tag">Manuel: Pixel 11 Pro / S26 / Xiaomi 17</span>
@@ -138,7 +147,6 @@
   }
 
   function getBestModelPrice(model) {
-    // Combine automated best_mx_observed with any manual deals logged for this model
     const candidates = [];
     if (model.best_mx_observed && model.best_mx_observed.price_mxn) {
       candidates.push(model.best_mx_observed);
@@ -159,7 +167,7 @@
     activeModels.forEach((m) => {
       const obs = getBestModelPrice(m);
       if (obs && obs.price_mxn) {
-        const net = applyBanamex(obs.price_mxn);
+        const net = applyBankDiscount(obs.price_mxn);
         if (net <= m.target_price_mxn) inZoneCount += 1;
         if (!bestDeal || net < bestDeal.net) {
           bestDeal = { model: m.name, raw: obs.price_mxn, net, store: obs.store };
@@ -167,23 +175,24 @@
       }
     });
 
-    const totalPricedLive = getCombinedDeals().filter((d) => d.price_mxn && d.warranty_mx !== "importado").length;
+    const bankCodes = (state.data && state.data.bank_codes) || [];
+    const couponCount = bankCodes.filter((b) => b.is_coupon).length;
 
     el.innerHTML = `
       <div class="kpi-card">
-        <div class="kpi-label">Mejor precio detectado${state.cashbackPct ? ` (${state.cashbackPct}% Banamex)` : ""}</div>
+        <div class="kpi-label">Mejor precio verificado${state.cashbackPct ? ` (${state.cashbackPct}% ${activeBankName()})` : ""}</div>
         <div class="kpi-value" style="color:var(--emerald)">${bestDeal ? fmtMXNShort(bestDeal.net) : "En vigilancia"}</div>
-        <div class="kpi-sub">${bestDeal ? `${esc(bestDeal.model)} · ${esc(bestDeal.store)}` : "Sin registro MX aún"}</div>
+        <div class="kpi-sub">${bestDeal ? `${esc(bestDeal.model)} · ${esc(bestDeal.store)}` : "Sin lectura verificada aún"}</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">En zona objetivo ($12k–$15k)</div>
         <div class="kpi-value">${inZoneCount} / ${activeModels.length}</div>
-        <div class="kpi-sub">${inZoneCount > 0 ? "Listos para revisar garantía y comprar" : "Esperando bajada o promo Banamex"}</div>
+        <div class="kpi-sub">${inZoneCount > 0 ? "Listos para revisar garantía MX" : "Prueba simular 15%–20% bancario"}</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Ofertas MX con precio</div>
-        <div class="kpi-value">${totalPricedLive}</div>
-        <div class="kpi-sub">Automáticas (1× al día) + tus registros</div>
+        <div class="kpi-label">Códigos Banamex / BBVA hoy</div>
+        <div class="kpi-value" style="color:var(--cobalt)">${couponCount}</div>
+        <div class="kpi-sub">Cupones activos · Lectura 1× al día</div>
       </div>
     `;
   }
@@ -192,7 +201,7 @@
     const obs = getBestModelPrice(m);
     const hasPrice = Boolean(obs && obs.price_mxn);
     const rawPrice = hasPrice ? obs.price_mxn : null;
-    const netPrice = hasPrice ? applyBanamex(rawPrice) : null;
+    const netPrice = hasPrice ? applyBankDiscount(rawPrice) : null;
     const official = m.official_price_mxn;
     const target = m.target_price_mxn;
 
@@ -238,6 +247,19 @@
       .map(([k, url]) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${linkLabels[k]} ↗</a>`)
       .join("");
 
+    const up = m.real_upgrade;
+    const upgradeHtml = up
+      ? `
+        <div class="upgrade-box ${esc(up.tone || "")}">
+          <div class="upgrade-head">
+            <span class="upgrade-title">Mejora real (${esc(up.vs_model)})</span>
+            <span class="upgrade-verdict">${esc(up.verdict)}</span>
+          </div>
+          <div>${esc(up.summary)}</div>
+        </div>
+      `
+      : "";
+
     return `
       <article class="model-card">
         <div class="model-top">
@@ -256,7 +278,7 @@
 
         <div class="price-box">
           <div>
-            <div class="price-col-label">${hasPrice ? (state.cashbackPct > 0 ? `Neto (${state.cashbackPct}% Banamex)` : "Mejor visto MX") : "Precio oficial ref."}</div>
+            <div class="price-col-label">${hasPrice ? (state.cashbackPct > 0 ? `Neto (${state.cashbackPct}% ${activeBankName()})` : "Mejor visto MX") : "Precio oficial ref."}</div>
             <div class="price-main ${netPrice && netPrice <= target ? "hit" : state.cashbackPct > 0 && hasPrice ? "net" : ""}">
               ${hasPrice ? fmtMXNShort(netPrice) : fmtMXNShort(official)}
             </div>
@@ -298,9 +320,11 @@
           <div><strong>Ergonomía:</strong> ${esc(weightDeltaLabel(m.weight_g))}</div>
         </div>
 
+        ${upgradeHtml}
+
         <div class="why-box">
           <strong>Por qué encaja:</strong> ${esc(m.why_fits)}<br/>
-          <span style="color:var(--ink-muted)"><strong>Ojo:</strong> ${esc(m.watch_out)}</span>
+          <span style="color:var(--ink-muted)"><strong>Ojo garantía:</strong> ${esc(m.watch_out)}</span>
         </div>
 
         <div class="quick-links">${linksHtml}</div>
@@ -328,7 +352,6 @@
     const hist = (state.data.recent_price_history || []).map((d) => ({ ...d, kind: "oferta", isManual: false }));
     const manual = state.manualDeals.map((d) => ({ ...d, kind: "oferta", isManual: true }));
 
-    // Merge deduplicating by id+store+price
     const seen = new Set();
     const merged = [];
     for (const item of [...manual, ...live, ...hist]) {
@@ -345,7 +368,7 @@
       if (!matchesLine(d.lines)) return false;
       if (state.filters.priced && !d.price_mxn) return false;
       if (state.filters.mxOnly && (d.warranty_mx === "importado" || d.warranty_mx === "reacondicionado")) return false;
-      if (state.filters.bankOnly && !d.banamex_mention && !d.bank_promo_mention) return false;
+      if (state.filters.bankOnly && !d.banamex_mention && !d.bbva_mention && !d.bank_promo_mention) return false;
       if (!state.filters.includeNews && d.kind === "noticia") return false;
       return true;
     });
@@ -357,17 +380,18 @@
       listEl.innerHTML = `
         <div class="empty-state">
           No hay ofertas con estos filtros en este momento.<br/>
-          Prueba desactivar <strong>"Banamex / Bancos"</strong> o activar <strong>"Noticias 2027"</strong>, o registra una oferta manualmente arriba.
+          Recuerda que filtramos precios irreales y accesorios; puedes activar <strong>"Noticias 2027"</strong> o registrar una oferta manualmente arriba.
         </div>
       `;
     } else {
       listEl.innerHTML = all
         .map((d) => {
-          const net = d.price_mxn ? applyBanamex(d.price_mxn) : null;
+          const net = d.price_mxn ? applyBankDiscount(d.price_mxn) : null;
           const tagHtml = [
             `<span class="badge badge-neutral">${esc(d.model_name)}</span>`,
             warrantyBadge(d.warranty_mx),
             d.banamex_mention ? '<span class="badge badge-cobalt">Banamex</span>' : "",
+            d.bbva_mention ? '<span class="badge badge-bbva">BBVA</span>' : "",
             d.isManual ? '<span class="badge badge-amber">Manual</span>' : "",
             d.temperature ? `<span class="badge badge-neutral">🔥 ${esc(d.temperature)}</span>` : "",
           ].join("");
@@ -390,7 +414,7 @@
                     ? `<div class="deal-price">${fmtMXNShort(d.price_mxn)}</div>
                        ${
                          state.cashbackPct > 0
-                           ? `<div class="deal-price-net">~${fmtMXNShort(net)} c/ Banamex</div>`
+                           ? `<div class="deal-price-net">~${fmtMXNShort(net)} c/ ${activeBankName()}</div>`
                            : '<div class="deal-price-net" style="color:var(--ink-muted)">MXN</div>'
                        }`
                     : '<span class="badge badge-neutral">Ver nota ↗</span>'
@@ -401,27 +425,59 @@
         })
         .join("");
     }
+  }
 
-    // Banamex promos feed
-    const bList = document.getElementById("banamex-list");
-    const promos = (state.data && state.data.banamex_promos) || [];
-    bList.innerHTML = promos.length
-      ? promos
-          .slice(0, 6)
-          .map(
-            (b) => `
+  function renderBankCodes() {
+    const listEl = document.getElementById("bank-codes-list");
+    const countEl = document.getElementById("bank-codes-count");
+    const items = (state.data && state.data.bank_codes) || [];
+
+    const filtered = items.filter((b) => {
+      const banks = b.banks || [];
+      if (state.bankFilter === "banamex") return banks.includes("banamex");
+      if (state.bankFilter === "bbva") return banks.includes("bbva");
+      if (state.bankFilter === "cupones") return Boolean(b.is_coupon);
+      return true;
+    });
+
+    countEl.textContent = `${filtered.length} activos`;
+
+    if (!filtered.length) {
+      listEl.innerHTML = '<div class="empty-state">No se detectaron códigos bancarios con este filtro en la última lectura. Usa los accesos rápidos arriba para revisar en tiempo real.</div>';
+      return;
+    }
+
+    listEl.innerHTML = filtered
+      .slice(0, 14)
+      .map((b) => {
+        const banks = b.banks || [];
+        const badges = [
+          banks.includes("banamex") ? '<span class="badge badge-cobalt">Banamex (Manuel)</span>' : "",
+          banks.includes("bbva") ? '<span class="badge badge-bbva">BBVA (Jael)</span>' : "",
+          b.is_coupon ? '<span class="badge badge-emerald">Cupón / Código</span>' : '<span class="badge badge-neutral">Campaña</span>',
+          b.code ? `<span class="code-chip">${esc(b.code)}</span>` : "",
+          b.temperature ? `<span class="badge badge-neutral">🔥 ${esc(b.temperature)}</span>` : "",
+        ].join("");
+
+        return `
           <a class="deal-card" href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">
             <div class="deal-info">
-              <div class="badges"><span class="badge badge-cobalt">Promo Banamex</span></div>
+              <div class="badges">${badges}</div>
               <div class="deal-title">${esc(b.title)}</div>
-              <div class="deal-meta"><span>${esc(b.source)}</span><span>· ${esc(b.pub_date || "")}</span></div>
+              <div class="deal-meta">
+                <span><strong>${esc(b.store)}</strong></span>
+                <span>· ${esc(b.source)}</span>
+                <span>· ${esc(b.pub_date || b.date || "")}</span>
+              </div>
             </div>
-            <div class="deal-price-col"><span class="badge badge-neutral">Abrir ↗</span></div>
+            <div class="deal-price-col">
+              ${b.discount ? `<div class="deal-price" style="color:var(--cobalt)">${esc(b.discount)}</div>` : '<span class="badge badge-neutral">Abrir ↗</span>'}
+              <div class="deal-price-net" style="color:var(--ink-muted)">Ver cupón ↗</div>
+            </div>
           </a>
-        `
-          )
-          .join("")
-      : '<div class="empty-state">Sin campañas nuevas de Banamex en el último escaneo.</div>';
+        `;
+      })
+      .join("");
   }
 
   function populateModelSelects() {
@@ -435,6 +491,7 @@
 
   function renderCalculator() {
     if (!state.data) return;
+    const bank = document.getElementById("c-bank").value;
     const mid = document.getElementById("c-model").value;
     const model = state.data.models.find((m) => m.id === mid) || state.data.models[0];
 
@@ -449,36 +506,36 @@
     const afterPctCoupon = Math.round(price * (1 - couponPct / 100));
     const storePayable = Math.max(0, afterPctCoupon - couponMxn);
     const rawBonus = Math.round((storePayable * bankPct) / 100);
-    const banamexBonus = bankCap > 0 ? Math.min(rawBonus, bankCap) : rawBonus;
-    const netBeforeTrade = Math.max(0, storePayable - banamexBonus);
+    const bankBonus = bankCap > 0 ? Math.min(rawBonus, bankCap) : rawBonus;
+    const netBeforeTrade = Math.max(0, storePayable - bankBonus);
     const finalNet = Math.max(0, netBeforeTrade - tradeIn);
     const savingsVsOfficial = Math.max(0, model.official_price_mxn - netBeforeTrade);
     const savingsPct = Math.round((savingsVsOfficial / model.official_price_mxn) * 100);
     const monthlyPay = Math.round(storePayable / msi);
 
     let verdictClass = "verdict-wait";
-    let verdictText = "Esperar mejor ventana (Hot Sale / Prime Day / Buen Fin)";
+    let verdictText = "Esperar mejor ventana o código bancario (Hot Sale / Prime Day / Buen Fin)";
     if (netBeforeTrade <= model.dream_price_mxn) {
       verdictClass = "verdict-buy";
-      verdictText = "🔥 ¡PRECIO HISTÓRICO! Comprar ya (si tiene garantía oficial MX)";
+      verdictText = "🔥 ¡PRECIO HISTÓRICO! Comprar ya (confirmando garantía oficial MX)";
     } else if (netBeforeTrade <= model.target_price_mxn) {
       verdictClass = "verdict-buy";
       verdictText = "✅ ¡EN TU META! Excelente momento para comprar";
     } else if (netBeforeTrade <= model.target_price_mxn + 2000) {
       verdictClass = "verdict-good";
-      verdictText = "👍 Muy cerca de tu meta — vale si urge o si agregas cupón";
+      verdictText = "👍 Muy cerca — con un código bancario de $2,000–$3,000 queda en meta";
     } else if (netBeforeTrade >= model.official_price_mxn * 0.92) {
       verdictClass = "verdict-skip";
       verdictText = "⛔ Sobreprecio — casi a precio de lista, no compres todavía";
     }
 
     document.getElementById("calc-result").innerHTML = `
-      <div class="res-label">Costo neto real (${esc(model.name)})</div>
+      <div class="res-label">Costo neto real (${esc(model.name)} · ${esc(bank)})</div>
       <div class="res-big">${fmtMXN(finalNet)}</div>
       <div class="calc-breakdown">
         <div class="calc-row"><span>Precio etiqueta</span><strong>${fmtMXN(price)}</strong></div>
-        <div class="calc-row"><span>A pagar en tienda (tras cupones)</span><strong>${fmtMXN(storePayable)}</strong></div>
-        <div class="calc-row"><span>Bonificación Banamex (${bankPct}%${bankCap ? `, tope ${fmtMXNShort(bankCap)}` : ""})</span><strong style="color:#5eead4">− ${fmtMXN(banamexBonus)}</strong></div>
+        <div class="calc-row"><span>A pagar en tienda (tras cupón/código)</span><strong>${fmtMXN(storePayable)}</strong></div>
+        <div class="calc-row"><span>Bonificación ${esc(bank)} (${bankPct}%${bankCap ? `, tope ${fmtMXNShort(bankCap)}` : ""})</span><strong style="color:#5eead4">− ${fmtMXN(bankBonus)}</strong></div>
         <div class="calc-row"><span>Neto antes de vender equipo actual</span><strong>${fmtMXN(netBeforeTrade)}</strong></div>
         ${tradeIn > 0 ? `<div class="calc-row"><span>Venta / canje equipo actual</span><strong style="color:#5eead4">− ${fmtMXN(tradeIn)}</strong></div>` : ""}
         <div class="calc-row"><span>Mensualidad estimada (${msi} ${msi === 1 ? "pago" : "MSI"})</span><strong>${fmtMXN(monthlyPay)}/mes</strong></div>
@@ -516,7 +573,7 @@
       el.textContent = `Solo cumple ${count}/4: probable sobrepago. Conviene comprar la generación anterior en oferta ($12k–$15k).`;
     } else if (count === 2) {
       el.style.color = "var(--cobalt)";
-      el.textContent = `Cumple ${count}/4: mejora moderada. Solo cómpralo si con Banamex baja cerca de $15,000 MXN.`;
+      el.textContent = `Cumple ${count}/4: mejora moderada. Solo cómpralo si con Banamex/BBVA baja cerca de $15,000 MXN.`;
     } else {
       el.style.color = "var(--emerald)";
       el.textContent = `Cumple ${count}/4: ¡Salto generacional real! Sí justifica apuntar al modelo nuevo en Hot Sale o Buen Fin.`;
@@ -525,7 +582,7 @@
 
   function exportCSV() {
     const rows = getCombinedDeals().filter((d) => d.price_mxn);
-    const header = ["Fecha", "Modelo", "Línea", "Tienda", "Precio MXN", "Garantía MX", "Banamex", "Fuente", "Título", "URL"];
+    const header = ["Fecha", "Modelo", "Línea", "Tienda", "Precio MXN", "Garantía MX", "Banamex", "BBVA", "Fuente", "Título", "URL"];
     const lines = [
       header.join(","),
       ...rows.map((r) =>
@@ -537,6 +594,7 @@
           r.price_mxn || "",
           r.warranty_mx || "",
           r.banamex_mention ? "Sí" : "No",
+          r.bbva_mention ? "Sí" : "No",
           r.source || "",
           `"${String(r.title || "").replace(/"/g, '""')}"`,
           r.url || "",
@@ -554,6 +612,7 @@
     renderProfileBanner();
     renderRadar();
     renderDeals();
+    renderBankCodes();
     renderCalculator();
     renderCalendar();
   }
@@ -575,17 +634,30 @@
   }
 
   function bindEvents() {
+    // Ocultar botón "Poner en inicio" si ya está abierto como app instalada
+    const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    const installBtn = document.getElementById("btn-install-help");
+    const installBanner = document.getElementById("install-banner");
+    if (isStandalone && installBtn) {
+      installBtn.style.display = "none";
+    } else if (installBtn) {
+      installBtn.addEventListener("click", () => installBanner.classList.toggle("open"));
+      document.getElementById("btn-close-install").addEventListener("click", () => installBanner.classList.remove("open"));
+    }
+
     // Line selector (Manuel | Jael | Ambos)
     document.querySelectorAll(".segmented button").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".segmented button").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         state.line = btn.dataset.line;
+        if (state.line === "manuel") document.getElementById("c-bank").value = "Banamex";
+        if (state.line === "jael") document.getElementById("c-bank").value = "BBVA";
         renderAll();
       });
     });
 
-    // Banamex quick cashback bar
+    // Bank quick cashback bar
     document.querySelectorAll(".banamex-chips button").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".banamex-chips button").forEach((b) => b.classList.remove("active"));
@@ -618,6 +690,16 @@
       });
     });
 
+    // Bank code filter chips
+    document.querySelectorAll("#bank-filters .chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        document.querySelectorAll("#bank-filters .chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        state.bankFilter = chip.dataset.bfilter;
+        renderBankCodes();
+      });
+    });
+
     // Manual offer drawer
     const drawer = document.getElementById("manual-form");
     document.getElementById("btn-toggle-manual").addEventListener("click", () => drawer.classList.toggle("open"));
@@ -646,7 +728,8 @@
         price_mxn: price,
         warranty_mx: warranty,
         banamex_mention: /banamex/i.test(note),
-        bank_promo_mention: /banamex|msi|cup[oó]n|bonificaci[oó]n|paypal/i.test(note),
+        bbva_mention: /bbva|bancomer/i.test(note),
+        bank_promo_mention: /banamex|bbva|bancomer|msi|cup[oó]n|c[oó]digo|bonificaci[oó]n|paypal/i.test(note),
         source: "Registro manual",
         url: url || (model && model.links && model.links.promodescuentos) || "#",
         lines: model ? model.lines : ["manuel", "jael"],
@@ -660,7 +743,7 @@
     });
 
     // Calculator inputs
-    ["c-model", "c-price", "c-coupon-pct", "c-coupon-mxn", "c-bank-pct", "c-bank-cap", "c-tradein", "c-msi"].forEach((id) => {
+    ["c-bank", "c-model", "c-price", "c-coupon-pct", "c-coupon-mxn", "c-bank-pct", "c-bank-cap", "c-tradein", "c-msi"].forEach((id) => {
       document.getElementById(id).addEventListener("input", renderCalculator);
       document.getElementById(id).addEventListener("change", renderCalculator);
     });
@@ -669,13 +752,26 @@
     document.querySelectorAll("[data-preset]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const p = btn.dataset.preset;
-        if (p === "hotsale") {
+        if (p === "flash20") {
+          document.getElementById("c-coupon-pct").value = 0;
+          document.getElementById("c-coupon-mxn").value = 0;
+          document.getElementById("c-bank-pct").value = 20;
+          document.getElementById("c-bank-cap").value = 3000;
+          document.getElementById("c-msi").value = "12";
+        } else if (p === "code2500") {
+          document.getElementById("c-coupon-mxn").value = 2500;
+          document.getElementById("c-bank-pct").value = 0;
+        } else if (p === "hotsale") {
+          document.getElementById("c-bank").value = "Banamex";
+          document.getElementById("c-coupon-mxn").value = 0;
           document.getElementById("c-bank-pct").value = 15;
           document.getElementById("c-bank-cap").value = 4000;
           document.getElementById("c-msi").value = "12";
-        } else if (p === "buenfin") {
-          document.getElementById("c-bank-pct").value = 20;
-          document.getElementById("c-bank-cap").value = 5000;
+        } else if (p === "bbva15") {
+          document.getElementById("c-bank").value = "BBVA";
+          document.getElementById("c-coupon-mxn").value = 2000;
+          document.getElementById("c-bank-pct").value = 10;
+          document.getElementById("c-bank-cap").value = 3000;
           document.getElementById("c-msi").value = "12";
         } else if (p === "iphone14") {
           document.getElementById("c-tradein").value = 6500;
@@ -693,7 +789,6 @@
     updateChecklistVerdict();
   }
 
-  // Register Service Worker for PWA install
   if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
       navigator.serviceWorker.register("sw.js").catch(() => {});

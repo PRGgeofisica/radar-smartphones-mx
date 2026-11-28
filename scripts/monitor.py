@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Radar Smartphones MX — Monitor automático de precios y ofertas en México.
-Líneas: Manuel (compacto + Gemini AI Pro + Drive/OneDrive) y Jael (compacto + Office/Drive + durabilidad).
-Solo usa librería estándar de Python 3 para ejecución rápida y gratuita en GitHub Actions.
+Radar Smartphones MX — Monitor automático (1x al día) de precios y cupones bancarios en México.
+Líneas: Manuel (Banamex · compacto + Gemini AI Pro + Drive/OneDrive) y Jael (BBVA · compacto + Office/Drive + durabilidad).
+Solo usa librería estándar de Python 3 para ejecución 100% gratuita en GitHub Actions.
 """
 
 from __future__ import annotations
@@ -27,7 +27,7 @@ RADAR_FILE = DATA_DIR / "radar.json"
 HISTORY_FILE = DATA_DIR / "history.json"
 ALERTS_LOG_FILE = DATA_DIR / "alerts_sent.json"
 
-USER_AGENT = "RadarSmartphonesMX/1.0 (+https://github.com/PRGgeofisica/radar-smartphones-mx)"
+USER_AGENT = "RadarSmartphonesMX/2.0 (+https://github.com/PRGgeofisica/radar-smartphones-mx)"
 
 # Catálogo maestro de smartphones compactos (manos pequeñas) con garantía oficial en México
 MODELS = [
@@ -48,16 +48,22 @@ MODELS = [
         "battery": "~4,950 mAh · Carga inalámbrica Pixelsnap",
         "updates": "7 años Android (hasta 2033)",
         "official_price_mxn": 27999,
+        "min_plausible_mxn": 11500,
         "target_price_mxn": 15000,
         "dream_price_mxn": 13000,
+        "real_upgrade": {
+            "vs_model": "vs Pixel 10 Pro",
+            "verdict": "Mejora moderada (+10–15% real)",
+            "tone": "amber",
+            "summary": "Tensor G6 mejora eficiencia (~15–20% menos consumo), pantalla más brillante y ya parte en 256 GB. En Drive/Office/Gemini se siente casi igual al 10 Pro: si el 10 Pro 256 GB cuesta $3,000+ menos, el 11 Pro sería sobrepago.",
+        },
         "why_fits": "Tamaño compacto Pro (sin ser XL), integración total con Gemini AI Pro, mejores fotos automáticas y 256 GB de entrada.",
-        "watch_out": "Verificar que sea versión oficial MX (Google Store / Liverpool / Amazon MX vendido por Amazon / Coppel / Telcel) para conservar garantía nacional.",
+        "watch_out": "Verificar versión oficial MX (Google Store / Liverpool / Amazon MX vendido por Amazon / Coppel / Telcel) para garantía nacional.",
         "links": {
             "google_store": "https://store.google.com/mx/product/pixel_11_pro?hl=es-419",
-            "amazon_mx": "https://www.amazon.com.mx/s?k=Google+Pixel+11+Pro&rh=p_6%3AAVANZADA",
             "amazon_clean": "https://www.amazon.com.mx/s?k=Google+Pixel+11+Pro",
             "keepa": "https://keepa.com/#!search/11-Google%20Pixel%2011%20Pro",
-            "mercadolibre": "https://listado.mercadolibre.com.mx/google-pixel-11-pro#D[A:google%20pixel%2011%20pro]",
+            "mercadolibre": "https://listado.mercadolibre.com.mx/google-pixel-11-pro",
             "liverpool": "https://www.liverpool.com.mx/tienda?s=pixel+11+pro",
             "promodescuentos": "https://www.promodescuentos.com/search?q=pixel+11+pro",
         },
@@ -81,10 +87,17 @@ MODELS = [
         "battery": "4,870 mAh · Pixelsnap Qi2",
         "updates": "7 años Android (hasta 2032)",
         "official_price_mxn": 25999,
+        "min_plausible_mxn": 9500,
         "target_price_mxn": 13500,
         "dream_price_mxn": 11500,
-        "why_fits": "Mismo tamaño compacto 6.3\", 16 GB RAM y cámaras Pro que el 11 Pro. Cuando baja a $12k–$13.5k MXN ofrece relación calidad-precio brutal.",
-        "watch_out": "Evitar versión de 128 GB si puedes conseguir la de 256 GB por poca diferencia; revisar que no sea importado de EE. UU.",
+        "real_upgrade": {
+            "vs_model": "vs Pixel 9 Pro / iPhone 14",
+            "verdict": "Salto real (TSMC 3nm + Qi2)",
+            "tone": "emerald",
+            "summary": "Fue el gran brinco real de Google: dejó Samsung Foundry y pasó a TSMC 3nm (adiós sobrecalentamiento), sumó Pixelsnap magnético y 16 GB RAM. Sin gaming rinde prácticamente igual que el 11 Pro por mucho menos dinero.",
+        },
+        "why_fits": "Mismo tamaño compacto 6.3\", 16 GB RAM y cámaras Pro que el 11 Pro. Punto dulce anti-sobrepago cuando baja a $11.5k–$13.5k MXN.",
+        "watch_out": "Preferir versión de 256 GB y confirmar que no sea importado de EE. UU. sin garantía MX.",
         "links": {
             "google_store": "https://store.google.com/mx/product/pixel_10_pro?hl=es-419",
             "amazon_clean": "https://www.amazon.com.mx/s?k=Google+Pixel+10+Pro",
@@ -103,7 +116,7 @@ MODELS = [
         "generation": "Actual (Ago 2026)",
         "status": "activo",
         "lines": ["manuel", "jael"],
-        "priority": {"manuel": 3, "jael": 3},
+        "priority": {"manuel": 3, "jael": 4},
         "storage_base": "256 GB",
         "screen": '6.3" OLED 120Hz',
         "weight_g": 195,
@@ -113,10 +126,17 @@ MODELS = [
         "battery": "4,985 mAh · Carga 30W",
         "updates": "7 años Android (hasta 2033)",
         "official_price_mxn": 21999,
+        "min_plausible_mxn": 9500,
         "target_price_mxn": 13000,
         "dream_price_mxn": 11500,
-        "why_fits": "Ya incluye cámara triple con telefoto, 256 GB base, batería grande de 4,985 mAh y suele desplomarse primero abajo de $13,000 MXN.",
-        "watch_out": "12 GB de RAM vs 16 GB del Pro, y sin pantalla LTPO/telefoto 5x del Pro — aun así sobradísimo si no juegas.",
+        "real_upgrade": {
+            "vs_model": "vs Pixel 10 base",
+            "verdict": "Mejora leve (~10% + 256 GB base)",
+            "tone": "amber",
+            "summary": "El Pixel 10 ya había metido telefoto y chip TSMC; el Pixel 11 suma 256 GB desde el modelo base y batería de 4,985 mAh con Tensor G6 más eficiente. Gran compra cuando cae abajo de $13,000 MXN.",
+        },
+        "why_fits": "Incluye cámara triple con telefoto, 256 GB base, batería grande y suele ser el primer Pixel 11 en desplomarse con cupones bancarios.",
+        "watch_out": "12 GB de RAM vs 16 GB del Pro y telefoto más sencillo — sobradísimo para productividad, nube y fotos diarias.",
         "links": {
             "google_store": "https://store.google.com/mx/category/phones?hl=es-419",
             "amazon_clean": "https://www.amazon.com.mx/s?k=Google+Pixel+11+256GB",
@@ -145,10 +165,17 @@ MODELS = [
         "battery": "4,300 mAh · Vapor Chamber +29%",
         "updates": "7 años Android (hasta 2033)",
         "official_price_mxn": 21999,
+        "min_plausible_mxn": 10500,
         "target_price_mxn": 14000,
         "dream_price_mxn": 12000,
-        "why_fits": "El rey compacto ultraligero (167 g, igual que el S23 de Jael y más ligero que el iPhone 14). Integración nativa con Microsoft 365/OneDrive + Gemini AI y potencia para durar 4+ años.",
-        "watch_out": "Cuando salga el Galaxy S27 en febrero 2027, el S26 suele caer a su punto más bajo con garantía oficial Samsung México.",
+        "real_upgrade": {
+            "vs_model": "vs Galaxy S25 (y vs S23 de Jael)",
+            "verdict": "Mejora real en frío/batería · Salto enorme vs S23",
+            "tone": "emerald",
+            "summary": "Vs S25 sube batería (+7.5% a 4,300 mAh), disipación térmica (+29% Vapor Chamber) y Snapdragon Gen 5 (+15–20%). Vs el S23 de Jael es un salto masivo (+50% CPU, 12 GB vs 8 GB RAM, 7 años de soporte) con el mismo peso pluma (167 g).",
+        },
+        "why_fits": "El compacto más ligero (167 g, igual que el S23 de Jael y más ligero que tu iPhone 14). Integración nativa con Microsoft 365/OneDrive + Gemini AI.",
+        "watch_out": "Al salir el Galaxy S27 en feb 2027, el S26 suele desplomarse al rango de $12k–$14k MXN con garantía oficial Samsung México.",
         "links": {
             "samsung_store": "https://www.samsung.com/mx/smartphones/galaxy-s26/",
             "amazon_clean": "https://www.amazon.com.mx/s?k=Samsung+Galaxy+S26+256GB",
@@ -161,38 +188,6 @@ MODELS = [
         "exclude_patterns": [r"\bultra\b", r"\bs26\+", r"\bs26\s*plus\b", r"\bfe\b", r"\bedge\b"],
     },
     {
-        "id": "galaxy-s25",
-        "name": "Samsung Galaxy S25",
-        "brand": "Samsung",
-        "generation": "Anterior (Ene 2025)",
-        "status": "activo",
-        "lines": ["jael"],
-        "priority": {"manuel": 4, "jael": 2},
-        "storage_base": "128 / 256 GB",
-        "screen": '6.2" Dynamic AMOLED 2X 120Hz',
-        "weight_g": 162,
-        "dimensions_mm": "146.9 × 70.5 × 7.2 mm",
-        "chip": "Snapdragon 8 Elite (3nm)",
-        "ram": "12 GB",
-        "battery": "4,000 mAh",
-        "updates": "7 años Android (hasta 2032)",
-        "official_price_mxn": 19999,
-        "target_price_mxn": 12000,
-        "dream_price_mxn": 10500,
-        "why_fits": "El más compacto y ligero de todos (162 g). Ideal para Jael si aparece en remate de liquidación de 256 GB abajo de $12,000 MXN.",
-        "watch_out": "Preferir versión de 256 GB (la de 128 GB se llena rápido con archivos de oficina y WhatsApp) y verificar que sea nuevo sellado MX, no reacondicionado.",
-        "links": {
-            "samsung_store": "https://www.samsung.com/mx/smartphones/galaxy-s25/buy/",
-            "amazon_clean": "https://www.amazon.com.mx/s?k=Samsung+Galaxy+S25+256GB",
-            "keepa": "https://keepa.com/#!search/11-Samsung%20Galaxy%20S25",
-            "mercadolibre": "https://listado.mercadolibre.com.mx/samsung-galaxy-s25",
-            "liverpool": "https://www.liverpool.com.mx/tienda?s=galaxy+s25",
-            "promodescuentos": "https://www.promodescuentos.com/search?q=galaxy+s25",
-        },
-        "match_patterns": [r"\b(?:samsung\s+)?(?:galaxy\s+)?s25\b(?!\s*(?:ultra|\+|plus|fe|edge))"],
-        "exclude_patterns": [r"\bultra\b", r"\bs25\+", r"\bs25\s*plus\b", r"\bfe\b", r"\bedge\b"],
-    },
-    {
         "id": "xiaomi-17",
         "name": "Xiaomi 17 (Compacto)",
         "brand": "Xiaomi",
@@ -203,16 +198,23 @@ MODELS = [
         "storage_base": "256 / 512 GB",
         "screen": '6.3" OLED 1.5K 120Hz',
         "weight_g": 191,
-        "dimensions_mm": "Compacto 6.3\"",
+        "dimensions_mm": 'Compacto 6.3"',
         "chip": "Snapdragon 8 Elite Gen 5 (3nm)",
         "ram": "12 / 16 GB",
-        "battery": "Batería silicio-carbono de altísima duración + carga rápida",
+        "battery": "Batería silicio-carbono gigante + carga rápida",
         "updates": "Soporte oficial Xiaomi México",
         "official_price_mxn": 21999,
+        "min_plausible_mxn": 10500,
         "target_price_mxn": 14500,
         "dream_price_mxn": 12500,
-        "why_fits": "Alternativa compacta fuera de Samsung/Google: potencia Snapdragon tope, cámara Leica y batería gigantesca para aguantar jornadas pesadas de oficina y reuniones sin cargar a mediodía.",
-        "watch_out": "Confirmar que sea versión Global/MX (mi.com/mx, Walmart MX, Amazon MX, Liverpool) y no versión China importada para conservar garantía nacional.",
+        "real_upgrade": {
+            "vs_model": "vs Xiaomi 15 (y vs S23 de Jael)",
+            "verdict": "Salto enorme en batería (+30% real)",
+            "tone": "emerald",
+            "summary": "Mantiene el tamaño compacto de 6.3\" pero mete batería silicio-carbono mucho más grande que Samsung/Google + Snapdragon 8 Elite Gen 5 (+20% CPU) y cámara Leica. Ideal si Jael pasa jornadas maratónicas sin cargador.",
+        },
+        "why_fits": "Mejor alternativa fuera de Samsung/Google: potencia Snapdragon tope, cámara Leica y autonomía brutal para aguantar 4+ años de trabajo administrativo.",
+        "watch_out": "Confirmar que sea versión Global/MX (mi.com/mx, Walmart MX, Amazon MX, Liverpool) y NO versión China importada.",
         "links": {
             "xiaomi_store": "https://www.mi.com/mx/product/xiaomi-17/",
             "amazon_clean": "https://www.amazon.com.mx/s?k=Xiaomi+17+5G",
@@ -223,6 +225,45 @@ MODELS = [
         },
         "match_patterns": [r"\bxiaomi\s*17\b(?!\s*(?:ultra|pro\s*max|t))"],
         "exclude_patterns": [r"\bultra\b", r"\bpro\s*max\b", r"\bredmi\b", r"\bpoco\b"],
+    },
+    {
+        "id": "galaxy-s25",
+        "name": "Samsung Galaxy S25",
+        "brand": "Samsung",
+        "generation": "Anterior (Ene 2025)",
+        "status": "activo",
+        "lines": ["jael"],
+        "priority": {"manuel": 4, "jael": 3},
+        "storage_base": "128 / 256 GB",
+        "screen": '6.2" Dynamic AMOLED 2X 120Hz',
+        "weight_g": 162,
+        "dimensions_mm": "146.9 × 70.5 × 7.2 mm",
+        "chip": "Snapdragon 8 Elite (3nm)",
+        "ram": "12 GB",
+        "battery": "4,000 mAh",
+        "updates": "7 años Android (hasta 2032)",
+        "official_price_mxn": 19999,
+        "min_plausible_mxn": 8500,
+        "target_price_mxn": 12000,
+        "dream_price_mxn": 10500,
+        "real_upgrade": {
+            "vs_model": "vs Galaxy S23 de Jael",
+            "verdict": "Salto grande vs S23 (+35–40% real)",
+            "tone": "emerald",
+            "summary": "Pasa de 8 GB a 12 GB de RAM y a Snapdragon 8 Elite (3nm) en solo 162 g. Frente al S26 pierde 300 mAh de batería y cámara de vapor más grande, pero en liquidación de 256 GB ≤$12,000 MXN es una ganga real.",
+        },
+        "why_fits": "El más compacto y ligero de todos (162 g). Ideal para Jael si aparece nuevo sellado MX de 256 GB en liquidación.",
+        "watch_out": "Evitar 128 GB si manejan muchos archivos de oficina/WhatsApp y descartar reacondicionados.",
+        "links": {
+            "samsung_store": "https://www.samsung.com/mx/smartphones/galaxy-s25/buy/",
+            "amazon_clean": "https://www.amazon.com.mx/s?k=Samsung+Galaxy+S25+256GB",
+            "keepa": "https://keepa.com/#!search/11-Samsung%20Galaxy%20S25",
+            "mercadolibre": "https://listado.mercadolibre.com.mx/samsung-galaxy-s25",
+            "liverpool": "https://www.liverpool.com.mx/tienda?s=galaxy+s25",
+            "promodescuentos": "https://www.promodescuentos.com/search?q=galaxy+s25",
+        },
+        "match_patterns": [r"\b(?:samsung\s+)?(?:galaxy\s+)?s25\b(?!\s*(?:ultra|\+|plus|fe|edge))"],
+        "exclude_patterns": [r"\bultra\b", r"\bs25\+", r"\bs25\s*plus\b", r"\bfe\b", r"\bedge\b"],
     },
     {
         "id": "galaxy-s27",
@@ -238,13 +279,20 @@ MODELS = [
         "dimensions_mm": "Compacto (~150 mm)",
         "chip": "Snapdragon 8 Elite Gen 6 (esperado)",
         "ram": "12 GB",
-        "battery": "Por confirmar (vigilar salto a silicio-carbono)",
+        "battery": "Por confirmar (vigilar salto ≥4,800 mAh)",
         "updates": "7 años Android (hasta 2034)",
         "official_price_mxn": 22999,
+        "min_plausible_mxn": 12000,
         "target_price_mxn": 15000,
         "dream_price_mxn": 13500,
+        "real_upgrade": {
+            "vs_model": "vs Galaxy S26",
+            "verdict": "Por evaluar en Feb 2027 (regla anti-sobrepago)",
+            "tone": "cobalt",
+            "summary": "Si solo sube ~10% el chip y mantiene 4,300 mAh, será prácticamente el mismo teléfono: conviene cazar el S26 desplomado. Solo justifica el sobreprecio si brinca a batería silicio-carbono (≥4,800 mAh).",
+        },
         "why_fits": "Su salida en feb 2027 tiene doble beneficio: o trae salto real de batería, o desploma el precio del S26 al rango de $12k–$14k MXN.",
-        "watch_out": "Evaluar si trae batería significativamente mayor (≥4,800 mAh) antes de pagar sobreprecio sobre el S26.",
+        "watch_out": "Evaluar specs reales en febrero 2027 antes de pagar precio de lanzamiento.",
         "links": {
             "samsung_store": "https://www.samsung.com/mx/smartphones/",
             "promodescuentos": "https://www.promodescuentos.com/search?q=galaxy+s27",
@@ -266,13 +314,20 @@ MODELS = [
         "dimensions_mm": "Compacto (~153 mm)",
         "chip": "Google Tensor G7 (esperado)",
         "ram": "16 GB",
-        "battery": "Por confirmar (vigilar batería + carga rápida)",
+        "battery": "Por confirmar (vigilar silicio-carbono + carga rápida)",
         "updates": "7 años Android (hasta 2034)",
         "official_price_mxn": 27999,
+        "min_plausible_mxn": 13000,
         "target_price_mxn": 15000,
         "dream_price_mxn": 13500,
-        "why_fits": "Al lanzarse en agosto 2027 compararemos mejoras reales vs Pixel 11 Pro; si el cambio es menor, el Pixel 11 Pro será la compra maestra en Buen Fin 2027.",
-        "watch_out": "No comprar de lanzamiento a precio lleno salvo cupón extremo + canje + Banamex.",
+        "real_upgrade": {
+            "vs_model": "vs Pixel 11 Pro",
+            "verdict": "Por evaluar en Ago 2027 (regla anti-sobrepago)",
+            "tone": "cobalt",
+            "summary": "Cuando salga en agosto 2027 mediremos batería real, carga rápida y eficiencia del Tensor G7. Si es cambio estético/incremental, el Pixel 11 Pro será la compra maestra en Buen Fin 2027.",
+        },
+        "why_fits": "Al lanzarse en agosto 2027 empuja al Pixel 11 Pro hacia la meta de $12k–$15k MXN.",
+        "watch_out": "No pagar precio lleno de lanzamiento salvo combo extremo de cupón + Banamex/BBVA.",
         "links": {
             "google_store": "https://store.google.com/mx/category/phones?hl=es-419",
             "promodescuentos": "https://www.promodescuentos.com/search?q=pixel+12",
@@ -284,6 +339,7 @@ MODELS = [
 
 # Feeds públicos oficiales (RSS sin scraping invasivo ni CAPTCHAs)
 FEEDS = [
+    {"name": "Promodescuentos Cupones", "type": "promodescuentos_cupones", "url": "https://www.promodescuentos.com/rss/cupones"},
     {"name": "Promodescuentos Celulares", "type": "promodescuentos", "url": "https://www.promodescuentos.com/rss/grupo/celulares"},
     {"name": "Promodescuentos Tecnología", "type": "promodescuentos", "url": "https://www.promodescuentos.com/rss/grupo/tecnologia"},
     {"name": "Promodescuentos Hot", "type": "promodescuentos", "url": "https://www.promodescuentos.com/rss/hot"},
@@ -307,11 +363,16 @@ FEEDS = [
     {
         "name": "Google News · Promos Banamex MX",
         "type": "bank_promos",
-        "url": "https://news.google.com/rss/search?q=(Banamex+OR+Citibanamex)+(bonificacion+OR+cashback+OR+descuento)+(Amazon+OR+%22Mercado+Libre%22+OR+Liverpool+OR+%22Hot+Sale%22+OR+%22Buen+Fin%22+OR+%22Prime+Day%22)&hl=es-419&gl=MX&ceid=MX:es-419",
+        "url": "https://news.google.com/rss/search?q=(Banamex+OR+Citibanamex)+(bonificacion+OR+cashback+OR+cupon+OR+codigo)+(Amazon+OR+%22Mercado+Libre%22+OR+Liverpool+OR+%22Hot+Sale%22+OR+%22Buen+Fin%22)&hl=es-419&gl=MX&ceid=MX:es-419",
+    },
+    {
+        "name": "Google News · Promos BBVA Bancomer MX",
+        "type": "bank_promos",
+        "url": "https://news.google.com/rss/search?q=(BBVA+OR+Bancomer)+(bonificacion+OR+cashback+OR+cupon+OR+codigo+OR+puntos)+(Amazon+OR+%22Mercado+Libre%22+OR+Liverpool+OR+%22Hot+Sale%22+OR+%22Buen+Fin%22)&hl=es-419&gl=MX&ceid=MX:es-419",
     },
 ]
 
-# Precios de referencia iniciales verificados en México (para que el histórico arranque con contexto real)
+# Precios de referencia iniciales verificados en México
 SEED_SNAPSHOTS = [
     {
         "id": "seed-s26-palacio-2026-11-28",
@@ -323,22 +384,24 @@ SEED_SNAPSHOTS = [
         "price_mxn": 15749,
         "warranty_mx": "oficial",
         "banamex_mention": False,
+        "bbva_mention": False,
         "source": "Promodescuentos Celulares",
         "url": "https://www.promodescuentos.com/search?q=galaxy+s26",
         "lines": ["jael", "manuel"],
         "compact": True,
     },
     {
-        "id": "seed-pixel11-amazon-2026-11-27",
-        "date": "2026-11-27",
+        "id": "seed-pixel11-amazon-2026-11-28",
+        "date": "2026-11-28",
         "model_id": "pixel-11",
         "model_name": "Google Pixel 11",
-        "title": "Referencia Black Friday MX: Google Pixel 11 256 GB en ofertas Amazon / ML",
+        "title": "Referencia verificada Amazon México: Google Pixel 11 256 GB (sin cupón bancario)",
         "store": "Amazon México",
-        "price_mxn": 13850,
+        "price_mxn": 17999,
         "warranty_mx": "oficial",
         "banamex_mention": False,
-        "source": "Referencia Mercado MX",
+        "bbva_mention": False,
+        "source": "Verificación directa Amazon MX",
         "url": "https://www.amazon.com.mx/s?k=Google+Pixel+11+256GB",
         "lines": ["manuel", "jael"],
         "compact": True,
@@ -353,6 +416,7 @@ SEED_SNAPSHOTS = [
         "price_mxn": 15269,
         "warranty_mx": "revisar",
         "banamex_mention": False,
+        "bbva_mention": False,
         "source": "Referencia Mercado MX",
         "url": "https://www.amazon.com.mx/s?k=Google+Pixel+10+Pro",
         "lines": ["manuel"],
@@ -376,8 +440,23 @@ VERIFY_STORES = ["amazon", "mercado libre", "mercadolibre", "doto", "telmov", "c
 IMPORT_STORES = ["aliexpress", "ebay", "ubuy", "amazon ee", "amazon us", "amazon estados unidos", "importado", "importación", "shein", "temu", "tradingshenzhen"]
 
 BANAMEX_RE = re.compile(r"\b(banamex|citibanamex|citi\s*banamex)\b", re.IGNORECASE)
-BANK_PROMO_RE = re.compile(r"\b(banamex|citibanamex|bonificaci[oó]n|cashback|paypal|cup[oó]n|cupones|msi|meses sin intereses)\b", re.IGNORECASE)
+BBVA_RE = re.compile(r"\b(bbva|bancomer)\b", re.IGNORECASE)
+BANK_PROMO_RE = re.compile(r"\b(banamex|citibanamex|bbva|bancomer|bonificaci[oó]n|cashback|paypal|cup[oó]n|cupones|c[oó]digo|msi)\b", re.IGNORECASE)
 REFURB_RE = re.compile(r"\b(reacondicionado|refurbished|usado|seminuevo|open\s*box|caja\s*abierta|renovado)\b", re.IGNORECASE)
+
+# Palabras que indican ahorro/descuento/mensualidad y NO el precio total del equipo
+DISCOUNT_PREFIX_RE = re.compile(
+    r"(?:ahorr[ao]\w*|descuento\w*|rebaj\w*|baja\w*|menos|bonificaci[oó]n|cashback|cup[oó]n|cupones|tope|"
+    r"quincenas?|mensualidad\w*|meses\s*de|pagos?\s*de|abono\w*|hasta\s*por|compra\s*m[ií]nima)\s*(?:de|hasta|del|por|en)?\s*$",
+    re.IGNORECASE,
+)
+
+# Extracción estricta de códigos promocionales (ej. BANAMEX20, BBVA2026, MELI2000)
+COUPON_CODE_RE = re.compile(
+    r"(?:c[oó]digo|cup[oó]n)\s*[:\-]?\s*([A-Z0-9]{4,18})\b",
+    re.IGNORECASE,
+)
+COUPON_STOPWORDS = {"DE", "DEL", "CON", "PARA", "EN", "EL", "LA", "LOS", "LAS", "POR", "UNA", "UNO", "OFF", "DESCUENTO", "MXN", "PESOS", "COMPRA", "HORA", "HORAS"}
 
 
 def fetch_xml(url: str) -> bytes | None:
@@ -390,25 +469,47 @@ def fetch_xml(url: str) -> bytes | None:
         return None
 
 
-def parse_price_mxn(raw_price: str | None, text: str) -> int | None:
-    candidates: list[int] = []
-    if raw_price:
+def parse_price_strict(raw_price: str | None, text: str, feed_type: str, model: dict) -> int | None:
+    """
+    Parser estricto de precio MXN:
+    - Respeta el piso realista de cada modelo (min_plausible_mxn) y tope (1.15x oficial).
+    - Rechaza montos de ahorro ("ahorra $5,200"), descuentos, cupones o mensualidades.
+    - Para notas de prensa, exige prefijo explícito de precio final ("a $", "por $", "en $", "precio de $").
+    """
+    low_bound = model.get("min_plausible_mxn", 8500)
+    high_bound = int(model.get("official_price_mxn", 32000) * 1.15)
+
+    # 1. En Promodescuentos (no cupones), el atributo estructurado merchant.price es la fuente más confiable
+    if feed_type == "promodescuentos" and raw_price:
         cleaned = re.sub(r"[^\d.]", "", raw_price.replace(",", ""))
         if cleaned:
             try:
                 val = int(float(cleaned))
-                if 5000 <= val <= 45000:
-                    candidates.append(val)
+                if low_bound <= val <= high_bound:
+                    return val
             except ValueError:
                 pass
-    for match in re.finditer(r"(?:\$|MXN\s*\$?|pesos\s*)([0-9]{1,2}[,\.][0-9]{3})(?:\.[0-9]{2})?", text, re.IGNORECASE):
-        num = int(re.sub(r"[^\d]", "", match.group(1)))
-        if 5000 <= num <= 45000:
-            candidates.append(num)
-    for match in re.finditer(r"([0-9]{2},[0-9]{3})\s*pesos", text, re.IGNORECASE):
+
+    # 2. En texto/títulos, exigir contexto explícito de precio final y rechazar prefijos de ahorro/cupón
+    candidates: list[int] = []
+    pattern = re.compile(
+        r"(?:(?:a|por|en|desde|cuesta|precio(?:\s+final|\s+de)?)\s+)?"
+        r"(?:\$|MXN\s*\$?)([0-9]{1,2},[0-9]{3})(?:\.[0-9]{2})?",
+        re.IGNORECASE,
+    )
+    for match in pattern.finditer(text):
+        start = match.start()
+        prefix_window = text[max(0, start - 34) : start]
+        if DISCOUNT_PREFIX_RE.search(prefix_window):
+            continue
+        # En notas de noticias, exigir explícitamente que tenga palabra de precio antes del símbolo $
+        if feed_type == "news_deals":
+            if not re.search(r"(?:a|por|en|desde|cuesta|precio(?:\s+final|\s+de)?)\s*$", text[max(0, start - 20) : match.start(1) - 1], re.IGNORECASE):
+                continue
         num = int(match.group(1).replace(",", ""))
-        if 5000 <= num <= 45000:
+        if low_bound <= num <= high_bound:
             candidates.append(num)
+
     return min(candidates) if candidates else None
 
 
@@ -447,7 +548,7 @@ def strip_html(raw: str) -> str:
 def extract_store_from_title(title: str) -> str:
     for store in [
         "El Palacio de Hierro", "Liverpool", "Amazon", "Mercado Libre", "Google Store",
-        "Samsung", "Coppel", "Telcel", "AT&T", "Sears", "Sanborns", "Office Depot",
+        "Samsung", "Xiaomi", "Coppel", "Telcel", "AT&T", "Sears", "Sanborns", "Office Depot",
         "Walmart", "Suburbia", "Costco", "Doto", "Telmov", "AliExpress", "eBay",
     ]:
         if store.lower() in title.lower():
@@ -455,8 +556,41 @@ def extract_store_from_title(title: str) -> str:
     return "Tienda MX"
 
 
+def extract_coupon_code(text: str) -> str | None:
+    for m in COUPON_CODE_RE.finditer(text):
+        cand = m.group(1).upper()
+        if cand in COUPON_STOPWORDS:
+            continue
+        if any(ch.isdigit() for ch in cand) or len(cand) >= 6:
+            return cand
+    return None
+
+
+def extract_discount_badge(merchant_attrib: dict, text: str) -> str | None:
+    if merchant_attrib.get("discount"):
+        return merchant_attrib["discount"]
+    m_pct = re.search(r"\b([1-4][0-9]|[5-9])%\s*(?:de\s+descuento|off|bonificaci[oó]n|cashback)?", text, re.IGNORECASE)
+    if m_pct:
+        return f"{m_pct.group(1)}% OFF"
+    m_mxn = re.search(r"\$([0-9]{1,2},?[0-9]{3})\s*(?:off|de\s+descuento|menos|bonificaci[oó]n)", text, re.IGNORECASE)
+    if m_mxn:
+        return f"-${m_mxn.group(1)} MXN"
+    if merchant_attrib.get("price"):
+        return merchant_attrib["price"]
+    return None
+
+
+def detect_banks(text: str) -> list[str]:
+    banks: list[str] = []
+    if BANAMEX_RE.search(text):
+        banks.append("banamex")
+    if BBVA_RE.search(text):
+        banks.append("bbva")
+    return banks
+
+
 def parse_feed(feed: dict) -> tuple[list[dict], list[dict]]:
-    """Devuelve (ofertas_modelos, promos_banamex)."""
+    """Devuelve (ofertas_modelos, codigos_y_promos_bancos)."""
     raw = fetch_xml(feed["url"])
     if not raw:
         return [], []
@@ -467,7 +601,8 @@ def parse_feed(feed: dict) -> tuple[list[dict], list[dict]]:
         return [], []
 
     deals: list[dict] = []
-    bank_news: list[dict] = []
+    bank_codes: list[dict] = []
+    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
 
     for item in root.findall(".//item"):
         title = strip_html(item.findtext("title", ""))
@@ -484,31 +619,57 @@ def parse_feed(feed: dict) -> tuple[list[dict], list[dict]]:
         store = merchant_attrib.get("name") or extract_store_from_title(f"{title} {desc}")
         raw_price = merchant_attrib.get("price")
         combined = f"{title} {desc}"
-
-        if feed["type"] == "bank_promos":
-            if BANAMEX_RE.search(combined):
-                bank_news.append({
-                    "title": title,
-                    "url": link,
-                    "pub_date": pub_date,
-                    "source": feed["name"],
-                })
-            continue
-
-        model = match_model(title) or match_model(combined)
-        if not model:
-            continue
-
-        price = parse_price_mxn(raw_price, combined)
-        warranty = classify_warranty(store, combined)
         temp_match = re.match(r"^\s*(-?\d+°)\s*-\s*", title)
         temperature = temp_match.group(1) if temp_match else None
         clean_title = re.sub(r"^\s*-?\d+°\s*-\s*", "", title).strip()
 
+        banks = detect_banks(combined)
+
+        # 1. Capturar códigos / cupones / campañas Banamex y BBVA (Bancomer)
+        is_relevant_bank_item = False
+        if feed["type"] == "promodescuentos_cupones":
+            # En el feed de cupones, capturar cualquier cupón Banamex/BBVA o cupón grande de Amazon/Mercado Libre/Liverpool
+            if banks or (
+                store.lower() in ("amazon", "mercado libre", "liverpool", "el palacio de hierro", "samsung", "walmart")
+                and re.search(r"(?:1[0-9]|2[0-9]|30)%|\$[1-4],[0-9]{3}", combined, re.IGNORECASE)
+            ):
+                is_relevant_bank_item = True
+        elif feed["type"] == "bank_promos" and banks:
+            is_relevant_bank_item = True
+        elif feed["type"] == "promodescuentos" and banks and re.search(r"cup[oó]n|c[oó]digo|bonificaci[oó]n|cashback|%|celular|amazon|mercado libre|liverpool", combined, re.IGNORECASE):
+            is_relevant_bank_item = True
+
+        if is_relevant_bank_item:
+            bank_codes.append({
+                "id": re.sub(r"[^a-zA-Z0-9]+", "-", f"bank-{store}-{clean_title[:42]}").strip("-").lower(),
+                "date": today,
+                "pub_date": pub_date,
+                "title": clean_title,
+                "store": store,
+                "banks": banks if banks else ["general"],
+                "is_coupon": feed["type"] == "promodescuentos_cupones" or bool(re.search(r"cup[oó]n|c[oó]digo", combined, re.IGNORECASE)),
+                "code": extract_coupon_code(combined),
+                "discount": extract_discount_badge(merchant_attrib, combined),
+                "temperature": temperature,
+                "source": feed["name"],
+                "url": link,
+            })
+
+        if feed["type"] in ("bank_promos", "promodescuentos_cupones"):
+            continue
+
+        # 2. Capturar ofertas de los modelos compactos
+        model = match_model(title) or match_model(combined)
+        if not model:
+            continue
+
+        price = parse_price_strict(raw_price, combined, feed["type"], model)
+        warranty = classify_warranty(store, combined)
         kind = "oferta" if (feed["type"] == "promodescuentos" or price is not None) else "noticia"
+
         deals.append({
             "id": re.sub(r"[^a-zA-Z0-9]+", "-", f"{model['id']}-{clean_title[:48]}").strip("-").lower(),
-            "date": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"),
+            "date": today,
             "pub_date": pub_date,
             "kind": kind,
             "model_id": model["id"],
@@ -517,7 +678,8 @@ def parse_feed(feed: dict) -> tuple[list[dict], list[dict]]:
             "store": store,
             "price_mxn": price,
             "warranty_mx": warranty,
-            "banamex_mention": bool(BANAMEX_RE.search(combined)),
+            "banamex_mention": "banamex" in banks,
+            "bbva_mention": "bbva" in banks,
             "bank_promo_mention": bool(BANK_PROMO_RE.search(combined)),
             "temperature": temperature,
             "source": feed["name"],
@@ -526,7 +688,7 @@ def parse_feed(feed: dict) -> tuple[list[dict], list[dict]]:
             "compact": True,
         })
 
-    return deals, bank_news
+    return deals, bank_codes
 
 
 def load_json(path: Path, default):
@@ -593,21 +755,22 @@ def main() -> int:
     now_utc = dt.datetime.now(dt.timezone.utc)
     now_mx = now_utc - dt.timedelta(hours=6)
 
+    models_by_id = {m["id"]: m for m in MODELS}
     all_deals: list[dict] = []
-    all_bank_news: list[dict] = []
+    all_bank_codes: list[dict] = []
     feed_status: list[dict] = []
 
     for feed in FEEDS:
-        deals, bank_news = parse_feed(feed)
+        deals, bank_codes = parse_feed(feed)
         all_deals.extend(deals)
-        all_bank_news.extend(bank_news)
+        all_bank_codes.extend(bank_codes)
         feed_status.append({
             "name": feed["name"],
             "deals_found": len(deals),
-            "bank_items": len(bank_news),
+            "bank_items": len(bank_codes),
         })
 
-    # Deduplicar por URL y priorizar ofertas con precio + garantía MX
+    # Deduplicar ofertas por URL y priorizar ofertas con precio + garantía MX
     seen_urls: set[str] = set()
     unique_deals: list[dict] = []
     for d in all_deals:
@@ -627,12 +790,29 @@ def main() -> int:
         )
     )
 
-    # Actualizar historial persistente (solo entradas con precio válido y no importado/reacondicionado)
-    history: list[dict] = load_json(HISTORY_FILE, [])
-    if not history:
-        history = list(SEED_SNAPSHOTS)
+    # Limpiar histórico existente contra pisos estrictos y evitar falsos precios de "ahorra $X"
+    raw_history: list[dict] = load_json(HISTORY_FILE, [])
+    history: list[dict] = []
+    for h in raw_history:
+        m = models_by_id.get(h.get("model_id", ""))
+        p = h.get("price_mxn")
+        title_low = (h.get("title") or "").lower()
+        if not m or not p:
+            continue
+        if p < m.get("min_plausible_mxn", 8500) or p > int(m.get("official_price_mxn", 32000) * 1.15):
+            continue
+        if "ahorra $" in title_low or h.get("id") == "seed-pixel11-amazon-2026-11-27":
+            continue
+        history.append(h)
 
+    # Asegurar referencias semilla verificadas
     existing_keys = {(h.get("date"), h.get("model_id"), h.get("store"), h.get("price_mxn")) for h in history}
+    for s in SEED_SNAPSHOTS:
+        k = (s["date"], s["model_id"], s["store"], s["price_mxn"])
+        if k not in existing_keys:
+            history.append(s)
+            existing_keys.add(k)
+
     for d in unique_deals:
         if d.get("price_mxn"):
             k = (d["date"], d["model_id"], d["store"], d["price_mxn"])
@@ -647,6 +827,7 @@ def main() -> int:
                     "price_mxn": d["price_mxn"],
                     "warranty_mx": d["warranty_mx"],
                     "banamex_mention": d["banamex_mention"],
+                    "bbva_mention": d["bbva_mention"],
                     "source": d["source"],
                     "url": d["url"],
                     "lines": d["lines"],
@@ -654,11 +835,10 @@ def main() -> int:
                 })
                 existing_keys.add(k)
 
-    # Mantener orden cronológico reciente y tope razonable
     history = sorted(history, key=lambda x: (x.get("date", ""), -(x.get("price_mxn") or 999999)), reverse=True)[:1000]
     HISTORY_FILE.write_text(json.dumps(history, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Calcular estadísticas por modelo (mejor precio con garantía MX, mínimo histórico, ofertas recientes)
+    # Calcular estadísticas por modelo
     models_out: list[dict] = []
     trigger_alerts: list[dict] = []
 
@@ -689,13 +869,23 @@ def main() -> int:
         entry["live_deals_count"] = len(latest_live)
         models_out.append(entry)
 
-    # Deduplicar noticias Banamex
+    # Deduplicar y priorizar códigos/cupones bancarios Banamex + BBVA
     seen_bank: set[str] = set()
-    unique_bank: list[dict] = []
-    for b in all_bank_news:
-        if b["title"] not in seen_bank:
-            seen_bank.add(b["title"])
-            unique_bank.append(b)
+    unique_bank_codes: list[dict] = []
+    for b in all_bank_codes:
+        k = b["url"] or b["title"]
+        if k in seen_bank:
+            continue
+        seen_bank.add(k)
+        unique_bank_codes.append(b)
+
+    unique_bank_codes.sort(
+        key=lambda b: (
+            0 if b.get("is_coupon") else 1,
+            0 if ("banamex" in b.get("banks", []) or "bbva" in b.get("banks", [])) else 1,
+            0 if b.get("code") else 1,
+        )
+    )
 
     radar_payload = {
         "updated_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -707,51 +897,53 @@ def main() -> int:
                 "priority": "Ergonomía manos pequeñas, Gemini AI Pro, Google Drive + OneDrive/Office, videollamadas sin calentamiento, cero gaming móvil (usa Xbox / ROG Ally).",
                 "target_range": "$12,000 – $15,000 MXN",
                 "card": "Tarjeta de crédito Banamex",
-                "top_pick": "Google Pixel 11 Pro (6.3\") / Galaxy S26 (6.3\")",
+                "top_pick": "Google Pixel 11 Pro (6.3\") / Galaxy S26 / Xiaomi 17",
             },
             "jael": {
                 "name": "Jael",
                 "current_phone": 'Samsung Galaxy S23 base (6.1" · 168 g · ~3 años)',
                 "priority": "Trabajo administrativo pesado (Office, Drive, archivos, reuniones), alta durabilidad (3–5 años sin trabarse) y formato compacto cómodo.",
                 "target_range": "$12,000 – $15,000 MXN",
-                "card": "Tarjeta de crédito Banamex",
-                "top_pick": "Samsung Galaxy S26 (6.3\" · 167 g) / Galaxy S25 / S27",
+                "card": "Tarjeta de crédito BBVA (Bancomer)",
+                "top_pick": "Samsung Galaxy S26 (6.3\") / Xiaomi 17 / Pixel 11 Pro",
             },
         },
         "models": models_out,
         "live_deals": unique_deals[:60],
         "recent_price_history": history[:80],
-        "banamex_promos": unique_bank[:12],
+        "bank_codes": unique_bank_codes[:30],
+        "banamex_promos": [b for b in unique_bank_codes if "banamex" in b.get("banks", [])][:12],
+        "bbva_promos": [b for b in unique_bank_codes if "bbva" in b.get("banks", [])][:12],
         "feeds_status": feed_status,
         "calendar_2027": [
             {
                 "month": "Febrero 2027",
                 "event": "Lanzamiento Samsung Galaxy S27",
-                "impact": "El Galaxy S26 (compacto ideal para Jael y alternativa para Manuel) entra en liquidación en Samsung MX, Liverpool y Amazon MX.",
+                "impact": "El Galaxy S26 entra en liquidación en Samsung MX, Liverpool y Amazon MX; ideal combinar con cupones BBVA o Banamex.",
                 "lines": ["jael", "manuel"],
             },
             {
                 "month": "Mayo 2027",
-                "event": "Hot Sale México + Bonificación Banamex",
-                "impact": "Históricamente el primer gran desplome del año: Banamex suele dar 10%–15% de bonificación en compras a MSI acumulable con cupones de tienda.",
+                "event": "Hot Sale México · Bonificaciones Banamex & BBVA",
+                "impact": "Primera gran caída anual: cupones limitados de Mercado Libre/Amazon ($1,500–$3,000 menos) + 10%–15% bonificación bancaria.",
                 "lines": ["manuel", "jael"],
             },
             {
                 "month": "Julio 2027",
                 "event": "Amazon Prime Day México",
-                "impact": "Excelente ventana para Pixel 11 Pro y Galaxy S26 vendidos por Amazon México (garantía oficial) + bonificación bancaria.",
+                "impact": "Excelente ventana para Pixel 11 Pro, Galaxy S26 y Xiaomi 17 vendidos por Amazon México + códigos fugaces BBVA / Banamex.",
                 "lines": ["manuel", "jael"],
             },
             {
                 "month": "Agosto 2027",
                 "event": "Lanzamiento Google Pixel 12 / 12 Pro",
-                "impact": "Momento clave para comparar specs reales: si Pixel 12 Pro es incremental, el Pixel 11 Pro se desploma al rango objetivo de $12k–$15k MXN.",
-                "lines": ["manuel"],
+                "impact": "Comparamos mejoras reales vs Pixel 11 Pro; si el cambio es menor, el 11 Pro cae a tu zona objetivo de $12k–$15k MXN.",
+                "lines": ["manuel", "jael"],
             },
             {
                 "month": "Noviembre 2027",
                 "event": "El Buen Fin + Black Friday + Cyber Monday",
-                "impact": "El piso anual más agresivo con combos Banamex (15%–20% bonificación) + cupones en Liverpool, Palacio de Hierro, Mercado Libre Oficial y Amazon MX.",
+                "impact": "Piso anual más agresivo: cupones relámpago de 1–2 horas (20% OFF con Banamex/BBVA en Mercado Libre y Amazon) + MSI.",
                 "lines": ["manuel", "jael"],
             },
         ],
@@ -762,8 +954,8 @@ def main() -> int:
 
     print(
         f"[OK] Radar actualizado ({radar_payload['updated_at_mx']}): "
-        f"{len(unique_deals)} ofertas en vivo, {len(history)} registros históricos, "
-        f"{len(unique_bank)} notas Banamex."
+        f"{len(unique_deals)} ofertas/notas de modelos, {len(history)} precios válidos, "
+        f"{len(unique_bank_codes)} códigos/promos Banamex & BBVA."
     )
     return 0
 
