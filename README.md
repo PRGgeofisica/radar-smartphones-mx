@@ -3,8 +3,8 @@
 Aplicativo web instalable (**PWA**) + monitor automático en **GitHub Actions** para rastrear precios reales en México (con garantía nacional) de smartphones compactos de gama alta, incluyendo simulador de bonificación **Banamex** y comparativa anti-sobrepago entre generaciones 2026–2027.
 
 - **Aplicativo (GitHub Pages):** https://prggeofisica.github.io/radar-smartphones-mx/
-- **Línea Manuel:** iPhone 14 base → **Google Pixel 11 Pro (6.3")** / Pixel 10 Pro / Galaxy S26 (ergonomía para manos pequeñas, Gemini AI Pro, Google Drive + OneDrive/Office, sin gaming móvil).
-- **Línea Jael:** Galaxy S23 base → **Samsung Galaxy S26 (6.3" · 167 g)** / Galaxy S25 / Galaxy S27 (productividad administrativa pesada, Office/Drive, reuniones, 3–5 años de durabilidad).
+- **Línea Manuel:** iPhone 14 base → **Google Pixel 11 Pro (6.3")** / Pixel 10 Pro / Galaxy S26 / Xiaomi 17 (ergonomía para manos pequeñas, Gemini AI Pro, Google Drive + OneDrive/Office, sin gaming móvil).
+- **Línea Jael:** Galaxy S23 base → **Samsung Galaxy S26 (6.3" · 167 g)** / **Xiaomi 17 (6.3")** / **Google Pixel 11 Pro y 11 (6.3")** / Galaxy S25 / Galaxy S27 (productividad administrativa pesada, Office/Drive, reuniones, 3–5 años de durabilidad).
 
 ## Cómo instalarlo como app en iPhone y Android
 
@@ -13,7 +13,7 @@ Aplicativo web instalable (**PWA**) + monitor automático en **GitHub Actions** 
 
 ## Cómo funciona el monitoreo automático
 
-El workflow [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml) ejecuta `scripts/monitor.py` **cada 6 horas** (y puede lanzarse manualmente desde la pestaña *Actions*):
+El workflow [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml) ejecuta `scripts/monitor.py` **1 vez al día (10:00 AM CDMX)** — 100% gratis e ilimitado en repositorio público — y también puede lanzarse manualmente desde la pestaña *Actions* en días de Hot Sale o Buen Fin:
 
 1. Consulta feeds RSS públicos y oficiales en México (**Promodescuentos Celulares/Tecnología/Hot**, **Xataka México**, **Google News MX** para ofertas y campañas **Banamex**).
 2. Filtra automáticamente accesorios y modelos gigantes (`XL`, `Ultra`, `Plus`, `Fold`, `Flip`) para quedarse con **flagships compactos**.

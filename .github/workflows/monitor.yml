@@ -2,8 +2,8 @@ name: Radar Smartphones MX (Monitor Automático)
 
 on:
   schedule:
-    # Corre cada 6 horas (00:15, 06:15, 12:15, 18:15 UTC -> 06:15, 12:15, 18:15, 00:15 CDMX)
-    - cron: "15 */6 * * *"
+    # Corre 1 vez al día (16:00 UTC = 10:00 AM hora CDMX) — 100% gratis en repo público
+    - cron: "0 16 * * *"
   workflow_dispatch:
 
 permissions:

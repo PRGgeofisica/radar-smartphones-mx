@@ -119,8 +119,8 @@
           <p>Seguimiento simultáneo de smartphones compactos (6.2"–6.3") sin versiones XL ni Ultra, con simulador de tarjeta Banamex.</p>
         </div>
         <div class="profile-meta">
-          <span class="meta-tag">Manuel: Pixel 11 Pro / S26</span>
-          <span class="meta-tag">Jael: Galaxy S26 / S25 / S27</span>
+          <span class="meta-tag">Manuel: Pixel 11 Pro / S26 / Xiaomi 17</span>
+          <span class="meta-tag">Jael: S26 / Xiaomi 17 / Pixel 11 Pro</span>
         </div>
       `;
     }
@@ -183,7 +183,7 @@
       <div class="kpi-card">
         <div class="kpi-label">Ofertas MX con precio</div>
         <div class="kpi-value">${totalPricedLive}</div>
-        <div class="kpi-sub">Automáticas (cada 6h) + tus registros</div>
+        <div class="kpi-sub">Automáticas (1× al día) + tus registros</div>
       </div>
     `;
   }
@@ -225,6 +225,7 @@
     const linkLabels = {
       google_store: "Google Store MX",
       samsung_store: "Samsung MX",
+      xiaomi_store: "Xiaomi MX",
       amazon_clean: "Amazon MX",
       keepa: "Keepa (histórico)",
       mercadolibre: "Mercado Libre",
