@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F6F5F0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Radar MX" />
+  <meta name="description" content="Radar automático de precios reales en México con garantía nacional y calculadora Banamex para smartphones compactos — Líneas Manuel y Jael." />
+  <title>Radar Smartphones MX — Manuel &amp; Jael</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-row">
+        <div class="brand">
+          <div class="brand-mark">
+            <img src="icons/icon-192.png" alt="Radar Smartphones MX" />
+          </div>
+          <div>
+            <h1>Radar Compactos MX</h1>
+            <p class="brand-sub" id="updated-label">Cargando última lectura automática…</p>
+          </div>
+        </div>
+        <button class="refresh-pill" id="btn-refresh" type="button" title="Recargar datos del radar">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          Actualizar
+        </button>
+      </div>
+
+      <div class="controls-bar">
+        <div class="segmented" role="tablist" aria-label="Seleccionar línea">
+          <button type="button" class="active" data-line="manuel">Manuel</button>
+          <button type="button" data-line="jael">Jael</button>
+          <button type="button" data-line="ambos">Ambos</button>
+        </div>
+
+        <div class="banamex-bar" aria-label="Simular bonificación Banamex">
+          <span>Banamex:</span>
+          <div class="banamex-chips">
+            <button type="button" class="active" data-cashback="0">0%</button>
+            <button type="button" data-cashback="10">10%</button>
+            <button type="button" data-cashback="15">15%</button>
+            <button type="button" data-cashback="20">20%</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="profile-banner" id="profile-banner" aria-live="polite"></section>
+
+    <!-- VISTA 1: RADAR DE MODELOS COMPACTOS -->
+    <main id="view-radar" class="view active">
+      <div class="kpi-strip" id="kpi-strip"></div>
+
+      <div class="section-head">
+        <h3>Modelos compactos en vigilancia</h3>
+        <span id="models-count-label"></span>
+      </div>
+      <div class="models-grid" id="models-grid"></div>
+
+      <div class="section-head">
+        <h3>Próximas generaciones 2027 (anti-sobrepago)</h3>
+        <span>Para comparar si vale la pena esperar o comprar el anterior</span>
+      </div>
+      <div class="models-grid" id="upcoming-grid"></div>
+    </main>
+
+    <!-- VISTA 2: OFERTAS EN VIVO + REGISTRO MANUAL -->
+    <section id="view-ofertas" class="view">
+      <div class="filter-row">
+        <div class="chip-group" id="deal-filters">
+          <button type="button" class="chip active" data-filter="priced">Con precio</button>
+          <button type="button" class="chip active" data-filter="mxOnly">Garantía MX</button>
+          <button type="button" class="chip" data-filter="bankOnly">Banamex / Bancos</button>
+          <button type="button" class="chip" data-filter="includeNews">Noticias 2027</button>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button type="button" class="btn-primary" id="btn-toggle-manual">+ Registrar oferta</button>
+          <button type="button" class="btn-secondary" id="btn-export-csv">Exportar CSV</button>
+        </div>
+      </div>
+
+      <form class="manual-drawer" id="manual-form">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong>Guardar oferta que encontraste</strong>
+          <button type="button" class="btn-secondary" id="btn-close-manual">Cerrar</button>
+        </div>
+        <p style="margin:4px 0 8px; font-size:0.78rem; color:var(--ink-muted);">
+          Se guarda en este dispositivo al instante y puedes exportarlo a CSV para tu Google Sheet en Drive.
+        </p>
+        <div class="form-grid">
+          <div class="field">
+            <label for="m-model">Modelo</label>
+            <select id="m-model" required></select>
+          </div>
+          <div class="field">
+            <label for="m-price">Precio etiqueta (MXN)</label>
+            <input id="m-price" type="number" min="4000" max="45000" step="1" placeholder="Ej. 14999" required />
+          </div>
+          <div class="field">
+            <label for="m-store">Tienda en México</label>
+            <input id="m-store" type="text" placeholder="Ej. Amazon MX, Liverpool…" required />
+          </div>
+          <div class="field">
+            <label for="m-warranty">Garantía MX</label>
+            <select id="m-warranty">
+              <option value="oficial">Oficial México</option>
+              <option value="revisar">Revisar vendedor</option>
+              <option value="importado">Importado (sin garantía MX)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="m-note">Promo / Cupón / Banamex</label>
+            <input id="m-note" type="text" placeholder="Ej. 15% bonificación Banamex a 12 MSI" />
+          </div>
+          <div class="field">
+            <label for="m-url">Enlace (opcional)</label>
+            <input id="m-url" type="url" placeholder="https://…" />
+          </div>
+        </div>
+        <div style="margin-top:12px; display:flex; justify-content:flex-end;">
+          <button type="submit" class="btn-primary">Guardar en mi radar</button>
+        </div>
+      </form>
+
+      <div class="section-head">
+        <h3>Ofertas detectadas automáticamente y manuales</h3>
+        <span id="deals-count-label"></span>
+      </div>
+      <div class="deals-list" id="deals-list"></div>
+
+      <div class="section-head">
+        <h3>Radar de promociones Banamex en México</h3>
+        <span>Bonificaciones y campañas bancarias recientes</span>
+      </div>
+      <div class="deals-list" id="banamex-list"></div>
+    </section>
+
+    <!-- VISTA 3: CALCULADORA BANAMEX DE PRECIO REAL -->
+    <section id="view-banamex" class="view">
+      <div class="calc-layout">
+        <div class="card-panel">
+          <h2>Calculadora Banamex de Precio Real</h2>
+          <p style="margin:0 0 14px; font-size:0.83rem; color:var(--ink-secondary);">
+            Calcula cuánto pagarías realmente combinando cupón de tienda, bonificación Banamex (con tope) y la venta opcional de tu teléfono actual.
+          </p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="c-model">Modelo objetivo</label>
+              <select id="c-model"></select>
+            </div>
+            <div class="field">
+              <label for="c-price">Precio oferta en tienda (MXN)</label>
+              <input id="c-price" type="number" value="16999" min="1000" step="100" />
+            </div>
+            <div class="field">
+              <label for="c-coupon-pct">Cupón tienda / PayPal (%)</label>
+              <input id="c-coupon-pct" type="number" value="0" min="0" max="50" step="1" />
+            </div>
+            <div class="field">
+              <label for="c-coupon-mxn">Cupón fijo extra ($ MXN)</label>
+              <input id="c-coupon-mxn" type="number" value="0" min="0" step="100" />
+            </div>
+            <div class="field">
+              <label for="c-bank-pct">Bonificación Banamex (%)</label>
+              <input id="c-bank-pct" type="number" value="15" min="0" max="40" step="1" />
+            </div>
+            <div class="field">
+              <label for="c-bank-cap">Tope bonificación Banamex ($ MXN)</label>
+              <input id="c-bank-cap" type="number" value="4000" min="0" step="250" />
+            </div>
+            <div class="field">
+              <label for="c-tradein">Venta / canje equipo actual ($ MXN)</label>
+              <input id="c-tradein" type="number" value="0" min="0" step="500" />
+            </div>
+            <div class="field">
+              <label for="c-msi">Meses sin intereses (MSI)</label>
+              <select id="c-msi">
+                <option value="1">1 pago (contado)</option>
+                <option value="6">6 MSI</option>
+                <option value="12" selected>12 MSI</option>
+                <option value="18">18 MSI</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top:14px; display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="chip" data-preset="hotsale">Preset Hot Sale (15% Banamex · tope $4k)</button>
+            <button type="button" class="chip" data-preset="buenfin">Preset Buen Fin (20% Banamex · tope $5k)</button>
+            <button type="button" class="chip" data-preset="iphone14">Sumar venta iPhone 14 (~$6,500)</button>
+            <button type="button" class="chip" data-preset="s23">Sumar venta Galaxy S23 (~$5,000)</button>
+          </div>
+        </div>
+
+        <div class="calc-result" id="calc-result"></div>
+      </div>
+    </section>
+
+    <!-- VISTA 4: GENERACIONES, ERGONOMÍA Y CALENDARIO 2027 -->
+    <section id="view-generaciones" class="view">
+      <div class="section-head" style="margin-top:4px;">
+        <h3>Comparativa real para manos pequeñas y trabajo (sin gaming)</h3>
+        <span>Comparado contra tu iPhone 14 y el Galaxy S23 de Jael</span>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Equipo</th>
+              <th>Tamaño y peso</th>
+              <th>Gemini AI Pro + Drive/Office</th>
+              <th>Procesador y temperatura</th>
+              <th>Batería y soporte</th>
+              <th>Para quién</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>iPhone 14 base</strong><br><span style="color:var(--ink-muted)">Actual de Manuel</span></td>
+              <td>6.1" · 172 g<br>146.7 × 71.5 mm</td>
+              <td>Ecosistema poco orgánico con Office + Gemini</td>
+              <td>A15 Bionic (estable)</td>
+              <td>3,279 mAh</td>
+              <td><span class="badge badge-neutral">Referencia</span></td>
+            </tr>
+            <tr>
+              <td><strong>Galaxy S23 base</strong><br><span style="color:var(--ink-muted)">Actual de Jael (~3 años)</span></td>
+              <td>6.1" · 168 g<br>146.3 × 70.9 mm</td>
+              <td>Excelente con Office, OneDrive y Drive</td>
+              <td>Snapdragon 8 Gen 2 (le ha durado impecable)</td>
+              <td>3,900 mAh</td>
+              <td><span class="badge badge-neutral">Referencia</span></td>
+            </tr>
+            <tr>
+              <td><strong>Google Pixel 11 Pro</strong><br><span style="color:var(--emerald)">Meta: $13k–$15k</span></td>
+              <td>6.3" · 199 g<br>152.8 × 72.0 mm</td>
+              <td><strong>10/10 Gemini nativo</strong> + Drive nativo + Office fluido</td>
+              <td>Tensor G6 (TSMC): sobrado sin gaming, estable en videollamadas</td>
+              <td>~4,950 mAh · 7 años (2033)</td>
+              <td><span class="badge badge-emerald">Top Manuel</span></td>
+            </tr>
+            <tr>
+              <td><strong>Google Pixel 10 Pro</strong><br><span style="color:var(--emerald)">Meta: $11.5k–$13.5k</span></td>
+              <td>6.3" · 207 g<br>152.8 × 72.0 mm</td>
+              <td><strong>10/10 Gemini nativo</strong> + 16 GB RAM</td>
+              <td>Tensor G5 (TSMC 3nm): casi idéntico en uso diario al 11 Pro</td>
+              <td>4,870 mAh · 7 años (2032)</td>
+              <td><span class="badge badge-cobalt">Mejor valor Manuel</span></td>
+            </tr>
+            <tr>
+              <td><strong>Samsung Galaxy S26</strong><br><span style="color:var(--emerald)">Meta: $12k–$14k</span></td>
+              <td><strong>6.3" · 167 g</strong><br>149.6 × 71.7 mm</td>
+              <td><strong>10/10 Office/OneDrive + 9.5/10 Gemini</strong> + Link to Windows + DeX</td>
+              <td>Snapdragon 8 Elite Gen 5 + Vapor Chamber (+29% disipación)</td>
+              <td>4,300 mAh · 7 años (2033)</td>
+              <td><span class="badge badge-emerald">Top Jael · Alt Manuel</span></td>
+            </tr>
+            <tr>
+              <td><strong>Samsung Galaxy S25</strong><br><span style="color:var(--emerald)">Meta: $10.5k–$12k</span></td>
+              <td><strong>6.2" · 162 g</strong><br>146.9 × 70.5 mm</td>
+              <td>Mismo ecosistema Samsung + Microsoft + Gemini</td>
+              <td>Snapdragon 8 Elite (3nm): potencia de sobra por 4+ años</td>
+              <td>4,000 mAh · 7 años (2032)</td>
+              <td><span class="badge badge-cobalt">Ganga Jael (256 GB)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-panel" style="margin-top:16px;">
+        <h3>Regla anti-sobrepago (Pixel 12 vs 11 Pro · Galaxy S27 vs S26)</h3>
+        <p style="margin:0 0 8px; font-size:0.82rem; color:var(--ink-secondary);">
+          Cuando salga la generación nueva en 2027, marca cuántos de estos saltos REALES cumple. Si cumple menos de 2, <strong>no pagues sobreprecio</strong> y caza la generación anterior con descuento:
+        </p>
+        <div class="checklist" id="gen-checklist">
+          <label class="check-item"><input type="checkbox" /> <span><strong>Batería notablemente mayor:</strong> al menos +15% de autonomía real (ej. salto a batería silicio-carbono ≥5,000 mAh en cuerpo compacto).</span></label>
+          <label class="check-item"><input type="checkbox" /> <span><strong>Diferencia de precio pequeña:</strong> cuesta menos de $3,500 MXN extra ya con Banamex frente al modelo inmediato anterior.</span></label>
+          <label class="check-item"><input type="checkbox" /> <span><strong>Almacenamiento base útil:</strong> incluye 256 GB reales de entrada y garantía oficial en México (no importado).</span></label>
+          <label class="check-item"><input type="checkbox" /> <span><strong>Mejora térmica / productividad real:</strong> mejor eficiencia en videollamadas largas o funciones de IA útiles en tu flujo diario (Drive/OneDrive/Office).</span></label>
+        </div>
+        <div id="checklist-verdict" style="margin-top:12px; font-size:0.84rem; font-weight:700; color:var(--emerald);"></div>
+      </div>
+
+      <div class="section-head">
+        <h3>Calendario 2027 — Mejores ventanas de compra en México</h3>
+        <span>Cuándo esperar las caídas reales de precio</span>
+      </div>
+      <div class="timeline-list" id="calendar-list"></div>
+
+      <div class="card-panel" style="margin-top:16px;">
+        <h3>Cómo usarlo como app en tu iPhone y recibir alertas push</h3>
+        <p style="margin:4px 0 8px; font-size:0.83rem; color:var(--ink-secondary);">
+          <strong>1. Instalar en iPhone (10 segundos):</strong> Abre esta página en <strong>Safari</strong> → toca el botón <strong>Compartir</strong> (cuadro con flecha arriba) → <strong>"Agregar a pantalla de inicio"</strong>. Se abrirá a pantalla completa con su propio ícono, igual que una app nativa.<br>
+          <strong>2. Alertas push gratis (opcional):</strong> Instala la app gratuita <strong>ntfy</strong> en tu iPhone, suscríbete a un canal privado (ej. <code>radar-manuel-jael-xxxx</code>) y agrégalo como secreto <code>NTFY_TOPIC</code> en GitHub Settings → Secrets → Actions. Cada vez que el monitor automático detecte un compacto con garantía MX abajo de tu meta, te llega notificación directa al iPhone.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Barra de navegación inferior estilo app iOS -->
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <div class="bottom-nav-inner">
+      <button type="button" class="nav-btn active" data-tab="radar">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 L17.5 6.5"/></svg>
+        <span>Radar</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="ofertas">
+        <svg viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+        <span>Ofertas</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="banamex">
+        <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+        <span>Banamex</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="generaciones">
+        <svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 9l7-6 7 6"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+        <span>Comparar</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

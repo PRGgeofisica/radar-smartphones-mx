@@ -1,0 +1,73 @@
+[
+  {
+    "id": "pixel-11-google-pixel-11-baja-23-en-amazon-ahorra-5-20",
+    "date": "2026-11-28",
+    "model_id": "pixel-11",
+    "model_name": "Google Pixel 11",
+    "title": "Google Pixel 11 baja 23% en Amazon: ahorra $5,200 antes del Black Friday - Mi bolsillo",
+    "store": "Amazon",
+    "price_mxn": 5200,
+    "warranty_mx": "revisar",
+    "banamex_mention": false,
+    "source": "Google News · Ofertas Pixel MX",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQazY2QXZhUGlBVnNOLWRmZkVCTjZ4UmFIUC1xeUpPY2lVNndWZ0RnYm9iUDIyeDJOOXhYY2ROQl9QLW83YzJieWJHSGhqTFhNRnowTlc3YmgzTmJnaUxHRVpYaGk5ZEJvS3VJczR1TWlVTVltZDBFVnh3REg0bEdVb2FmZ1dQUEpVUXl3NjNhWmRMbUJtWDF2Ymdsd1FHeEJzSnM3amxVdzZkWHlVV2swd1pzLVBHeGJGUEd2ZDBBSlFwc28?oc=5",
+    "lines": [
+      "manuel",
+      "jael"
+    ],
+    "compact": true
+  },
+  {
+    "id": "seed-pixel10pro-ref-2026-11-28",
+    "date": "2026-11-28",
+    "model_id": "pixel-10-pro",
+    "model_name": "Google Pixel 10 Pro",
+    "title": "Referencia mercado MX: Google Pixel 10 Pro (verificar garantía nacional vs importado)",
+    "store": "Doto / Mercado MX",
+    "price_mxn": 15269,
+    "warranty_mx": "revisar",
+    "banamex_mention": false,
+    "source": "Referencia Mercado MX",
+    "url": "https://www.amazon.com.mx/s?k=Google+Pixel+10+Pro",
+    "lines": [
+      "manuel"
+    ],
+    "compact": true
+  },
+  {
+    "id": "seed-s26-palacio-2026-11-28",
+    "date": "2026-11-28",
+    "model_id": "galaxy-s26",
+    "model_name": "Samsung Galaxy S26",
+    "title": "El Palacio de Hierro: Samsung Galaxy S26 desbloqueado (Black Friday 2026)",
+    "store": "El Palacio de Hierro",
+    "price_mxn": 15749,
+    "warranty_mx": "oficial",
+    "banamex_mention": false,
+    "source": "Promodescuentos Celulares",
+    "url": "https://www.promodescuentos.com/search?q=galaxy+s26",
+    "lines": [
+      "jael",
+      "manuel"
+    ],
+    "compact": true
+  },
+  {
+    "id": "seed-pixel11-amazon-2026-11-27",
+    "date": "2026-11-27",
+    "model_id": "pixel-11",
+    "model_name": "Google Pixel 11",
+    "title": "Referencia Black Friday MX: Google Pixel 11 256 GB en ofertas Amazon / ML",
+    "store": "Amazon México",
+    "price_mxn": 13850,
+    "warranty_mx": "oficial",
+    "banamex_mention": false,
+    "source": "Referencia Mercado MX",
+    "url": "https://www.amazon.com.mx/s?k=Google+Pixel+11+256GB",
+    "lines": [
+      "manuel",
+      "jael"
+    ],
+    "compact": true
+  }
+]

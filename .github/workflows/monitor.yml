@@ -1,0 +1,41 @@
+name: Radar Smartphones MX (Monitor Automático)
+
+on:
+  schedule:
+    # Corre cada 6 horas (00:15, 06:15, 12:15, 18:15 UTC -> 06:15, 12:15, 18:15, 00:15 CDMX)
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar monitor de precios y ofertas MX
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/monitor.py
+
+      - name: Guardar cambios en histórico y PWA si hubo novedades
+        run: |
+          git config user.name "Radar Smartphones MX Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data/radar.json docs/data/history.json docs/data/alerts_sent.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos en los datos."
+          else
+            git commit -m "chore(radar): actualización automática de precios MX"
+            git push
+          fi
