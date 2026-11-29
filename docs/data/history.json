@@ -1,5 +1,24 @@
 [
   {
+    "id": "galaxy-s26-el-palacio-de-hierro-samsung-s26-desbloqueado",
+    "date": "2026-11-29",
+    "model_id": "galaxy-s26",
+    "model_name": "Samsung Galaxy S26",
+    "title": "El Palacio de Hierro: Samsung S26 desbloqueado",
+    "store": "El Palacio de Hierro",
+    "price_mxn": 15749,
+    "warranty_mx": "oficial",
+    "banamex_mention": false,
+    "bbva_mention": false,
+    "source": "Promodescuentos Celulares",
+    "url": "https://www.promodescuentos.com/ofertas/samsung-s26-desbloqueado-1214185",
+    "lines": [
+      "jael",
+      "manuel"
+    ],
+    "compact": true
+  },
+  {
     "id": "seed-pixel10pro-ref-2026-11-28",
     "date": "2026-11-28",
     "model_id": "pixel-10-pro",
