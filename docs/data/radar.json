@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-02T17:49:45Z",
-  "updated_at_mx": "02/12/2026 11:49 hrs (CDMX)",
+  "updated_at_utc": "2026-12-03T17:56:06Z",
+  "updated_at_mx": "03/12/2026 11:56 hrs (CDMX)",
   "profiles": {
     "manuel": {
       "name": "Manuel",
@@ -65,7 +65,7 @@
       "best_mx_observed": null,
       "best_official_observed": null,
       "observations_count": 0,
-      "live_deals_count": 3
+      "live_deals_count": 6
     },
     {
       "id": "pixel-10-pro",
@@ -127,7 +127,7 @@
       },
       "best_official_observed": null,
       "observations_count": 1,
-      "live_deals_count": 2
+      "live_deals_count": 7
     },
     {
       "id": "pixel-11",
@@ -210,7 +210,7 @@
         "compact": true
       },
       "observations_count": 1,
-      "live_deals_count": 14
+      "live_deals_count": 38
     },
     {
       "id": "galaxy-s26",
@@ -293,7 +293,7 @@
         "compact": true
       },
       "observations_count": 3,
-      "live_deals_count": 8
+      "live_deals_count": 19
     },
     {
       "id": "xiaomi-17",
@@ -340,7 +340,7 @@
       "best_mx_observed": null,
       "best_official_observed": null,
       "observations_count": 0,
-      "live_deals_count": 26
+      "live_deals_count": 25
     },
     {
       "id": "galaxy-s25",
@@ -386,7 +386,7 @@
       "best_mx_observed": null,
       "best_official_observed": null,
       "observations_count": 0,
-      "live_deals_count": 3
+      "live_deals_count": 1
     },
     {
       "id": "galaxy-s27",
@@ -477,13 +477,13 @@
   ],
   "live_deals": [
     {
-      "id": "galaxy-s26-comienza-en-m-xico-la-preventa-de-la-nueva-serie",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "id": "pixel-11-ni-iphone-ni-samsung-el-nuevo-google-pixel-11-q",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "kind": "noticia",
-      "model_id": "galaxy-s26",
-      "model_name": "Samsung Galaxy S26",
-      "title": "Comienza en México la preventa de la nueva serie Galaxy S26 - samsung.com",
+      "model_id": "pixel-11",
+      "model_name": "Google Pixel 11",
+      "title": "Ni iPhone ni Samsung: el nuevo Google Pixel 11 que Walmart vende mucho más barato y tiene IA avanzada - MDZ Online",
       "store": "Samsung",
       "price_mxn": null,
       "warranty_mx": "oficial",
@@ -491,17 +491,198 @@
       "bbva_mention": false,
       "bank_promo_mention": false,
       "temperature": null,
-      "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXFxRHVlNHh1RXptQXUzUkg0UHlYXzlwdlljWkJMQnZNQkhCR0FpQy1PQk9raWhWRnNBNVRNdWlQTmZGUTIxSnpCS0JrRlpNSW1rTzFTbUc0dm1QblFDaHRYMjlPZGx3STdRQS1HYlpjVEFzemdhTWpuenc5MU1WNlVNdVZCeEhzNm1YMzVsTUQ?oc=5",
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbmdKb09DSGRSNmh0R0hRa1JyWHJhR3VKbTVWekU4alFGYjBPZDFwd0h6VkQxZEZ0dFpUWUlEV2FiazJuamMzaDVRcjkza0xCUWFTYUN3X1Ytdk84U1JxLWRGeDJBcnNFMzBTeE05cVJjMFd0eVZ6MU1YeHFkRlBFUy03N0NETVZkMHhZZ3l0OUZHaFhYVklaR0JpbXljcmRndDJ0ekRUNWVsRDBEM1k1OFZGSGdGanlVR00wRVFwZmN2eDQtODNfVTZUVi1KZTc2eXdhbTdjTkhYNjdIZXhzYnRMeGp5U21vRmtj?oc=5",
       "lines": [
-        "jael",
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-10-pro-ojo-a-la-oferta-liverpool-tiene-el-google-pixe",
+      "date": "2026-12-03",
+      "pub_date": "Sun, 24 Aug 2025 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-10-pro",
+      "model_name": "Google Pixel 10 Pro",
+      "title": "¡Ojo a la oferta! Liverpool tiene el Google Pixel 10 Pro en su mejor precio en preventa - Chic Magazine",
+      "store": "Liverpool",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDNfMm1keVRhWFlKOHZXb1RBSGhIRVRDX2szREVSY1JZcmF2cDBXdV9Qak0wZkM2dmFheDlLWm0yRFhRdmVVRG9ZTHlJbEJ3d0NCX3FNc0wySjZMejdraGhIbXpWZUJPNERrYVdjbm95cGM5X0dvbXNqU0pNYjhITDd2bW9Bb3FwLW41cVdpUGdhNURWVkxKSGtic2lPXzBPRDYzTHpJS2cwT1F3?oc=5",
+      "lines": [
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-11-mientras-todos-esperan-el-pixel-11-que-sale-el-1",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11",
+      "model_name": "Google Pixel 11",
+      "title": "Mientras todos esperan el Pixel 11 que sale el 1 de octubre, Liverpool remata el Pixel 10 con $6,000 de descuento y hasta 24 MSI - ADN 40",
+      "store": "Liverpool",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": true,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQQXhEcl9BaXd3eWtSUjFVaU5LLUhtaXhkcW9HUFlETWpLc1NwQTBLUmFIdmlNYkZzamVMVk12Q1lXb2JjOWMtTXRiTV9XVzVuclhscXdKUFVmaFFCQk9hdVJ4LU5HOEVfOEFiNXJnUF8xWUxINzNrZEk3R0doS1JLSTJOUlVacTQ1eFBlTTA5cjRvbXJIQVl6bV9ZUFRWeDJYY3FEbDhfa3JieFV0aG0xM2pzc21KYk5MN2JyZ3JCbGJLWFppd080MmptMXpycGlvaEVYY3cxdEd2UUtxZDc1T1dhRERNMTRfSlNxdThMdkpzNElCdmZnRmctNTk4RFZF?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-10-pro-mientras-todos-esperan-por-el-google-pixel-11-l",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 18 Aug 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-10-pro",
+      "model_name": "Google Pixel 10 Pro",
+      "title": "Mientras todos esperan por el Google Pixel 11, Liverpool remata el Pixel 10 Pro OLED con más de $9,000 pesos de descuento - ADN 40",
+      "store": "Liverpool",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeDBBMjRzaTE0OWZnMEd5VWdzdFRYQWdEWDl5LXNoelphUUE3XzF3RXBHMkVjZ05vSGZRemNpLUJoSnFKWTh5eWh5Z25rOHNkcktuY3A5M3BrRExXWmtpUnNxbXZMTW11Ym9tTTJjb3A0VU1neGhzRUpVVkV2UnpoLVBicEhCb3RJMmlpdmxVa1NidVBKbmJUMm9heHZiRTNEeFdKYk54SmdoOHNzUzhXcnBtZTJ1LVhJLV9mVFBpLTZxRElwSzF5NmdhNS13ZU5iQVZjU1prSWRkUzdzQzlCc3VjZll1dmZfM09nYlJaWEdKdmZ4MTIw?oc=5",
+      "lines": [
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-11-pro-el-pixel-11-pro-oled-ya-se-vende-en-m-xico-walm",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11-pro",
+      "model_name": "Google Pixel 11 Pro",
+      "title": "El Pixel 11 Pro OLED ya se vende en México: Walmart lo tiene liberado y con 18 MSI - adn40.mx",
+      "store": "Walmart",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": true,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUUhCeWJaSzY3UFQ5RzkzOXVfeXJZZVJ0OUpwdnQ1bXBxYl81YnI2bGpwSDkzak9UTEwwSUg1bDhvSFVQanQ4Rm5hNFNuOEtQMmRIYjVwT2xZYzMzUHZjWGpZQmdWRmc4SUlzM2ZMckt2WnRRaktvbTVtTlFwMkxQNXUtRkoyREN4ZU0wX2JXQVlZMFRuRTYzZG9aajZxTmNWem1jdXVtUFYzYVZrQVMzYTdhZ1NwUmQ2RDJzWjliTTNhQUFGS1E?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-11-google-presenta-la-nueva-serie-de-tel-fonos-pixe",
+      "date": "2026-12-03",
+      "pub_date": "Fri, 14 Aug 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11",
+      "model_name": "Google Pixel 11",
+      "title": "Google presenta la nueva serie de teléfonos Pixel 11: Aprovecha los descuentos y MSI de estos Samsung - Debate",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": true,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGRFV1VKandLWFRRYkFVSWxEN3EwcnAxVkxnM2N5QnJWSjVHLWdkd0piOFdwNHdHVFk5ZWhJSWJRdnNTOXYxN0VFREdyMzZsMWNHWnV0dG51cnJjeGVEUWJTblhFZEc1NVNEZVZGNTU1SFVQT19Mb3lReFo5Nmg1VnRudzhvc3FwYUxYcGpLamFiWTRQdk1BaktvMmlqcVNLWVRodDRwNkhIcW5DY0hwbkZTWm5TeEEzbDhBTWl5ODg3TFpXVW9TbmFmb2doUHVZT3dCMXNObUd4LVcxSFhDVWRSSUd5VTItUVpIZg?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-11-pro-google-pixel-11-pro-vs-samsung-galaxy-s26-cu-l",
+      "date": "2026-12-03",
+      "pub_date": "Sat, 05 Sep 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11-pro",
+      "model_name": "Google Pixel 11 Pro",
+      "title": "Google Pixel 11 Pro vs Samsung Galaxy S26: ¿cuál conviene más comprar en septiembre? - PostaMx",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUmd5Wi1NX05kQUpPME1ELXQ1UnU1TThXNHBNWTM5bE5KanptNC0tMDBlS3VTcEpMd1U0NFEwc2lGSHdibW5EbV9oWEktMUFNWGFxcDdPb3pIRVZNNG1XdEVwdFRpcWYyMnBwc2hUZG84V1MzMGFkcm43akdiR0VhZk82TDR3RG1MZTkwMjNDbGhoRHNFTkZqU080Q1NRd193b3oxdFB0ZmZpQm13NDJuWm5ibUhacDJ6amREWmRJNNIBxAFBVV95cUxQMVBpanhxdXVMRnVXVkllOGpCamlQOFRhcWFpS1VoOGhMb2w4ZVByekRyQzl0RUFwbFA3UTdlcURMajNteEVYeWhTLWZPOElKdUhLeGQ0N2g2M0lleDcwbjFQZW1GZU9kYTZ5RzlyY3ZoUTgyc0RnSDRsakd2aTludEczSEhHOVViOHpZcWxQOW1WYVdFQU1Bc201N1ZlcVFwVXJOVUhkT2doazAwVnBJU0k3Rko3V2Q5U3lTOGVTNkRLQ3Jv?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-11-el-samsung-galaxy-s25-fe-es-la-mejor-alternativa",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 15 Jul 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11",
+      "model_name": "Google Pixel 11",
+      "title": "El Samsung Galaxy S25 FE es la mejor alternativa al Google Pixel 11, con 24 MSI y descuento - Debate",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": true,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT3pCdGtUNjdVUlktVlZtNVRQemZJeXV1bE9JTHM1dVY3cFVlVDI2TE95MGVvZDBlUWt0cXNfQUc5M3JwTUNXUktRZm5qNzBwcEVTR1NYQmRfTzJZcVNJTmJ1ZGk2ZVIxQm9qOERjdEYyaEpVYl90R2c1cTg3VW5YTk1jWjRJcEFmZWJqSEllTVZqOThSb3dIVGtJdXk4SkJYNWlpaS1DNGdMYnhVWXJkUHVUQVRvNllRVDF3S0JON2M1eHdveDlkNmFVQmFsQ0dTcDlvSEFUckJwbFo0cjNv?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "pixel-10-pro-la-mejor-oferta-para-comprar-el-google-pixel-10",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 27 Aug 2025 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-10-pro",
+      "model_name": "Google Pixel 10 Pro",
+      "title": "La mejor oferta para comprar el Google Pixel 10 Pro en preventa en Liverpool - Periódico Correo",
+      "store": "Liverpool",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORjU4N1JpdGFEUUk3Q011djJ3QmxUdENEVkczX2Jvcml2NHdTdnVGVU5hQk5WWHdhZS10RDRQcWhqamJMQ0pOX3JfclRpMS1XWEU3cHpxTVpIaWc2YVVBNkVySmZ5MTZvMHFQS2Z2azhWRHJnMTVNUVRSSUNYbW8tS3J0N0hDMldmOWlXNjVfSVBqUk56ZmlFZzhoV19DQnVsejZFMWIyNmcyb0ZUVWpnb0tmTUdDYXpVTGlFMm9tUXlUWjNuYkZXVTBKRUxsQzVVenfSAdcBQVVfeXFMUE14V1NBS3JSekxaZ0dpM09MU25NRlRXUldaZzNaZXZEeG94c0xvLXVRRFJPd3NHakg4Zm15azdqY3JGdkwwWUJHR195NWlyaGIxQXZpQmdhUmwyZHdCdXJ3cjJ0OTVmRzZGUGZ4djVkaVpBVFR1Nk5nSS14ajNMN2N3Y3podllnb21ZZXNfcHU4a3pvM19qUGZnbUxwczVfTEJFZXhnWEZtYmRrSnpUTzlBVWpfOFNMOTdxSlNkd0w1U3d5amV5SkZMRHZFUVRYRkFYV0lTUHM?oc=5",
+      "lines": [
         "manuel"
       ],
       "compact": true
     },
     {
       "id": "galaxy-s26-samsung-galaxy-s26-al-precio-m-s-bajo-de-su-hist",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 21 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
@@ -523,8 +704,31 @@
       "compact": true
     },
     {
+      "id": "galaxy-s26-todo-el-cat-logo-de-celulares-galaxy-s26-de-sams",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Todo el catálogo de celulares Galaxy S26 de Samsung explicado. Qué diferencias hay entre cada modelo y cuál se adapta mejor a tus necesidades - Xataka México",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZ2RXR2VYcHJrVWIxU3ZzY0tBWGJiMk5VVzRYUWh1ZzVIb3pBeFFRY19hSzVtc3ExV1k0RkFTX1ZPNmtrQ2YzQ3JVaUg3Z3U0cU9TNjJtUmlvTTVBcjQwZmFHcWw2b1JZSlo1ZjUzR2QyRURRdmppU0RnQnFINDBraWFVQmlsbHZqSmdxUWZBd2ZUaDBGUXMxd0t6UFZhQnh5SnR2YjZyOElCcU8zV3JmcHBSb05paHlXUG1RT3NER3loNEFzZFcyNDhGSmhyUjlMVldxZlVvMlM1d1Q3UTNlZ0NxcDdhUGZIZnlzZ0s1T05BeURETXNlSDIwVDFocWFxNWN6UzJ30gGLAkFVX3lxTE1GSmxoVi1fM0paN2R5alBTVjNyS3NTNUVnNGtkdlRjcC05Sjh2VldTZXREYjllT3EyN2ROaVNEdWlSeHpNNWJrd2FWZDBnUkFEaU5oX2ZMVUJ2cVpMdGd5U1N6RG9TUEJDTTVOemY0UU1DY2NCUWZFbmtZemNac2FvNGNtbnVYdjFyMW1scXp6V2MtM2wzVXM1U1c1MlZScUoyNzcwNDZCMHAzb2JPWTVudzEzMjFKVjlpejJVQTdJU2hYNzZQT01tQWxYQ3k2SXdaUUFyMEYwbjRxQjFzaHV1NWhWOWo0RWdzOVJBNDVHMVp5dTVHNzd3ZnFyb2gyRzk0SEVGV1ZGNkNBcw?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
       "id": "galaxy-s26-amazon-remata-el-todav-a-nuevo-samsung-galaxy-s2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 30 Apr 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
@@ -546,8 +750,191 @@
       "compact": true
     },
     {
+      "id": "galaxy-s26-samsung-sube-hasta-us-200-el-precio-de-los-galax",
+      "date": "2026-12-03",
+      "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Samsung sube hasta US$200 el precio de los Galaxy S26 por la escasez de memoria: así quedan los precios - Bloomberg Línea",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM1NrNExFa05TcUFRYW55c0N2eVBCbjNReklKWFN6QmY3eFRDVTBNeU05OEN4NkFSZE1zR1phTEFlTkhSb21sS0lPOXhrYS1sbjhHajM2VWxkUF8zb3lOcERhWTdUWFVTYk85YWxwZ1lyYUQ2RjI0YWZWSk9uSHRRS1plTENFWHgzdW1ZTE4tTkQyRm8zX3VaVlpRNTdRc0FsVHlSb212NUJBUml6bjRXTGpSYWVIcTRrbmVNaDdLRlNVRkRuVmxYYS16UGdrclVNNi1HWjJFV0g2d9IB7gFBVV95cUxOcVlnS1JhQ1VNb1ZEYXA0YUlSMjVic0Jodlo1Q3hSN3VUYmtlVlJQaGdxT01RaHc1R3VXa0w0MTgtNU1IS3RPeHFMNFpJc0hFSjEtcmF5eE45R1hTTmZVNVh0NHVPZE9laDBXazlIVnlhSHBFaFNKcElMcmJkdVlvaDFNSEUzcnFVNjN1WGYwTGU4Z0ItaUNFdWhvMWpkV3VhMFZJOEw2Y3h0YjlybjZPNWRMbjhIRlJiNzVEb19oY2ZPdjY1X1hvTHdIZVZhTldKZk52ZFg1ZE1kaGZkd2RYdGxzN0h6M1VxcDhiMS13?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s25-honor-lanza-smartphone-honor-700-con-pantalla-tr",
+      "date": "2026-12-03",
+      "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s25",
+      "model_name": "Samsung Galaxy S25",
+      "title": "Honor lanza smartphone Honor 700 con pantalla trasera: precio, características, competencia con Xiaomi 18 Pro y Samsung Galaxy S25 - InformaBTL",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZsbnhIUEM3Z1Z3WlJialI0R1JZSk5yUzBXRElNRmt3MDBGRWFDMUN6Q1VKeE1kSmdXYVdMRUxsM2ZjaklxUENvNWJOSVBTNTRoSlZmT19xd05tU2RRQlRNWjZhSFhoM3dIMElDbG9qM2l2eXdmTmYxY3JBejJGVlY5Wm5tWjYybXBCSWJ6NDNfcDRmbEZxRXpBX0RtNk5EbnlsdjNtOUtXREZmUk53Q29OUVJGQkpacDRIZ0FNSXdUM0VhdVBib1dXOE5aUlJ3REhfTGNlYk5WUE9zeTlNdEFpeGJlckJMUG44?oc=5",
+      "lines": [
+        "jael"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-por-tiempo-limitado-amazon-remata-el-samsung-ga",
+      "date": "2026-12-03",
+      "pub_date": "Sun, 28 Jun 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Por tiempo limitado: Amazon remata el Samsung Galaxy S26 a casi 10 mil pesos de descuento con las ofertas de Prime Day 2026 - Xataka México",
+      "store": "Amazon",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYWxiU0ZrdWdBNVdOZW56YnE0Y0ltSlFtRFNDckhGOThrX1Z0ZE9CZ2ZwbHgzRWFrVzhXaTV3RE00NHFReDZNYWtUMnZTZnBYdTdEa21RbVVIZEFyT3k2Y2RGSEdIN1pFM01xUi1MWF9YdmJkSWI4aEtDOTVVUEJmUGlqdjN5UnhxUVA1NDA0blBpLUFQQlVDbGxfRURqMlEzS2FWaFVnZWJMZlh5V2xldGZwZVFYMDB2ai1DZDZzSThtV2tqM0RsSXo3a09JVV8yM0040gHYAUFVX3lxTFByZ2poeUM2ellTWFJYbEZKZm4yMEhUQ1VpZUp6d0RXYTAtOVFQSGV5X2s3bFZfWmNQaFFmRDBTNHBmaWdHbEdlUTkyVlRZMXJxT2xDOTRDUmUyZ0pRbkpCcXJLMWtZUGNtSHNUQTY0TU1Fc3hIekN5aEdlRG8wMFJ4NHRJNkNIYVJCZEQtQTJNdlZLZTJRdlNLSmFOcERDZnJHVDlkQnRVSHlULUdqMEM1ekl1SDhqRlpGZjhSdnI3b1hHelQyRXp4Z1psM1NsLW5nRUQ1aVFNLQ?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-samsung-galaxy-s26-precio-y-fecha-de-lanzamient",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Samsung Galaxy S26: Precio y fecha de lanzamiento en México - Revista Merca2.0",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdEJPQno0ODhtS1FDM0VBSWx6el8wQ1hiQUN3YjVxWEJfckRXTTJqd0VnQ1BlbC1qclZZaGdkb0RoNGxGc2ZiWElrejBsVFRfOFZLaWNZbDJTOVo5c05ZbmtvRGtyRHFsUkh0SkNKZnBGWEdWU1FlRk05MG9FR2RjcE95bnVhd3dWVjdv?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-aumenta-samsung-el-precio-de-la-mayor-a-de-los-g",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Aumenta Samsung el precio de la mayoría de los Galaxy S26 - El Diario",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTZGVmNobk9iVDNEc2wyWWZyejVrNzdvemEzNkVLMlhWQk5PYnJLeDJWZkRhS2tzYnVxY1BxOVZrWDlpNEx4TjZ5UV9WV0xVcm96UDFyQTdhQUlLZ2JobV80d1kxUFNmRFdtWFR2bWdFeXRKYXJYWkF5U01GeHE0NDVROGZNWHhwZXloNXJEUzFsXzhsSFBxX3NhUmp5cklnU1JHc3d3VTV2eWR1ZlHSAbMBQVVfeXFMTUt0RXA0blJHeHhLN3RPSUttU1lJTWtKRVpsMmxHb2tsX1ZseXIzUDNRUlE5bXVCV3VvYjZTOHFZNFlFcmxUd3E0dm5CVXVyT3hxOGhNUEpUQ3NucmxTN0UxNDBmaXdSLTB2ZEwzNTZXMVc5M0cxNVoyTFlYWmNvLTdrdC1GbWVMTXN1MU1jRllaQl9SZWNLOGZRTVp1YUV2eUFvRm51bVEtQWd0ZGFlNWdHdUU?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-comienza-en-m-xico-la-preventa-de-la-nueva-serie",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Comienza en México la preventa de la nueva serie Galaxy S26 - samsung.com",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXFxRHVlNHh1RXptQXUzUkg0UHlYXzlwdlljWkJMQnZNQkhCR0FpQy1PQk9raWhWRnNBNVRNdWlQTmZGUTIxSnpCS0JrRlpNSW1rTzFTbUc0dm1QblFDaHRYMjlPZGx3STdRQS1HYlpjVEFzemdhTWpuenc5MU1WNlVNdVZCeEhzNm1YMzVsTUQ?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-esto-sabemos-de-la-fecha-de-lanzamiento-caracte",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 27 Jan 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "Esto sabemos de la fecha de lanzamiento, características y precio del Samsung Galaxy S26 - 24-horas",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFVvUl9pa3BBS0Z2V2NKNmdwR3NNOTNIX2JiNVJwNFFSR0xsNWkyUS1uMkpsVlFlZ2QyUkNUZmVlQ2xNRk1sUHFGZTJDNWhfZVp0aUlhOTIyTF9pOUFuVnAxY0tqVi1jVm9INkhqTWgwcDdSMTlVQm16Sy01R0NfTG5BckdPTGNMSXIwaXBXdnJHYUJuczNWU21yNlM3UG1PREtqVGNTVDlvdDlPQWVzcjVaNA?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-d-nde-comprar-el-samsung-galaxy-s26-en-m-xico-y",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "¿Dónde comprar el Samsung Galaxy S26 en México y cuánto cuesta? - ITSitio",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNUNsZmk0eS0xRUhXcGNzT1FmelA1Y1lEUmVob3ExY3ZYMHRPRVE2VTlvdXJaSm5jSklESXFnLUVXZDdweVRXX2xBSmVUN0ZTM0xpaV9uaHllWnRlZTNEakZxcVFzR1BkNFlZY1pwbThCOGdUaG1QVXlpVUlRaU04Q3lTbmpMSWxaZnNhcGtkUUg5RHR4S1AxZkQ5LWNUUm1BY2hPLQ?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
       "id": "galaxy-s26-amazon-m-xico-sorprende-con-oferta-del-samsung-g",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 04 Jun 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
@@ -570,7 +957,7 @@
     },
     {
       "id": "galaxy-s26-samsung-galaxy-s26-ya-tiene-precio-oficial-este",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
@@ -592,35 +979,13 @@
       "compact": true
     },
     {
-      "id": "galaxy-s25-samsung-tiene-un-nuevo-celular-gama-alta-en-m-xi",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 04 Sep 2025 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "galaxy-s25",
-      "model_name": "Samsung Galaxy S25",
-      "title": "Samsung tiene un nuevo celular gama alta en México que ofrece lo mejor de los Galaxy S25 por un precio más bajo - Xataka México",
-      "store": "Samsung",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOM3dISXFWZUloTW9VWXBnOW5ZQVNROEdGVWtJdHR5ZGpvUmxRZllwRFJCa25hZUlnNUdtbFg1UzdXZXV5RHhKUnVKRGNqRllBYU5HRk9GbmpvNldSX2xNSDNvQjlvR3VSdFQ5UTF2emRqMUlzRDZlMDI4Y1dSNlgwZG1ZQUdCSDJ1eF83VVUySHp1MU1KRzVHOVMzbGpCa1k2a0VaODVHbENYSDhmV2xvZHpQZWRGQ3IwaW1rZHJLRC1hTWxPNlcyMWl6a25UU1pIaVBFRVNnc2I5YjBD0gHiAUFVX3lxTFBrUHpEZUtfU0NYamE4ME9rd0ctcG9hdFkwejNZYnBzamdTV3RJTDBGT04yWU5xT3RfWDFEaWdIMWJNXzUwYUlkblRfN28tT1VYcF9LVUt1a1l0WWttcnZtTTVtM1djYWw1X2NuNHZkNllsUnFxQ0s1amM2aU1jLVZjZkZzRHQzUU1mOUhwelRmS0R0LWtMMFV0cmJkOUw1QU43OWJTUmJOa0RiUmhuMmd5bmVQRmlyUGZMVXNGaVJlaHExdkhzU2hqSV9ZYkNwYm5FQUtyTWRHVXZsY052V3ZUaUE?oc=5",
-      "lines": [
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "galaxy-s26-samsung-galaxy-s26-todo-lo-que-necesitas-saber",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 06 Nov 2025 08:00:00 GMT",
+      "id": "galaxy-s26-samsung-confirma-la-fecha-de-lanzamiento-del-gal",
+      "date": "2026-12-03",
+      "pub_date": "Sun, 22 Feb 2026 08:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
       "model_name": "Samsung Galaxy S26",
-      "title": "Samsung Galaxy S26: todo lo que necesitas saber sobre el futuro rival del iPhone 17 - GQ México y Latinoamérica",
+      "title": "Samsung confirma la fecha de lanzamiento del Galaxy S26 y detalla su apuesta por la IA - MARCA",
       "store": "Samsung",
       "price_mxn": null,
       "warranty_mx": "oficial",
@@ -629,7 +994,7 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZHpKcEx1LUVrbU5adkpjMXBEQUY3cVBob3NNQlJnUU5xOGV2UXoyY21EMjMyTlBTUUk4OUFYblp1aXhOMXMwaENqb21xTzJuVjJFLWZBZzZGX2hCc0JJdy1pUFZNeElkUEY0MXNBcHpnYjFBczJSc2FYX1UzUmZzMEJjNTduczhzYUpUcllLNTlQOHZvTEZTMnFqdWZvMng4WEdsS2ZnSnNJZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUERIckU0a2RJUXRfMkVPc09XUWtEYllOaXhmckJMcENUSEpYd3pzQ3l4NTRFNHdhY1hjWWliTTl1djNSc1lQb3lBWlJkclYwR0RnSHFScC1MS1UweVFwdjduVXhvdHdyWEF1TzJxZWhsNnRCMTEtNDNBbFpja3dSeG9B0gGCAUFVX3lxTE9tc0VmQWV6Smt2UXpEV3dvOEg0cGxGTGF0THVFbm5VMThpMFdDV2dNZEFCNTJFbW1mRlpZX2VrSmpDQ2FISlBWZ3NYUWFDRW5MYm1qNmVhNHVVbzhRRlFkQldVVXMyampCbEhlOHBKZFQtd2NIbTNuR0pHMkc5UTRubUE?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -637,57 +1002,13 @@
       "compact": true
     },
     {
-      "id": "galaxy-s25-samsung-galaxy-s25-an-lisis-mucho-m-s-grande-d",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 06 Feb 2025 08:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "galaxy-s25",
-      "model_name": "Samsung Galaxy S25",
-      "title": "Samsung Galaxy S25, análisis: mucho más grande de lo que parece a pesar de su tamaño compacto - Xataka",
-      "store": "Samsung",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTms1V3UydFBQdFR5TTBnTGVnYWgwMk5KZkh0R2dOZUJGaFk0clJXelp6SWhqaE5IYzZ2UDByTHNDMFVzYndJd1NqblhnRlNadFNZX0pVdWczRkY1TFlWY25WdllwVjQwa29LbWllazZnbjZDUnJMVXptdVpMV2Y2UHl4T0pIeDlzaEdBdXIxUTZNUUZ3VWVJWHV1bnltdDdT0gGmAUFVX3lxTE5WT0YyVkd4S1BrUW1yZ05WWkRzVzhUN2VQb1dyNVVwYWJYcDE0YWlfQWVpQ3BSMmxJd2RkZ2JMVTJsb3lJWUhRVloxSkVEdWV4SWdfaE9ZR1Q0X0RpZkxrcDF2c2xTcE5VSW01akM0SHNvTWE5TExibmJsWUY1NENXLTNyVGJ5bmRkYXRqX0hEVmcta0ZHUkRmSExwUWVsUGEtbEI4akE?oc=5",
-      "lines": [
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "galaxy-s25-comienza-en-m-xico-la-preventa-de-la-nueva-serie",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 22 Jan 2025 08:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "galaxy-s25",
-      "model_name": "Samsung Galaxy S25",
-      "title": "Comienza en México la preventa de la nueva serie Galaxy S25 - samsung.com",
-      "store": "Samsung",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdEdiVzhvOThiUzUxOV9EZnBXWkZtVTNKcjhMbWw5XzZMS3dHSldONlhLR3NRaXg0OUMyV0k0eFVFdG8zajFEQzNNRUtlZldYbG1IdmJoTkFyQ1dCSjJMMC1HNEt2U0E3SW9EZWdvTjdaUGpMV09GUlA2Nnh5NVJlcDE1RGpHSDRrWmxyV1B1U2I?oc=5",
-      "lines": [
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "galaxy-s26-samsung-galaxy-s26-en-m-xico-realmente-vale-la",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
+      "id": "galaxy-s26-vacaciones-gratis-con-samsung-la-revelaci-n-de",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 24 Feb 2026 08:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
       "model_name": "Samsung Galaxy S26",
-      "title": "Samsung Galaxy S26 en México: ¿realmente vale la pena su precio? - La Verdad Noticias",
+      "title": "Vacaciones gratis con Samsung: la revelación de los nuevos Galaxy S26 viene con viaje de regalo - Xataka México",
       "store": "Samsung",
       "price_mxn": null,
       "warranty_mx": "oficial",
@@ -696,7 +1017,30 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2pYaUtsUlg2cE1WUG43YVVDZ09zSk4tZWVoV19Rckd1dDYzV2MzQWNxd29kTTh4UmlseUMyZU5EVW1VNE5XU3luMC0tTktGLUg5UHNfSnpTSGd5LVJvUXprWDgtYnAyVFRlU0xxdGhrUHphQmV3bld0a042R3RXcHFIQlBuZ2hZRXA4cHk4YjZsU3PSAZsBQVVfeXFMT2pZM0JRSllyQVZjQUFuc19sSjlHalJmYmxuN0lfblczaGRITld6S1hOSXRlYjRBZXdxZ2R4b3g4R1Z1bDlRa1NCRTkwYVBsUlF0bFd0elJMdWwtQ212WEY0a1VhQm5YbGNUaXB5d3cwQmJMWU1HZ1drV0hyUnJpcmMtanFCbm0xRm1LY1VZbUFSdjdOa3cteXF1Qmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc3NBWVNLMmZOMFJOUE9hakdDWk1HOUF2MElnTGZBU1BmbDVQZEJrVW42ZzROdkJwNzhiNTlOeFJCeUZJR3JvS1R6UHlISWg4WFJjTjJzWEhDbDFiSFNkLWNqSFV5X0x1TlVqbnE5TEhhZUlIMHhHTkt3MFV3SEcyeGxDNmpEQVlGQ1EzTWJGTUFyMm96REw4VUpVLUQycEtESVJ5MnNVdUlNbXZ1UFMyTDJnekZGSGNNbzU4YzVod3XSAcYBQVVfeXFMTkwxOTZUdnpWUnQ4dm5HWGNidm9laU00UDYwemlWbDJxcTJfajJFY2xLT0xISnBDSldyeERvV0Z0ZHBzSDM4MmQydEFvU3kzTGZEX0I2MWQ4RnRFbmNNNmYxZUdRQ05LaElpV2xMMEhOVDFDMFBXeTRCSmVuTFFZTmVlSTVhZXNUZjJPaHdLM3ZtbHVLNlgwUDJQeUpfdE1feG5GeXNsQm1pcElvQzZjVVMwdFYwMlJQc0VBQlQ5bHhXTGp5U2NR?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "galaxy-s26-m-xico-tendr-a-el-samsung-galaxy-s26-menos-efici",
+      "date": "2026-12-03",
+      "pub_date": "Fri, 13 Feb 2026 08:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "galaxy-s26",
+      "model_name": "Samsung Galaxy S26",
+      "title": "México tendría el Samsung Galaxy S26 menos eficiente: Hay controversia por procesadores Snapdragon 8 y Exynos 2600 - InformaBTL",
+      "store": "Samsung",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Galaxy S MX",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMkF1SE5RQW5GZ0hiMmZtdGNBcEJuVy1lcXBpTV9TZGVNT09rQ1g3MjN0VHY4VXQ1cVlMbW1DNDgzS3VBYnRMV0lXMEQ3R3dlaGRCR2JraWJPaFZMWjJLNTd2bmYza29BRS1sdldXVlpEYW1oX2lnUzEyRHE3Z2tPcTdwYlgtSXZXYnV1VzdJNjVQYXFGUmhqTFQ4V0tQQl91QmJoWmVDRUlUQzY4Qk5pZW5aNUdtNUUxRC1GalhGWk4xUkcwVkRfNlE4UU94TXJ3ZS1mcGt5SE8?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -705,7 +1049,7 @@
     },
     {
       "id": "xiaomi-17-el-xiaomi-17-nunca-ha-estado-tan-barato-as-es",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -727,31 +1071,8 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-la-mejor-oferta-de-la-semana-el-xiaomi-17-baja",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 16 Jul 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "La mejor oferta de la semana: el Xiaomi 17 baja tanto que se pone al mismo precio que el modelo 17T - Mundo Xiaomi",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkE1ajExS0lLZlNYem96Y3NOV0R5QU1xNXp1bGwwT2FXc25kWEw2LXBuQzAweW9FUXFMOXBhV3BUajl1LVpLYXluRXJMTElEUnJvaVlLUHpNRGYta2otaDBIN0hnQXQtZFhaejNYd0Jkc1o0MXpCbWFPNUx4ZjlTdThsczJTRmNWeS1oNDI3T2poMGVCVkVfN3VvZzlNT2MzZTZTaTEyajV0Y3PSAbABQVVfeXFMTmp1T1BySWgtYmpTSnpXS1g4SUhsT2hrdzJMU1FWcDRGUGRuVXVJU1EtMXdmZEtTQ3RZOVVZYkE1bGNjOUZRVnhVNVJyWHk1U0JVUG5oOFBJSG1hbVBhVmhQYXR6TzE2ZU5yMl9iRXRab0hpeTZKR2t1V1RreHNPandyYzZianpHUktMTFBQMUI4LThMandfSjFxbnA1Vk5ZdmljUWMzU0pxamFzWUFJNlA?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "xiaomi-17-ahorra-xiaomi-17-rebaja-5-mil-pesos-en-walmart",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 21 Sep 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -774,7 +1095,7 @@
     },
     {
       "id": "xiaomi-17-hot-sale-2026-hunde-el-precio-del-xiaomi-17-en-a",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Sat, 30 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -796,8 +1117,31 @@
       "compact": true
     },
     {
+      "id": "xiaomi-17-la-mejor-oferta-de-la-semana-el-xiaomi-17-baja",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 16 Jul 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "La mejor oferta de la semana: el Xiaomi 17 baja tanto que se pone al mismo precio que el modelo 17T - Mundo Xiaomi",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkE1ajExS0lLZlNYem96Y3NOV0R5QU1xNXp1bGwwT2FXc25kWEw2LXBuQzAweW9FUXFMOXBhV3BUajl1LVpLYXluRXJMTElEUnJvaVlLUHpNRGYta2otaDBIN0hnQXQtZFhaejNYd0Jkc1o0MXpCbWFPNUx4ZjlTdThsczJTRmNWeS1oNDI3T2poMGVCVkVfN3VvZzlNT2MzZTZTaTEyajV0Y3PSAbABQVVfeXFMTmp1T1BySWgtYmpTSnpXS1g4SUhsT2hrdzJMU1FWcDRGUGRuVXVJU1EtMXdmZEtTQ3RZOVVZYkE1bGNjOUZRVnhVNVJyWHk1U0JVUG5oOFBJSG1hbVBhVmhQYXR6TzE2ZU5yMl9iRXRab0hpeTZKR2t1V1RreHNPandyYzZianpHUktMTFBQMUI4LThMandfSjFxbnA1Vk5ZdmljUWMzU0pxamFzWUFJNlA?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
       "id": "xiaomi-17-el-xiaomi-17-ha-bajado-tanto-de-precio-que-ha-re",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 17 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -819,31 +1163,8 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-serie-xiaomi-17-llega-a-m-xico-precio-caracter",
-      "date": "2026-12-02",
-      "pub_date": "Fri, 10 Apr 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Serie Xiaomi 17 llega a México: precio, características y su enfoque en la fotografía nocturna - UnoTV",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDNYVFNLXzdCaXlPeVJVcUFsNDNyVXNLSUl1V2E1ODhUcVJfZ1pjaExLSV9EdmZnZFBhNVY3RUI1dVhqUTYyQXBtVG5zWnN1RVB6SEx4aGZSMmlFZEV2NjRlMnZxa0tqdndRcDdQc2JWQ083RlZZSWI3Sm04WWlPRE5wcmhvSFZtLTU4eEdTeFItWF9hQmNmY3V3SFZkdTdnRHBDTVdYdTRQQWhqNkZEemMyLTlrZDdOMDNKUC1UbVRlQ0lsek14aGFMRU5obkFleEE?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "xiaomi-17-el-xiaomi-17-con-512-gb-baja-a-649-euros-en-amaz",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -866,7 +1187,7 @@
     },
     {
       "id": "pixel-10-pro-revent-n-en-el-precio-del-google-pixel-10-pro-e",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 24 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-10-pro",
@@ -888,7 +1209,7 @@
     },
     {
       "id": "xiaomi-17-si-esperabas-una-oferta-el-xiaomi-17-ya-desplom",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 01 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -911,7 +1232,7 @@
     },
     {
       "id": "xiaomi-17-pccomponentes-pega-el-bombazo-y-rebaja-el-xiaomi",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 20 Nov 2026 08:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -934,7 +1255,7 @@
     },
     {
       "id": "xiaomi-17-el-xiaomi-17-ha-bajado-tanto-de-precio-que-cuest",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 30 Jun 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -957,7 +1278,7 @@
     },
     {
       "id": "xiaomi-17-as-es-el-nuevo-m-vil-xiaomi-17-max-el-nombre-q",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 21 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -980,7 +1301,7 @@
     },
     {
       "id": "xiaomi-17-un-samsung-galaxy-mucho-m-s-barato-el-xiaomi-17",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 03 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1003,7 +1324,7 @@
     },
     {
       "id": "xiaomi-17-el-xiaomi-17-baja-de-precio-este-verano-convirti",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 19 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1026,7 +1347,7 @@
     },
     {
       "id": "xiaomi-17-amazon-estrena-nueva-oferta-en-el-xiaomi-17-con",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 26 Jun 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1048,31 +1369,8 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-los-nuevos-xiaomi-17-no-tienen-freno-y-menos-a",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Los nuevos Xiaomi 17 no tienen freno (y menos a este precio): baten récords históricos - Topes de Gama",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVllELS04QTItcXBlMHpSRkF3U1gzV1J2aVFtVlFsdG1jN3dYTDhnUFVfMmVxQXBnbUZKQWtnSENwRndnczFMV3J0VlU5NXJ5d3Q5TDQ2ZWpRZG13QVlwd2N5aGN1dG1SQlJLanlRNGFFS0lZQXJFcm83QUFNZw?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "xiaomi-17-adi-s-iphone-y-galaxy-el-nuevo-xiaomi-17-cae-de",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 11 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1095,7 +1393,7 @@
     },
     {
       "id": "xiaomi-17-la-mejor-fotograf-a-m-vil-baja-de-precio-con-los",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 15 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1117,54 +1415,8 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-xiaomi-17-max-promete-dos-d-as-de-autonom-a-con",
-      "date": "2026-12-02",
-      "pub_date": "Sat, 23 May 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Xiaomi 17 Max promete dos días de autonomía con su batería de 8.000mAh - El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2NtdWhLSzdQLS1WYVNGN0NKdjBfd1I1eS1vUXJIM1FyYkhOcThOOXpzcG12eThQSWdLZmF3elBuVEhFWFFWT3JyYWhjWW5FTDJObHZnd2ZlZ1RDMnJKUmEzVGoyZGVGcVp2Wl9XdlFOSnV4RDhHTjc2dHBCbWhkM0FvVU5PNHJMR2VnbjlLMThzMFJydjlvelV3?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
-      "id": "xiaomi-17-xiaomi-17-el-m-vil-compacto-con-c-maras-leica-q",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 22 Jul 2026 19:23:39 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Xiaomi 17: el móvil compacto con cámaras Leica que no te decepcionará - PcComponentes",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGZvdGl3YmVvWWZTcm8wb2ZxWDZUNk1DSGFLcU12WnJIaXJJQTVwX3QxVGkyNUpjc3NFTmdhc0lDaHJ0ME03cXJfbHp3QVBxcWJVUVczSG1vbVViMENfdzd3YmxoUWEyWFpNQ3JEQlRHc2FLTW1jX3pqWVBRTUhmMFJoVUVRaG0td3dROFVpZ2dqa0hqaDg2bzc0SDVkbFZZR1J4VU1n?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "xiaomi-17-el-xiaomi-17-y-el-google-pixel-10-a-m-nimos-hist",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 17 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1186,8 +1438,31 @@
       "compact": true
     },
     {
+      "id": "xiaomi-17-xiaomi-17-el-m-vil-compacto-con-c-maras-leica-q",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 22 Jul 2026 19:23:39 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "Xiaomi 17: el móvil compacto con cámaras Leica que no te decepcionará - PcComponentes",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGZvdGl3YmVvWWZTcm8wb2ZxWDZUNk1DSGFLcU12WnJIaXJJQTVwX3QxVGkyNUpjc3NFTmdhc0lDaHJ0ME03cXJfbHp3QVBxcWJVUVczSG1vbVViMENfdzd3YmxoUWEyWFpNQ3JEQlRHc2FLTW1jX3pqWVBRTUhmMFJoVUVRaG0td3dROFVpZ2dqa0hqaDg2bzc0SDVkbFZZR1J4VU1n?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
       "id": "xiaomi-17-el-xiaomi-17-a-su-precio-m-nimo-accesorios-idea",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 03 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1210,7 +1485,7 @@
     },
     {
       "id": "xiaomi-17-ya-es-oficial-llegan-las-primeras-ofertas-en-lo",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 29 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1233,7 +1508,7 @@
     },
     {
       "id": "xiaomi-17-xiaomi-17-max-d-nde-comprar-la-alternativa-xiao",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 27 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1256,7 +1531,7 @@
     },
     {
       "id": "xiaomi-17-el-xiaomi-17-max-ya-est-aqu-un-m-vil-muy-pote",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 22 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
@@ -1278,8 +1553,54 @@
       "compact": true
     },
     {
+      "id": "xiaomi-17-el-tel-fono-xiaomi-17-de-512-gb-nunca-hab-a-esta",
+      "date": "2026-12-03",
+      "pub_date": "Fri, 03 Jul 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "El teléfono Xiaomi 17 de 512 GB nunca había estado tan barato: cae a precio mínimo con una oferta brutal - AVPasión",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Qc1VYU2dhQ3hPXzN6VFFNVUNmdHAwSm11N0dITnl0RHdjRVM2S2JaZno0ZjlvZXVLaXpWQ3MtQ3E3QU9UcnR2eVBIQWt3R0Q4MmtTeENJaEFrMk1wUGUxQVhHT2VrMEpqdVJJZWxwNUpZaWhXSk1jUA?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "xiaomi-17-el-xiaomi-17-de-256-gb-baja-a-552-euros-gama-al",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "El Xiaomi 17 de 256 GB baja a 552 euros: gama alta con óptica Leica - AVPasión",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85V0IwUkJUaXRTODk2bWdUR3VOdlZZdGp2SE41RkdXa1d5NHZxei1vMFhvTmdnQ1YydXZrd1NxdTdIaWxFUHlJa3plaFdqLU1Mb0N6WEpzamI5b2M3Q1R3WTlDeWdOOGVQM0E?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
       "id": "pixel-11-google-pixel-11-ya-tiene-precio-en-m-xico-estas",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 07 Oct 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1302,7 +1623,7 @@
     },
     {
       "id": "pixel-11-google-pixel-11-llega-a-m-xico-precio-preventa",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 25 Sep 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1325,7 +1646,7 @@
     },
     {
       "id": "pixel-11-google-presenta-su-familia-pixel-11-y-esto-es-lo",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 25 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1348,7 +1669,7 @@
     },
     {
       "id": "pixel-11-google-pixel-11-lo-que-sabemos-de-su-precio-ca",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 14 Jul 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1370,8 +1691,31 @@
       "compact": true
     },
     {
+      "id": "pixel-11-google-pixel-11-fecha-de-lanzamiento-precio-y",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "pixel-11",
+      "model_name": "Google Pixel 11",
+      "title": "Google Pixel 11: fecha de lanzamiento, precio y características - El Informador",
+      "store": "Tienda MX",
+      "price_mxn": null,
+      "warranty_mx": "revisar",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Pixel MX",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWUJpTU1WOUtYNlpIZHVFTnRLME1qSGR1a1dUdXJMbjVaRE9RenUxTVpsNjAwaVEzcHNWMXg0RXdTZXhoUEdjRzNsLWZBOUl6N19Fb3A4WVRsS01Kek11TUdaZEotU2RKVmM5ZFJvNGZacEYtWFlhcjZtWm14azVfa0oxOElQZ0w2aHBxSWFkVWlUWDMxNGNra0prN2RIblJvREJ5cU5qTHExSTc4bE9rWTFiOUYxc2Mw0gG-AUFVX3lxTE5LOVA4VjBNTEZtMUdEX0RuSThjb3ZRWkFpUDRXUVRab1dWWHNhS1lvX2dmTnVXNmdNbDdnSm12VWVnTW5kZmExcjFuemNjQlh2UjRvaHYxdXhITHRCSnEwMGNYU2lWV3lJSTJqV1lTbzFsU1RwMEdmWERsLWdJbmZMdzlWMmJObHZhWi16LXlZUEYwY2FOa24wdmZEN2xwS2hUald6MXdDeWFzOVotQ3FhZmE3ZHBadzZFX0wxNmc?oc=5",
+      "lines": [
+        "manuel",
+        "jael"
+      ],
+      "compact": true
+    },
+    {
       "id": "pixel-11-pro-pixel-11-pixel-11-pro-y-pro-x-ya-tienen-fecha-e",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11-pro",
@@ -1394,7 +1738,7 @@
     },
     {
       "id": "pixel-11-tel-fonos-google-pixel-11-en-m-xico-estos-son-l",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Fri, 21 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1417,7 +1761,7 @@
     },
     {
       "id": "pixel-11-google-presenta-la-nueva-serie-pixel-11-estas-s",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 12 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1439,13 +1783,13 @@
       "compact": true
     },
     {
-      "id": "pixel-11-google-pixel-11-precio-fecha-de-lanzamiento-y",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 12 Aug 2026 07:00:00 GMT",
+      "id": "pixel-11-pro-mientras-los-mexicanos-pagan-1-650-d-lares-por",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "Google Pixel 11: precio, fecha de lanzamiento y novedades de los nuevos teléfonos - Bloomberg Línea",
+      "model_id": "pixel-11-pro",
+      "model_name": "Google Pixel 11 Pro",
+      "title": "Mientras los mexicanos pagan $1,650 dólares por un Google Pixel 11 Pro, en Estados Unidos solo pagan $1,099 dólares - InformaBTL",
       "store": "Tienda MX",
       "price_mxn": null,
       "warranty_mx": "revisar",
@@ -1454,7 +1798,7 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRVhscUVieFdLQXpoZkhaN1JwcnFSak1mclEtX3pkSTN0N1RmQUZTZjRSUENsSTloVjU0NHpYbjBtak9JTUZiUlVpeW1fNmxfWTRVdUpoeWMyTU1aQkVMQjIzZzVZMmlmQjZxLWZFZTQwTktiRGhOYjBiZ3ktRmhHNllKalp5d0VBRFlLd2lXUFNuVG9RQzRhTTBoMl9iR0ZIdmgybTJoYm80U1ZwQUUzaGw3dFEtVVgzLTUxdVU2aXpHSTJY0gHYAUFVX3lxTE5adUZTZFg2T0NhTC1CRHo5T1Fvd21PdnZPSTJ1WURJWV9HQ0x6ME9mRzREZFRvSjYtRXd6SE9wcDNvVzNycTRYZzI2bVNtQjJTZlhrSVFQWHY4dlZ1Yl81Qm1Jb0dmbUhLa09VQ0hVb2NDOEJwbjNwWDlLcVM4M1hEd2FrdHp5ZHcxNWh3RmdvZFgwMUphSEE0ejZZTHhDcURkMVVLTFdFSjhPV3N6VV8wN2xYM2E3dTRuVnlTbjM5M09nZTBhY1gxNzVaVDc4WjVVaE03enBoTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFZRbnhSSnBHM1lrUWh2eWNNWHdrTHFsYmlzM09CajdJXzZDY3JPazZDRUxlOS05TGx1MnBITlppLVdvWUxuMTNFa0d1dGhUT1F5cWMzVzJKd1ZWZlRPR1dXdE9oWHlDODRxR3pSV2dIMnZpSkRRa25Pb1ZMc0VoSU5sWTZHRU82NF9qaHZMd2RIN3NNeXFfWEUxd0hITmp4dzRsWWMtbE1WVkRSelBFS3l0RV9PUXlBbWRIVFhlbWxWYV9hVG55SjRLSGxDclhnSlBoQg?oc=5",
       "lines": [
         "manuel",
         "jael"
@@ -1463,7 +1807,7 @@
     },
     {
       "id": "pixel-11-google-pixel-11-llega-a-m-xico-y-estos-son-sus-p",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "pixel-11",
@@ -1485,105 +1829,13 @@
       "compact": true
     },
     {
-      "id": "pixel-11-google-pixel-11-llega-a-m-xico-precios-y-fecha",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "Google Pixel 11 llega a México: precios y fecha de venta - InformaBTL",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Jbzk4Z204NGFqdmRyTXdjTE83MjItSTNCNkEzVmVWblBlaXdNMWh2X2EtVVR6NUUyaWtPdnktVFlTMFplMWp3NXEtZF83Vnhhd2VMOE01WWwzaUY4eThUdGczcC1wenk5NXdYUURnUUlET3Vmb0xJYQ?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-google-pixel-11-llega-a-m-xico-precio-fecha-y",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "Google Pixel 11 llega a México: precio, fecha y funciones de Gemini - Maya Comunicación",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlZOSzFybEJzZWxkZ0RoancyaHpWWWR3X3RNSFpKdHB0c3IwOGpTMVdrWlNRYnQzOTFvS1NkZGprOGVlOFNpbmVlQjVsSDBUV1VNTW5sd2k4ckJBRnNraVRVMlRBcU5fVHR0WkdBeU9IdHlGTjdGNzlLY3RlR3o3S2wyLUFSMjY2WDdzaURRRUVoTXZ5d0ZQZENoTHpUUGM?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-son-mejor-compra-los-nuevos-pixel-11-o-los-pixe",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 13 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "¿Son mejor compra los nuevos Pixel 11 o los Pixel 10 con descuento? Los comparamos frente a frente - Xataka",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUpBc2tKVnZEVk05QTFCLWxMVEJhb0pCSkdINkpmaDFsbW0zUXNJQ3pQZTl5b181em9Ib2ttRXMxdWk3bUkxcVFiNUI3STctWVlqXzZzbC1iazdqXzI4aTZ0SnFJbWJuandxQXp1VlJSN2hMOThCb3dsSTFDWjZ6MnFhZmN1TnpQOUdFY3JUcTUyMlZXX3Zrby1RN20xRVlRVHNMbmZqN3Q4TDDSAbABQVVfeXFMTjFKenB1TWxwaUJqQVhESk55cHg3QWV4eS14R0FyWlplc0hqcEgwblEwU0lHajZkcmRaLWhGeXRVaUZRYzRRNW1UelU4Y1hLdDhCTDdpMzNnQVFmMFF2TEtjMkxod2w5Zm5XdWlxLTZKTENDWDAxcHdOUS1KVWxoLXljaXRMbDVQVGZIamlkREl5ZG9XcDFhcGlqeTBXYXdIcWloVVRvazhhMGU5QzJIV2g?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-pro-google-pixel-11-y-pixel-11-pro-al-trono-de-m-v",
-      "date": "2026-12-02",
+      "id": "pixel-11-google-pixel-11-llega-a-m-xico-caracter-sticas",
+      "date": "2026-12-03",
       "pub_date": "Wed, 12 Aug 2026 07:00:00 GMT",
       "kind": "noticia",
-      "model_id": "pixel-11-pro",
-      "model_name": "Google Pixel 11 Pro",
-      "title": "Google Pixel 11 y Pixel 11 Pro: al trono de \"móvil con mejor cámara\" le han salido unos nuevos (y serios) pretendientes - Xataka",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUFrRXppLS11WFVaQ0RWazJaVVdkY19tU2tUU0RWOTdCdk5yU2N1S1hiQ1V5ZWRaVUpVT0xuYTR1Q1dMU2cyOGkzMDNtRXV1d09jY2lTdjRFN3oyNUZReC01N21tUG9GbVRSYmo3Rkg3SXp3SzlOUE9sUGdOU0llOWVnZWFnUHpzTEcwakRsbmdXRUhQNk84ZlhrTUg3SGxUZjMxTV94bE5QSGIzazZNclBB0gG3AUFVX3lxTE5FcTBGNHluaURPeFdLNU5vWXhtSWFDa1hjdERUeVdiN3BpZ3lQTkpnVWZIWDF3TUhtYVZPM0tTYnNSUUk5U3l0SWl3LUU3aWxqVHBFdFh0UExIN29KSDBRdzB0Rmc0Vzg3N1MxeU1NTDV1cHM5Tm1hNzN2bC1LTVlVREthekhKdUVpaS00c0ZqTW9FdWpFRHpvY0w0N2FQZnlGSy1SV29SWnhOTk5rWldJcGJIblFnRQ?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-google-confirma-cu-ndo-presentar-los-pixel-11",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "kind": "noticia",
       "model_id": "pixel-11",
       "model_name": "Google Pixel 11",
-      "title": "Google confirma cuándo presentará los Pixel 11: se filtran sus posibles precios - Infobae",
+      "title": "Google Pixel 11 llega a México: características, modelos, colores y novedades - ITSitio",
       "store": "Tienda MX",
       "price_mxn": null,
       "warranty_mx": "revisar",
@@ -1592,170 +1844,10 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOXBHSUM3YWJWVERrM182dGJHUXJ4bTZPaDJZYWNMcW1aaXlLUFhaV2lXWlVtREs5TnN3M1NXOUlVQndrYWNXclZ5aHVQc0laNWs3SkxRY1Q1YmlYTnFCTUxUVnNmXzdMS0tiVUcya0p4SWM1UlRnZnRjRWpPbTc2c2xLelo3MkxOTGk0MkJMZ0JJQmd4Qkt5OWZqOUJiTU1WRWVuQ29kYWhjeE1NUnM1SW5kOXBvWnFRZVNueNIB1wFBVV95cUxOd2c3dmY3LVZiVWZFUW1lNU52a2hHOWlERXl0WkpwS0pDbXVpSjdraGdfd3l5bmdZbkNoUF94Q2YzOHFHUU8wZVlGc25wVXYzeGk4X0Y3MTZ1aURlZXQ5TUpfQ3ZwWGlvWXNOSUxMOE9EcmVYQ3h2U1U5NXhTQWpkRTBVS0ktUVdwQlphWm5RY0xUc1pqRFd3bHp5UHJwM1hqUHR6dXpaazZEaFZJNWpKbXFxNkxVWUNlZkc1UHhObmxxWlBEdnZPSUw4RnBJNjJ0R0tVb3hvMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWZFaWpsMlhkUHlaSmx5VFNRaGE5bnNRMERRN3lkTHlEd3BxOFJfRU1UOW41NEJvUVloQU5URGpya09hSEg5ZFh2WnVHdDhxRlkya3lZNW5CeEJlby1naVlDT0x5QWZnWEVUZ2dZLV9tMHhFSkRjekdYT3RXSkdVdUVCdzN4dHA0eHF6S1FKZm9HeVo1NzFMd1g4aG5mY1M3eEtZd2FSbldJbFkydi1fQ0kxbFphZw?oc=5",
       "lines": [
         "manuel",
         "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-10-pro-google-pixel-10-pro-an-lisis-la-ia-marca-la-di",
-      "date": "2026-12-02",
-      "pub_date": "Tue, 02 Sep 2025 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-10-pro",
-      "model_name": "Google Pixel 10 Pro",
-      "title": "Google Pixel 10 Pro, análisis: la IA marca la diferencia en un móvil que pone el software por encima de la potencia bruta - Xataka",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnlqVTFaeWg3RDEtWV9Bd2RGaV9ucE5WWW5Qa3BGNlZpNEp3blFPTzNTUTVWbGZhd0E0WGM4Sk01c0ZhT2oxOHZTTTlRam8wb2pCTFVoUGgtenFmY3F3NEtuYW9pTm9tb3FpRGx3UTNHbmpQSjZ5dkk5b0pHc00zbnl1ek1odWZaNWQ5Q1V0WFE4OW5CdUh2aENZOUIzWW4ySTJTRDhTX0pjWTDSAbABQVVfeXFMTUdFUHBvOEhpeDZvLVI4dTB6RGdvOHZjY18zY3YtR0R3LTYtMlhZcjZiLTZCYkFyT1NNRU1iVDh6ZkJtWDVDUldtZXpFTzJNaHVfSXVKVkt6eFQzMzd1cUJuUXlSUXhrQlNZTlpDTnlzamNfSERUbkNKSl9jWWtrem52ZnltSU13aTluMHpkNTBkZU9YRTktYnhpVFktYk1YeFM3MUdibjg3TGRCc3RKbjU?oc=5",
-      "lines": [
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-google-pixel-11-llega-a-m-xico-precio-preventa",
-      "date": "2026-12-02",
-      "pub_date": "Sun, 30 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "Google Pixel 11 llega a México: precio, preventa y novedades - sdpnoticias",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmg4cS1VdlZxWW96TzQ2eHZEaEF4VVB5ZGk1OHloZjcxWnB3TVFCSURJbl9UYURBMEo1alVXLVk0REJqcGljbHY5VEdMOTQya241eEFOY0xnTm5nU082bXBHeHN1SmFhQmtsOXUteUl2YUhTLWR0RlJ1aTNTQTl0X1ZvQ3k0YjdjbFFHdk5SNzZ5UUNCeTdvRWlQcnFIcTg?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-google-pixel-11-llega-a-m-xico-conoce-su-precio",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 24 Sep 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11",
-      "model_name": "Google Pixel 11",
-      "title": "Google Pixel 11 llega a México: Conoce su precio y fecha de salida - Tus Buenas Noticias",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSXNUNDlkV2QyclZycVpSbXpuTjZfdjYwUTRpMUpHdHNXVHZ1T1EwQlY1c2g4Sl9PeUM0VXdRU0RiQUlZRW5oYk5NVld5WWdJUkZqcmhTeVhGM3F3dnRLbU5jLVpCU1ZYc2REcURPaUYxenYtSVJPTUJRSkFRakwxcTgzQ3hLU3dIdHZnaFg1V3o4OTBSeEJhRFY3SmFLT0lBZ0FSaWVlZ3F4LV9MMjRjSS0yY05QZVppcmEyQUFrWm8wejI5NmpDblhRZEVoMFnSAdQBQVVfeXFMUEwtSlFERFpid1dpU1U4ZUhDVUs3ZzNMOVZTMjNuQlhYWDlfMkV0bmJpVVIwSDI5R3BwRS1jQ2pYTWR4X1dVQTdqY0dhS0hfSU05dmRrcXpFSEdScHY1MUFlNXJrSzFsWmFEUVFjODJGdGxpWkZNdFFiaWw5aGQ2MkRleFJPbm5sbzRlSTFXdnJrV0lRYlhUMExIV3U2Qm1PSHpRZkdMakJwbXhucWQ3WVhrQlU2Tjc2OGIydExUOWswRlA4cXpxWS1VNDZyaFFxUkV5NV8?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "pixel-11-pro-cu-ndo-sale-el-google-pixel-11-pro-caracter-st",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "pixel-11-pro",
-      "model_name": "Google Pixel 11 Pro",
-      "title": "¿Cuándo sale el Google Pixel 11 Pro? Características y precio - Telediario",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Pixel MX",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0RPWnpLM1ZiZDUteTNWQmg1cFJVQWtjR2dXVWQ2VVUxTlVBbmFpSThiR090aUNxUVNibzBxSWpRa0ZEd0xKdnZSUUNlTU5xMWFKYlhjXzRSNnpmUDVaMEFmT1ZodnNrUmp4cm1wdHFXSXo1TmtHQ0VDM1ZscjUtOGxKUnlYX1FucXQ0VVJDa1VOcHdwcGJHbWpjWWlZMzAwU1hJeWF1R2xHQlFlem9heWQtONIBswFBVV95cUxPUGpzRmlEcEtBeVBSdG9rbTI0SDg0dU52SWU0VGZkd0lqUkd5TkVpQjJSWlAyaHRHTk5kQmd5dFV4WVR4ek5paG5aa3RVQ0RFRmRFcWx0QVpvUTJ3Y2xpMW5GWTQzX2tWZnY1eGQ0VEd2NnBEVll4cWhHbW5qcFhlcGp0SzBBbW1QVWs2ZTBFLXdTZjJ2ckduT28tc1p5Ny1EY0tHclotZERpZGlONHRLZUIxaw?oc=5",
-      "lines": [
-        "manuel",
-        "jael"
-      ],
-      "compact": true
-    },
-    {
-      "id": "galaxy-s26-galaxy-s26-en-m-xico-cu-l-ser-el-precio-y-si-s",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 25 Feb 2026 08:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "galaxy-s26",
-      "model_name": "Samsung Galaxy S26",
-      "title": "Galaxy S26 en México: cuál será el precio y si subiría respecto a la generación anterior - MARCA",
-      "store": "Tienda MX",
-      "price_mxn": null,
-      "warranty_mx": "revisar",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3dKdl9xTUY0ZFBGTXlUYmlNMGJBLUxmbldWcGhZamRkVzhQT21rd2ZTWEp3SHV5eFNIRmZ0bC1TRXRrSF9WMkJfcFl2WlZUX0sxXzd2Y2d0Y1hTMUpMMEEyN0lZNWQ4VTZMZmFlcUZjZ1JHMHRRZnVKcFpNdTBtbFVR0gGCAUFVX3lxTE9HX0MyVjlUaVl4T3UwandHZ0FRcXE3alM2NHkyOHloRjdRMDJ6M0xraUxVaUNpSDhWNVVWdWJkamVlTFpOcEdmMDZLdDVrclpIcXJ5YUZvUUtpLUhGZ1ZveVNGUlN0SHp1SGR0a1ZkN0w4dnRwNEF3S2U4OHg5aUdhOFE?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
-      "id": "xiaomi-17-aliexpress-pone-patas-arriba-la-gama-alta-con-un",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 19 Aug 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "AliExpress pone patas arriba la gama alta con un ofertón en el Xiaomi 17 - MovilZona",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "importado",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13bm91aGkxS0pVaHdNYUpQdE5zUWY4bmw5eFRKa3JGdExJSXhPUi10NXhISmtqY0xyaXNSaldzTG1RY2pfMWZ3a1l4MmhadHdqcW1sYkhiblZOSzY5WHppelY1VXh0TEdseS10Ymo5VjFLSVB3NWF5V2xCU1lsVk0?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
-      "id": "xiaomi-17-aliexpress-liquida-el-xiaomi-17-m-s-popular-con",
-      "date": "2026-12-02",
-      "pub_date": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "AliExpress liquida el Xiaomi 17 más popular: consíguelo hoy con más de 360 € de descuento con este cupón - ADSLZone",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "importado",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": true,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxaEFYd3Raam9DS3FCTDZQQjhZUTJ3bkhnZi1GT3hjTEkwOEd3Y2ZOczBTTjJBSnoyeldqeENkQU1Obmxxczc1Z0xuemhJU3pxcU53U3FQTkpnc2s2UjV6YWYzSkNTM0RNY0hZaW9NZ3YtUFdI?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
       ],
       "compact": true
     }
@@ -1857,7 +1949,7 @@
   "bank_codes": [
     {
       "id": "bank-costco-costco-cupon-de-descuento-1000-comprand",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 01 Dec 2026 00:16:26 -0600",
       "title": "Costco: cupon de descuento -$1000 comprando $6000 cok TDC banamex costco",
       "store": "Costco",
@@ -1873,7 +1965,7 @@
     },
     {
       "id": "bank-amazon-amazon-cupones-del-15-pagando-con-bbva",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Sun, 29 Nov 2026 12:04:45 -0600",
       "title": "Amazon: Cupones del 15% Pagando con BBVA, Banamex y Santander",
       "store": "Amazon",
@@ -1890,7 +1982,7 @@
     },
     {
       "id": "bank-amazon-amazon-samsung-galaxy-s25-edge-negro-256g",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 16:59:07 -0600",
       "title": "Amazon: Samsung Galaxy S25 Edge Negro 256GB Ultradelgado Premium (con BBVA + MSI)",
       "store": "Amazon",
@@ -1906,7 +1998,7 @@
     },
     {
       "id": "bank-bodega-aurrera-bodega-aurrera-motorola-edge-60-pro-5g-8",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 12:57:21 -0600",
       "title": "Bodega Aurrera: Motorola Edge 60 Pro 5G (8/256GB) a 18 MSI - con cupón BBVA + bonificación BBVA",
       "store": "Bodega Aurrera",
@@ -1921,24 +2013,24 @@
       "url": "https://www.promodescuentos.com/ofertas/motorola-edge-60-pro-5g-8256gb-a-18-msi-con-cupon-bonificacion-bbva-en-bodega-aurrera-1215176"
     },
     {
-      "id": "bank-walmart-walmart-samsung-galaxy-zfold8-ultra-512gb",
-      "date": "2026-12-02",
-      "pub_date": "Mon, 30 Nov 2026 07:32:52 -0600",
-      "title": "Walmart: Samsung Galaxy ZFold8 Ultra 512GB $23,424 DESPUES DE APLICAR CUPON Y BONIFICACION 10% BBVA A 18MSI",
-      "store": "Walmart",
+      "id": "bank-costco-costco-pantalla-75-miniled-4k-tcl-fire-t",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 09:52:59 -0600",
+      "title": "Costco: Pantalla 75\" Miniled 4K TCL Fire TV 75QM64L ($10,699 con TDC Costco Banamex)",
+      "store": "Costco",
       "banks": [
-        "bbva"
+        "banamex"
       ],
       "is_coupon": true,
-      "code": "WB18CYBER26",
-      "discount": "10% OFF",
+      "code": "VS178",
+      "discount": "$11,699",
       "temperature": null,
-      "source": "Promodescuentos Celulares",
-      "url": "https://www.promodescuentos.com/ofertas/samsung-galaxy-zfold8-ultra-512gb-23424-despues-dea-plicar-cupon-y-bonificacion-10-bbva-a-18msi-1215052"
+      "source": "Promodescuentos Tecnología",
+      "url": "https://www.promodescuentos.com/ofertas/costco-pantalla-75-miniled-4k-tcl-fire-tv-75qm64l-10699-con-tdc-costco-banamex-1215989"
     },
     {
       "id": "bank-amazon-amazon-10-en-laptops-con-procesador-inte",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 01 Dec 2026 12:29:01 -0600",
       "title": "Amazon: 10% en Laptops con Procesador intel y Windows 11 | con BBVA",
       "store": "Amazon",
@@ -1954,7 +2046,7 @@
     },
     {
       "id": "bank-sam-s-club-sam-s-club-cyber-monday-solo-hoy-30-nov-1",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 09:38:45 -0600",
       "title": "Sam's Club Cyber Monday: Solo hoy 30 nov 10% de bonificación + 5% adicional con BBVA",
       "store": "Sam's Club",
@@ -1970,7 +2062,7 @@
     },
     {
       "id": "bank-amazon-cyber-monday-2026-en-amazon-cupones-del-2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 09:12:08 -0600",
       "title": "Cyber Monday 2026 en Amazon: Cupones del 25% de descuento con Banamex, Santander y BBVA",
       "store": "Amazon",
@@ -1986,25 +2078,8 @@
       "url": "https://www.promodescuentos.com/cupones/amazon-cybermonday-2026-cupones-del-25-de-descuento-1215069"
     },
     {
-      "id": "bank-amazon-black-friday-amazon-nuevos-cupones-15-de",
-      "date": "2026-12-02",
-      "pub_date": "Sat, 28 Nov 2026 16:35:04 -0600",
-      "title": "Black Friday Amazon: Nuevos cupones 15% de descuento con Banamex, Santander y BBVA",
-      "store": "Amazon",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "15%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/black-friday-amazon-nuevos-cupones-15-de-descuento-con-banamex-santander-y-bbva-1214658"
-    },
-    {
       "id": "bank-costco-costco-apple-watch-ultra-3-gps-celular",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 02 Dec 2026 05:56:46 -0600",
       "title": "Costco: Apple Watch Ultra 3 (GPS + Celular) 49mm Titanio Natural Pagando con TDC Costco Banamex",
       "store": "Costco",
@@ -2020,7 +2095,7 @@
     },
     {
       "id": "bank-samsung-store-samsung-store-samsung-s26-ultra-512gb-p",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 15:09:24 -0600",
       "title": "Samsung Store: Samsung S26 Ultra 512gb - PayPal y BBVA",
       "store": "Samsung Store",
@@ -2036,7 +2111,7 @@
     },
     {
       "id": "bank-amazon-amazon-iphone-17-a-17-100-con-cupon-y-bon",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 14:48:27 -0600",
       "title": "Amazon: Iphone 17 a 17,100 con cupon y bonificacion BBVA",
       "store": "Amazon",
@@ -2052,7 +2127,7 @@
     },
     {
       "id": "bank-walmart-walmart-iphone-16-pro-max-256gb-desbloqu",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 14:18:37 -0600",
       "title": "Walmart: iPhone 16 Pro Max 256GB, Desbloqueado, Reacondicionado, Como Nuevo (con BBVA a 12 o 18 MSI)",
       "store": "Walmart",
@@ -2068,7 +2143,7 @@
     },
     {
       "id": "bank-telmov-telmov-celular-motorola-edge-60-pro-prim",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 13:28:34 -0600",
       "title": "Telmov: CELULAR MOTOROLA EDGE 60 PRO (Primera compra) | BAJA MAS LEAN DESCRIPCIÓN",
       "store": "Telmov",
@@ -2084,7 +2159,7 @@
     },
     {
       "id": "bank-walmart-walmart-samsung-galaxy-s26fe-256gb-bbva",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 12:54:57 -0600",
       "title": "Walmart: Samsung Galaxy S26FE 256GB | BBVA MSI",
       "store": "Walmart",
@@ -2099,8 +2174,24 @@
       "url": "https://www.promodescuentos.com/ofertas/samsung-s26-fe-256gb-1215175"
     },
     {
+      "id": "bank-amazon-cup-n-bbva-para-estrenar-laptop-con-amazon",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 00:30:22 GMT",
+      "title": "Cupón BBVA para estrenar laptop con Amazon México: 10% sobre precio ya rebajado y ofertas con hasta 15 MSI - Xataka México",
+      "store": "Amazon",
+      "banks": [
+        "bbva"
+      ],
+      "is_coupon": true,
+      "code": null,
+      "discount": "10% OFF",
+      "temperature": null,
+      "source": "Google News · Promos BBVA Bancomer MX",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW1yci1zQkZGeE1hOFI2cmdhMGtLdjRWUG96UEV6OWpSM0ItbnAxYzRLamZ1R3JDbnJsTXhVbVJpYlJ3R1hlTzdSXzk1U3BubVkzR25LSml5SUlQRkpxMk1uLVZYNmQxekZQLWZkVjlQUm96dmZFVWo4V05qSWpXT3FyT0s5OGZ2c2gwTUJqSXoyWGJsZWRuTXliX2xPclBRWTN3SG5qRzBUcnBfeXNNaTFmYlJ0UdIBuwFBVV95cUxNN0ZqM3hSTUZqb1NTSE9nb0hZem1jYjYxY2VFMV9nOTd4Um95YnlCdFEyRGlNejdBRUlZd0Y3U0Z5Zl91cmdzWHZUMmx1S3liRllRTzNuWHJRQTA2R3d1OTM4VlpyUTZKaEw2TXIzajdIelRSVDBYUVc5QUNGeUZVUXAxaXo1SXRRV2Z0T1k0VGM5VjFnWUg4Zms3ZHFidUdXeEtPa0duOTVheGhvaFFZaFp1b1h1SjI5bzJv?oc=5"
+    },
+    {
       "id": "bank-amazon-mega-ofertas-amazon-octubre-estas-son-las",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 06 Oct 2026 07:00:00 GMT",
       "title": "Mega Ofertas Amazon octubre: Estas son las promociones, códigos y ahorros con tarjetas BBVA, Santander y Banorte - La Crónica de Hoy",
       "store": "Amazon",
@@ -2115,8 +2206,40 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTU8tUzczOGlMYWhfcjdGVGJVY2Q3YUxoaEFCUE9tdDNDRTBBRG5keDFuX2stTzZ3V1JuQ0RFTHpsRktDLXNoM2QwSTVvWVd5QVVBeEJQRVBxMjExQllBcWxoMG5jMXFzSE5sTjdVSjFoZ2NlOXVYNG5uMllQbDB5V1M0UHlrZjBlUHFJSjcwX1JCb2VTM1dHMDEtdWRqa0std1NUb2xTSDZQejQwN0JtT3E4YVJHYlBrczBrd0l2OFZzaG11dUw2Q09IRlMyZXRWNzZ5SklxSi1kd1pRMGQ1RVJlODdmekdQYmwtU1BiMWc?oc=5"
     },
     {
+      "id": "bank-mercado-libre-mercado-libre-cupones-tecnolog-a-3-diciem",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 11:01:46 -0600",
+      "title": "Mercado Libre: Cupones Tecnología 3 diciembre",
+      "store": "Mercado Libre",
+      "banks": [
+        "general"
+      ],
+      "is_coupon": true,
+      "code": "PREVIAEXCLUSIVA",
+      "discount": "15% OFF",
+      "temperature": null,
+      "source": "Promodescuentos Cupones",
+      "url": "https://www.promodescuentos.com/cupones/mercado-libre-cupones-tecnologia-3-diciembre-1216017"
+    },
+    {
+      "id": "bank-mercado-libre-mercado-libre-cupones-del-d-a",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 08:51:20 -0600",
+      "title": "Mercado Libre: Cupones del Día",
+      "store": "Mercado Libre",
+      "banks": [
+        "general"
+      ],
+      "is_coupon": true,
+      "code": "PREVIAMAX",
+      "discount": "10% OFF",
+      "temperature": null,
+      "source": "Promodescuentos Cupones",
+      "url": "https://www.promodescuentos.com/cupones/mercado-libre-cupones-del-dia-1215972"
+    },
+    {
       "id": "bank-mercado-libre-mercado-libre-cupones-del-d-a-hasta-2-8",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 02 Dec 2026 08:54:51 -0600",
       "title": "Mercado Libre: Cupones del Día (hasta $2,800 de descuento)",
       "store": "Mercado Libre",
@@ -2132,7 +2255,7 @@
     },
     {
       "id": "bank-mercado-libre-cupones-mercado-libre-10-de-descuento",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 01 Dec 2026 09:43:37 -0600",
       "title": "Cupones Mercado Libre 10% de descuento",
       "store": "Mercado Libre",
@@ -2148,7 +2271,7 @@
     },
     {
       "id": "bank-amazon-amazon-cup-n-del-20-pagando-con-hsbc",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 20:03:06 -0600",
       "title": "Amazon: Cupón del 20% Pagando con HSBC",
       "store": "Amazon",
@@ -2164,7 +2287,7 @@
     },
     {
       "id": "bank-mercado-libre-cyber-monday-2026-mercado-libre-cup-n-20",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 17:01:02 -0600",
       "title": "Cyber Monday 2026 Mercado Libre: Cupón 20% de descuento con TDC Mercado Pago de 7 p.m. a 8 p.m.",
       "store": "Mercado Libre",
@@ -2180,7 +2303,7 @@
     },
     {
       "id": "bank-mercado-libre-black-friday-2026-mercado-libre-cup-n-20",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Sun, 29 Nov 2026 17:00:44 -0600",
       "title": "Black Friday 2026 Mercado Libre: Cupón 20% de descuento con Meli+ de 7 p.m. a 8 p.m.",
       "store": "Mercado Libre",
@@ -2195,24 +2318,8 @@
       "url": "https://www.promodescuentos.com/cupones/black-friday-2026-mercado-libre-cupon-20-de-descuento-con-meli-1214898"
     },
     {
-      "id": "bank-walmart-10-de-ahorro-y-hasta-9-msi-en-l-nea-en-b",
-      "date": "2026-12-02",
-      "pub_date": "Sat, 28 Nov 2026 20:42:12 -0600",
-      "title": "10% de ahorro y hasta 9 MSI en línea, en Bodega Aurrera con el cupón: BBSCYBER y en Walmart: WBSANCW. Vig. al 30/11/26",
-      "store": "Walmart",
-      "banks": [
-        "general"
-      ],
-      "is_coupon": true,
-      "code": "BBSCYBER",
-      "discount": "10%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/10-de-ahorro-y-hasta-9-msi-en-linea-en-bodega-aurrera-con-el-cupon-bbscyber-y-en-walmart-wbsancw-vig-al-301126-1214703"
-    },
-    {
       "id": "bank-mercado-libre-mercado-libre-cup-n-20-con-tdc-santander",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Wed, 02 Dec 2026 09:40:55 -0600",
       "title": "Mercado Libre: Cupón 20% con TDC Santander | Compra mínima $7,500. Tope de descuento $2,000. Vigente 2 y 3 de diciembre.",
       "store": "Mercado Libre",
@@ -2228,7 +2335,7 @@
     },
     {
       "id": "bank-amazon-amazon-20-santander-msi-compra-m-nima",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 23:03:15 -0600",
       "title": "Amazon: 20% Santander + MSI compra mínima $4,000 tope $1,000",
       "store": "Amazon",
@@ -2244,7 +2351,7 @@
     },
     {
       "id": "bank-amazon-amazon-cupon-20-afirme",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 21:18:48 -0600",
       "title": "AMAZON: CUPON 20% AFIRME",
       "store": "Amazon",
@@ -2260,7 +2367,7 @@
     },
     {
       "id": "bank-mercado-libre-mercado-libre-aprovecha-dura-segundos-les",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 10:22:25 -0600",
       "title": "Mercado Libre: Aprovecha dura segundos Les da $500 OFF en compras desde $2,500 (descuento máximo de $500)",
       "store": "Mercado Libre",
@@ -2275,40 +2382,8 @@
       "url": "https://www.promodescuentos.com/cupones/aprovecha-dura-segundos-les-da-500-off-en-compras-desde-2500-descuento-maximo-de-500-usenlo-ya-porque-esta-sujeto-a-disponibilidad-1215105"
     },
     {
-      "id": "bank-amazon-amazon-promoci-n-prime-35-de-descuento",
-      "date": "2026-12-02",
-      "pub_date": "Sun, 29 Nov 2026 09:02:31 -0600",
-      "title": "Amazon: Promoción Prime 35% de Descuento",
-      "store": "Amazon",
-      "banks": [
-        "general"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "35%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/promocion-prime-35-de-descuento-1214801"
-    },
-    {
-      "id": "bank-bodega-aurrera-bodega-aurrera-iphone-15-pro-max-apple-25",
-      "date": "2026-12-02",
-      "pub_date": "Mon, 30 Nov 2026 09:47:12 -0600",
-      "title": "Bodega Aurrera: Iphone 15 Pro Max Apple 256GB eSIM Azul Desbloqueado Reacondicionado con BBVA",
-      "store": "Bodega Aurrera",
-      "banks": [
-        "bbva"
-      ],
-      "is_coupon": false,
-      "code": null,
-      "discount": "10% OFF",
-      "temperature": null,
-      "source": "Promodescuentos Celulares",
-      "url": "https://www.promodescuentos.com/ofertas/iphone-15-pro-max-apple-256gb-esim-azul-desbloqueado-reacondicionado-1215085"
-    },
-    {
       "id": "bank-tienda-mx-promoci-n-hot-sale-2026-en-banamex-c-mo-f",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 19 May 2026 07:00:00 GMT",
       "title": "Promoción Hot Sale 2026 en Banamex: cómo funciona y para quiénes aplica la bonificación en México - Xataka México",
       "store": "Tienda MX",
@@ -2324,125 +2399,7 @@
     },
     {
       "id": "bank-tienda-mx-el-buen-fin-2026-qu-ofrecen-banamex-bbv",
-      "date": "2026-12-02",
-      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "title": "El Buen Fin 2026: qué ofrecen Banamex, BBVA, HSBC y Santander en cashback y bonificaciones - EL CEO",
-      "store": "Tienda MX",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": false,
-      "code": null,
-      "discount": null,
-      "temperature": null,
-      "source": "Google News · Promos Banamex MX",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVZjaDd6M1JieVlvTi1kUzRvX01PelhqZEVJSXRPNktvUjFrb3JhSE1TNFdhSnNLYzJieTBZZm5NU1ZYMmFkYzZDdldVbDFHQlNjTUtqcWFIRjdRdUppMk1iRm5hUHNlbkFNNTZzLXZjYk1YZ0xOaG9pdDZVek5DQ1ZteHgtd1pKcVVyRko3Z1ZXMkwzTDh4dWttdnpXTGZPUm54TEtQUQ?oc=5"
-    }
-  ],
-  "banamex_promos": [
-    {
-      "id": "bank-costco-costco-cupon-de-descuento-1000-comprand",
-      "date": "2026-12-02",
-      "pub_date": "Tue, 01 Dec 2026 00:16:26 -0600",
-      "title": "Costco: cupon de descuento -$1000 comprando $6000 cok TDC banamex costco",
-      "store": "Costco",
-      "banks": [
-        "banamex"
-      ],
-      "is_coupon": true,
-      "code": "VS178",
-      "discount": "$1,000",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/costco-cupon-de-descuento-1000-comprando-6000-cok-tdc-banamex-costco-1215385"
-    },
-    {
-      "id": "bank-amazon-amazon-cupones-del-15-pagando-con-bbva",
-      "date": "2026-12-02",
-      "pub_date": "Sun, 29 Nov 2026 12:04:45 -0600",
-      "title": "Amazon: Cupones del 15% Pagando con BBVA, Banamex y Santander",
-      "store": "Amazon",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": "BBVA15",
-      "discount": "15%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/amazon-cupones-del-15-pagando-con-bbva-banamex-y-santander-1214830"
-    },
-    {
-      "id": "bank-amazon-cyber-monday-2026-en-amazon-cupones-del-2",
-      "date": "2026-12-02",
-      "pub_date": "Mon, 30 Nov 2026 09:12:08 -0600",
-      "title": "Cyber Monday 2026 en Amazon: Cupones del 25% de descuento con Banamex, Santander y BBVA",
-      "store": "Amazon",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "25%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/amazon-cybermonday-2026-cupones-del-25-de-descuento-1215069"
-    },
-    {
-      "id": "bank-amazon-black-friday-amazon-nuevos-cupones-15-de",
-      "date": "2026-12-02",
-      "pub_date": "Sat, 28 Nov 2026 16:35:04 -0600",
-      "title": "Black Friday Amazon: Nuevos cupones 15% de descuento con Banamex, Santander y BBVA",
-      "store": "Amazon",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "15%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/black-friday-amazon-nuevos-cupones-15-de-descuento-con-banamex-santander-y-bbva-1214658"
-    },
-    {
-      "id": "bank-costco-costco-apple-watch-ultra-3-gps-celular",
-      "date": "2026-12-02",
-      "pub_date": "Wed, 02 Dec 2026 05:56:46 -0600",
-      "title": "Costco: Apple Watch Ultra 3 (GPS + Celular) 49mm Titanio Natural Pagando con TDC Costco Banamex",
-      "store": "Costco",
-      "banks": [
-        "banamex"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "$12,299",
-      "temperature": null,
-      "source": "Promodescuentos Celulares",
-      "url": "https://www.promodescuentos.com/ofertas/costco-apple-watch-ultra-3-gps-celular-49mm-titanio-natural-pagando-con-tdc-costco-banamex-1215673"
-    },
-    {
-      "id": "bank-tienda-mx-promoci-n-hot-sale-2026-en-banamex-c-mo-f",
-      "date": "2026-12-02",
-      "pub_date": "Tue, 19 May 2026 07:00:00 GMT",
-      "title": "Promoción Hot Sale 2026 en Banamex: cómo funciona y para quiénes aplica la bonificación en México - Xataka México",
-      "store": "Tienda MX",
-      "banks": [
-        "banamex"
-      ],
-      "is_coupon": false,
-      "code": null,
-      "discount": null,
-      "temperature": null,
-      "source": "Google News · Promos Banamex MX",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHBLMmwxMlNWNVlsNE14Yjkzc1lDcmJQZ0lxX21pazlWNnF5bE0tUFJSSW5DY3J0V3J2eG40TmdBU2xtNDQzdkV2QUtWNjRTd0FUUUJheU44WUxldTR5a1l2Q3owYkZrS1dkTFJpTmtlUXBSOFNtWnJfclZ1TXd5MWFHNlA4VnprQkg4VXZQcU1GY3JSckxXbVBmT2lleXJKeEJBWndKR2tyUnV6UUhTMzhhU1o4YllFT3fSAb8BQVVfeXFMTjZlU2lvWVRhSnRBM09fRFpoZWpUWjBtYzhaM2pMbEprYnZCU0NTYkNBdlBTV2hoWElTYVJfak90a3YtekZqNmJLZnlnNjg0UDVkVHBqcTZtVWd3WE0tWkpiN21JTVpzMkM0dEJpMHhCb3NBV1VuRjFkeUJnbzBHc0JJN1BqVXlfcG5rZmowTEVJUW80MlVQMFR4T01iTGlwMi1nQVBzWHZqMHlqMEhJQjJ5ZnJfbTNjcWVJcmNfVUE?oc=5"
-    },
-    {
-      "id": "bank-tienda-mx-el-buen-fin-2026-qu-ofrecen-banamex-bbv",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "title": "El Buen Fin 2026: qué ofrecen Banamex, BBVA, HSBC y Santander en cashback y bonificaciones - EL CEO",
       "store": "Tienda MX",
@@ -2459,7 +2416,141 @@
     },
     {
       "id": "bank-tienda-mx-bbva-m-xico-santander-y-banamex-se-uniero",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
+      "pub_date": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "title": "BBVA México, Santander y Banamex se unieron al Buen Fin con descuentos y promociones: los más beneficiosos para tu bolsillo - El Cronista",
+      "store": "Tienda MX",
+      "banks": [
+        "banamex",
+        "bbva"
+      ],
+      "is_coupon": false,
+      "code": null,
+      "discount": null,
+      "temperature": null,
+      "source": "Google News · Promos Banamex MX",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPb0hqUTEtVWRPSFkyaHd4NmhJdWxzcHhjZWstTWh1dDNZNjhQZTR6dm10MEFoWVhXUUtpYWJkY01qTTgyeVJVa2kyUVdaTGIxeG52ZHJrdUk0clR3Q3JPdUFvcjlRZURLRk1aWm5IakZnbjZ3c2kycFJNMDByQ1NTNzlTejF4c1l4alQzZ3ZkSjFxODBQd19kWWtJQmZSNjg3YXUxY0FjcDFTcDhoUGVsLWhUWWZlQ1RqeGFMWWhyM3Jrc3VCSDB4WWRJeEVXdU92VlRwV041b3JlXzFXV0k5QTZwUy1qdDZlQmhMVk9Ib2Q2QlpiYjF6Y1Q4UGvSAZcCQVVfeXFMT0VVaUJaOTkxTFFyNWdwd1RWT2c2RW1fTFRwbi1QRGJXY1hTaURPZ2RyeTJKZzc3RXF4eEpvWFdWbU5sbXlRZjBBTmFlTkdNWUt2UEhPbEhBR1BiZFpmY3MyRm1IenZNUG5JampoSFVWbDRMb1hyVEMxUlhudXhUNGNZZExEWHJKam1JUGhzU2tobE5Ld2xFelExQTJyZURRVnU0dEtEZHlTZUp5YUNjUURnQlpYWjlkSEJST1c2b1NvSlEwX0Z0ZjVnRUoxV0N5YVQ2QTJPSlZacWQxY0JOM2JSSTJ4eEk0WjlSdWkyQmY3ZmJJekxkYUhHUTV0ZGJzdk4zM1pFNDd1bDNWWHRMQjdGTWFxUXNv?oc=5"
+    }
+  ],
+  "banamex_promos": [
+    {
+      "id": "bank-costco-costco-cupon-de-descuento-1000-comprand",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 01 Dec 2026 00:16:26 -0600",
+      "title": "Costco: cupon de descuento -$1000 comprando $6000 cok TDC banamex costco",
+      "store": "Costco",
+      "banks": [
+        "banamex"
+      ],
+      "is_coupon": true,
+      "code": "VS178",
+      "discount": "$1,000",
+      "temperature": null,
+      "source": "Promodescuentos Cupones",
+      "url": "https://www.promodescuentos.com/cupones/costco-cupon-de-descuento-1000-comprando-6000-cok-tdc-banamex-costco-1215385"
+    },
+    {
+      "id": "bank-amazon-amazon-cupones-del-15-pagando-con-bbva",
+      "date": "2026-12-03",
+      "pub_date": "Sun, 29 Nov 2026 12:04:45 -0600",
+      "title": "Amazon: Cupones del 15% Pagando con BBVA, Banamex y Santander",
+      "store": "Amazon",
+      "banks": [
+        "banamex",
+        "bbva"
+      ],
+      "is_coupon": true,
+      "code": "BBVA15",
+      "discount": "15%",
+      "temperature": null,
+      "source": "Promodescuentos Cupones",
+      "url": "https://www.promodescuentos.com/cupones/amazon-cupones-del-15-pagando-con-bbva-banamex-y-santander-1214830"
+    },
+    {
+      "id": "bank-costco-costco-pantalla-75-miniled-4k-tcl-fire-t",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 09:52:59 -0600",
+      "title": "Costco: Pantalla 75\" Miniled 4K TCL Fire TV 75QM64L ($10,699 con TDC Costco Banamex)",
+      "store": "Costco",
+      "banks": [
+        "banamex"
+      ],
+      "is_coupon": true,
+      "code": "VS178",
+      "discount": "$11,699",
+      "temperature": null,
+      "source": "Promodescuentos Tecnología",
+      "url": "https://www.promodescuentos.com/ofertas/costco-pantalla-75-miniled-4k-tcl-fire-tv-75qm64l-10699-con-tdc-costco-banamex-1215989"
+    },
+    {
+      "id": "bank-amazon-cyber-monday-2026-en-amazon-cupones-del-2",
+      "date": "2026-12-03",
+      "pub_date": "Mon, 30 Nov 2026 09:12:08 -0600",
+      "title": "Cyber Monday 2026 en Amazon: Cupones del 25% de descuento con Banamex, Santander y BBVA",
+      "store": "Amazon",
+      "banks": [
+        "banamex",
+        "bbva"
+      ],
+      "is_coupon": true,
+      "code": null,
+      "discount": "25%",
+      "temperature": null,
+      "source": "Promodescuentos Cupones",
+      "url": "https://www.promodescuentos.com/cupones/amazon-cybermonday-2026-cupones-del-25-de-descuento-1215069"
+    },
+    {
+      "id": "bank-costco-costco-apple-watch-ultra-3-gps-celular",
+      "date": "2026-12-03",
+      "pub_date": "Wed, 02 Dec 2026 05:56:46 -0600",
+      "title": "Costco: Apple Watch Ultra 3 (GPS + Celular) 49mm Titanio Natural Pagando con TDC Costco Banamex",
+      "store": "Costco",
+      "banks": [
+        "banamex"
+      ],
+      "is_coupon": true,
+      "code": null,
+      "discount": "$12,299",
+      "temperature": null,
+      "source": "Promodescuentos Celulares",
+      "url": "https://www.promodescuentos.com/ofertas/costco-apple-watch-ultra-3-gps-celular-49mm-titanio-natural-pagando-con-tdc-costco-banamex-1215673"
+    },
+    {
+      "id": "bank-tienda-mx-promoci-n-hot-sale-2026-en-banamex-c-mo-f",
+      "date": "2026-12-03",
+      "pub_date": "Tue, 19 May 2026 07:00:00 GMT",
+      "title": "Promoción Hot Sale 2026 en Banamex: cómo funciona y para quiénes aplica la bonificación en México - Xataka México",
+      "store": "Tienda MX",
+      "banks": [
+        "banamex"
+      ],
+      "is_coupon": false,
+      "code": null,
+      "discount": null,
+      "temperature": null,
+      "source": "Google News · Promos Banamex MX",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHBLMmwxMlNWNVlsNE14Yjkzc1lDcmJQZ0lxX21pazlWNnF5bE0tUFJSSW5DY3J0V3J2eG40TmdBU2xtNDQzdkV2QUtWNjRTd0FUUUJheU44WUxldTR5a1l2Q3owYkZrS1dkTFJpTmtlUXBSOFNtWnJfclZ1TXd5MWFHNlA4VnprQkg4VXZQcU1GY3JSckxXbVBmT2lleXJKeEJBWndKR2tyUnV6UUhTMzhhU1o4YllFT3fSAb8BQVVfeXFMTjZlU2lvWVRhSnRBM09fRFpoZWpUWjBtYzhaM2pMbEprYnZCU0NTYkNBdlBTV2hoWElTYVJfak90a3YtekZqNmJLZnlnNjg0UDVkVHBqcTZtVWd3WE0tWkpiN21JTVpzMkM0dEJpMHhCb3NBV1VuRjFkeUJnbzBHc0JJN1BqVXlfcG5rZmowTEVJUW80MlVQMFR4T01iTGlwMi1nQVBzWHZqMHlqMEhJQjJ5ZnJfbTNjcWVJcmNfVUE?oc=5"
+    },
+    {
+      "id": "bank-tienda-mx-el-buen-fin-2026-qu-ofrecen-banamex-bbv",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "title": "El Buen Fin 2026: qué ofrecen Banamex, BBVA, HSBC y Santander en cashback y bonificaciones - EL CEO",
+      "store": "Tienda MX",
+      "banks": [
+        "banamex",
+        "bbva"
+      ],
+      "is_coupon": false,
+      "code": null,
+      "discount": null,
+      "temperature": null,
+      "source": "Google News · Promos Banamex MX",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVZjaDd6M1JieVlvTi1kUzRvX01PelhqZEVJSXRPNktvUjFrb3JhSE1TNFdhSnNLYzJieTBZZm5NU1ZYMmFkYzZDdldVbDFHQlNjTUtqcWFIRjdRdUppMk1iRm5hUHNlbkFNNTZzLXZjYk1YZ0xOaG9pdDZVek5DQ1ZteHgtd1pKcVVyRko3Z1ZXMkwzTDh4dWttdnpXTGZPUm54TEtQUQ?oc=5"
+    },
+    {
+      "id": "bank-tienda-mx-bbva-m-xico-santander-y-banamex-se-uniero",
+      "date": "2026-12-03",
       "pub_date": "Sat, 14 Nov 2026 08:00:00 GMT",
       "title": "BBVA México, Santander y Banamex se unieron al Buen Fin con descuentos y promociones: los más beneficiosos para tu bolsillo - El Cronista",
       "store": "Tienda MX",
@@ -2476,7 +2567,7 @@
     },
     {
       "id": "bank-tienda-mx-banamex-promete-hasta-40-de-bonificaci-n",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "title": "Banamex promete hasta 40% de bonificación en el Buen Fin 2026: todas las promociones, MSI y tarjetas participantes - Saga Noticias",
       "store": "Tienda MX",
@@ -2492,7 +2583,7 @@
     },
     {
       "id": "bank-tienda-mx-banamex-lanza-gran-bonificaci-n-por-el-hot",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 25 May 2026 07:00:00 GMT",
       "title": "Banamex lanza gran bonificación por el Hot Sale 2026: en qué tiendas puedes comprar con tu tarjeta hasta el 2 de junio - Ambito",
       "store": "Tienda MX",
@@ -2508,7 +2599,7 @@
     },
     {
       "id": "bank-tienda-mx-promoci-n-banamex-en-buen-fin-2026-c-mo-c",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 10 Nov 2026 08:00:00 GMT",
       "title": "Promoción Banamex en Buen Fin 2026: cómo conseguir hasta 30% de bonificación con tarjeta de crédito en México - Xataka México",
       "store": "Tienda MX",
@@ -2524,7 +2615,7 @@
     },
     {
       "id": "bank-tienda-mx-buen-fin-2025-beneficios-de-bbva-banorte",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 03 Feb 2026 08:00:00 GMT",
       "title": "Buen Fin 2025: beneficios de BBVA, Banorte, Citibanamex y más bancos - Récord",
       "store": "Tienda MX",
@@ -2543,7 +2634,7 @@
   "bbva_promos": [
     {
       "id": "bank-amazon-amazon-cupones-del-15-pagando-con-bbva",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Sun, 29 Nov 2026 12:04:45 -0600",
       "title": "Amazon: Cupones del 15% Pagando con BBVA, Banamex y Santander",
       "store": "Amazon",
@@ -2560,7 +2651,7 @@
     },
     {
       "id": "bank-amazon-amazon-samsung-galaxy-s25-edge-negro-256g",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 16:59:07 -0600",
       "title": "Amazon: Samsung Galaxy S25 Edge Negro 256GB Ultradelgado Premium (con BBVA + MSI)",
       "store": "Amazon",
@@ -2576,7 +2667,7 @@
     },
     {
       "id": "bank-bodega-aurrera-bodega-aurrera-motorola-edge-60-pro-5g-8",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 12:57:21 -0600",
       "title": "Bodega Aurrera: Motorola Edge 60 Pro 5G (8/256GB) a 18 MSI - con cupón BBVA + bonificación BBVA",
       "store": "Bodega Aurrera",
@@ -2591,24 +2682,8 @@
       "url": "https://www.promodescuentos.com/ofertas/motorola-edge-60-pro-5g-8256gb-a-18-msi-con-cupon-bonificacion-bbva-en-bodega-aurrera-1215176"
     },
     {
-      "id": "bank-walmart-walmart-samsung-galaxy-zfold8-ultra-512gb",
-      "date": "2026-12-02",
-      "pub_date": "Mon, 30 Nov 2026 07:32:52 -0600",
-      "title": "Walmart: Samsung Galaxy ZFold8 Ultra 512GB $23,424 DESPUES DE APLICAR CUPON Y BONIFICACION 10% BBVA A 18MSI",
-      "store": "Walmart",
-      "banks": [
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": "WB18CYBER26",
-      "discount": "10% OFF",
-      "temperature": null,
-      "source": "Promodescuentos Celulares",
-      "url": "https://www.promodescuentos.com/ofertas/samsung-galaxy-zfold8-ultra-512gb-23424-despues-dea-plicar-cupon-y-bonificacion-10-bbva-a-18msi-1215052"
-    },
-    {
       "id": "bank-amazon-amazon-10-en-laptops-con-procesador-inte",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Tue, 01 Dec 2026 12:29:01 -0600",
       "title": "Amazon: 10% en Laptops con Procesador intel y Windows 11 | con BBVA",
       "store": "Amazon",
@@ -2624,7 +2699,7 @@
     },
     {
       "id": "bank-sam-s-club-sam-s-club-cyber-monday-solo-hoy-30-nov-1",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 09:38:45 -0600",
       "title": "Sam's Club Cyber Monday: Solo hoy 30 nov 10% de bonificación + 5% adicional con BBVA",
       "store": "Sam's Club",
@@ -2640,7 +2715,7 @@
     },
     {
       "id": "bank-amazon-cyber-monday-2026-en-amazon-cupones-del-2",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 09:12:08 -0600",
       "title": "Cyber Monday 2026 en Amazon: Cupones del 25% de descuento con Banamex, Santander y BBVA",
       "store": "Amazon",
@@ -2656,25 +2731,8 @@
       "url": "https://www.promodescuentos.com/cupones/amazon-cybermonday-2026-cupones-del-25-de-descuento-1215069"
     },
     {
-      "id": "bank-amazon-black-friday-amazon-nuevos-cupones-15-de",
-      "date": "2026-12-02",
-      "pub_date": "Sat, 28 Nov 2026 16:35:04 -0600",
-      "title": "Black Friday Amazon: Nuevos cupones 15% de descuento con Banamex, Santander y BBVA",
-      "store": "Amazon",
-      "banks": [
-        "banamex",
-        "bbva"
-      ],
-      "is_coupon": true,
-      "code": null,
-      "discount": "15%",
-      "temperature": null,
-      "source": "Promodescuentos Cupones",
-      "url": "https://www.promodescuentos.com/cupones/black-friday-amazon-nuevos-cupones-15-de-descuento-con-banamex-santander-y-bbva-1214658"
-    },
-    {
       "id": "bank-samsung-store-samsung-store-samsung-s26-ultra-512gb-p",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 15:09:24 -0600",
       "title": "Samsung Store: Samsung S26 Ultra 512gb - PayPal y BBVA",
       "store": "Samsung Store",
@@ -2690,7 +2748,7 @@
     },
     {
       "id": "bank-amazon-amazon-iphone-17-a-17-100-con-cupon-y-bon",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 14:48:27 -0600",
       "title": "Amazon: Iphone 17 a 17,100 con cupon y bonificacion BBVA",
       "store": "Amazon",
@@ -2706,7 +2764,7 @@
     },
     {
       "id": "bank-walmart-walmart-iphone-16-pro-max-256gb-desbloqu",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 14:18:37 -0600",
       "title": "Walmart: iPhone 16 Pro Max 256GB, Desbloqueado, Reacondicionado, Como Nuevo (con BBVA a 12 o 18 MSI)",
       "store": "Walmart",
@@ -2722,7 +2780,7 @@
     },
     {
       "id": "bank-telmov-telmov-celular-motorola-edge-60-pro-prim",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "pub_date": "Mon, 30 Nov 2026 13:28:34 -0600",
       "title": "Telmov: CELULAR MOTOROLA EDGE 60 PRO (Primera compra) | BAJA MAS LEAN DESCRIPCIÓN",
       "store": "Telmov",
@@ -2735,18 +2793,50 @@
       "temperature": null,
       "source": "Promodescuentos Celulares",
       "url": "https://www.promodescuentos.com/ofertas/telmov-motorola-egde-60-pro-primera-compra-baja-mas-lean-descripcion-1215188"
+    },
+    {
+      "id": "bank-walmart-walmart-samsung-galaxy-s26fe-256gb-bbva",
+      "date": "2026-12-03",
+      "pub_date": "Mon, 30 Nov 2026 12:54:57 -0600",
+      "title": "Walmart: Samsung Galaxy S26FE 256GB | BBVA MSI",
+      "store": "Walmart",
+      "banks": [
+        "bbva"
+      ],
+      "is_coupon": true,
+      "code": null,
+      "discount": "10% OFF",
+      "temperature": null,
+      "source": "Promodescuentos Celulares",
+      "url": "https://www.promodescuentos.com/ofertas/samsung-s26-fe-256gb-1215175"
+    },
+    {
+      "id": "bank-amazon-cup-n-bbva-para-estrenar-laptop-con-amazon",
+      "date": "2026-12-03",
+      "pub_date": "Thu, 03 Dec 2026 00:30:22 GMT",
+      "title": "Cupón BBVA para estrenar laptop con Amazon México: 10% sobre precio ya rebajado y ofertas con hasta 15 MSI - Xataka México",
+      "store": "Amazon",
+      "banks": [
+        "bbva"
+      ],
+      "is_coupon": true,
+      "code": null,
+      "discount": "10% OFF",
+      "temperature": null,
+      "source": "Google News · Promos BBVA Bancomer MX",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYW1yci1zQkZGeE1hOFI2cmdhMGtLdjRWUG96UEV6OWpSM0ItbnAxYzRLamZ1R3JDbnJsTXhVbVJpYlJ3R1hlTzdSXzk1U3BubVkzR25LSml5SUlQRkpxMk1uLVZYNmQxekZQLWZkVjlQUm96dmZFVWo4V05qSWpXT3FyT0s5OGZ2c2gwTUJqSXoyWGJsZWRuTXliX2xPclBRWTN3SG5qRzBUcnBfeXNNaTFmYlJ0UdIBuwFBVV95cUxNN0ZqM3hSTUZqb1NTSE9nb0hZem1jYjYxY2VFMV9nOTd4Um95YnlCdFEyRGlNejdBRUlZd0Y3U0Z5Zl91cmdzWHZUMmx1S3liRllRTzNuWHJRQTA2R3d1OTM4VlpyUTZKaEw2TXIzajdIelRSVDBYUVc5QUNGeUZVUXAxaXo1SXRRV2Z0T1k0VGM5VjFnWUg4Zms3ZHFidUdXeEtPa0duOTVheGhvaFFZaFp1b1h1SjI5bzJv?oc=5"
     }
   ],
   "feeds_status": [
     {
       "name": "Promodescuentos Cupones",
       "deals_found": 0,
-      "bank_items": 17
+      "bank_items": 16
     },
     {
       "name": "Promodescuentos Celulares",
       "deals_found": 0,
-      "bank_items": 10
+      "bank_items": 8
     },
     {
       "name": "Promodescuentos Tecnología",
@@ -2756,7 +2846,7 @@
     {
       "name": "Promodescuentos Hot",
       "deals_found": 0,
-      "bank_items": 0
+      "bank_items": 1
     },
     {
       "name": "Promodescuentos Nuevas",
@@ -2770,17 +2860,17 @@
     },
     {
       "name": "Google News · Ofertas Pixel MX",
-      "deals_found": 18,
+      "deals_found": 50,
       "bank_items": 0
     },
     {
       "name": "Google News · Ofertas Galaxy S MX",
-      "deals_found": 11,
+      "deals_found": 20,
       "bank_items": 0
     },
     {
       "name": "Google News · Ofertas Xiaomi 17 MX",
-      "deals_found": 27,
+      "deals_found": 26,
       "bank_items": 0
     },
     {
@@ -2791,7 +2881,7 @@
     {
       "name": "Google News · Promos BBVA Bancomer MX",
       "deals_found": 0,
-      "bank_items": 31
+      "bank_items": 53
     }
   ],
   "calendar_2027": [
