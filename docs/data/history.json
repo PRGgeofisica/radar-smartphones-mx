@@ -1,6 +1,43 @@
 [
   {
     "id": "galaxy-s25-at-t-samsung-galaxy-s25",
+    "date": "2026-12-26",
+    "model_id": "galaxy-s25",
+    "model_name": "Samsung Galaxy S25",
+    "title": "AT&T: Samsung Galaxy s25",
+    "store": "AT&amp;T",
+    "price_mxn": 10049,
+    "warranty_mx": "oficial",
+    "banamex_mention": false,
+    "bbva_mention": false,
+    "source": "Promodescuentos Celulares",
+    "url": "https://www.promodescuentos.com/ofertas/galaxy-s25-1221094?utm_source=rss&utm_medium=rss&utm_campaign=group-celulares&utm_content=galaxy-s25-1221094",
+    "lines": [
+      "jael"
+    ],
+    "compact": true
+  },
+  {
+    "id": "pixel-11-pro-amazon-google-pixel-11-pro-smartphone-256-gb-ob",
+    "date": "2026-12-26",
+    "model_id": "pixel-11-pro",
+    "model_name": "Google Pixel 11 Pro",
+    "title": "Amazon: Google Pixel 11 Pro Smartphone 256 GB Obsidiana Santander/ Banorte",
+    "store": "Amazon",
+    "price_mxn": 17705,
+    "warranty_mx": "revisar",
+    "banamex_mention": false,
+    "bbva_mention": false,
+    "source": "Promodescuentos Celulares",
+    "url": "https://www.promodescuentos.com/ofertas/google-pixel-11-pro-smartphone-256-gb-obsidiana-santander-banorte-1219832?utm_source=rss&utm_medium=rss&utm_campaign=group-celulares&utm_content=google-pixel-11-pro-smartphone-256-gb-obsidiana-santander-banorte-1219832",
+    "lines": [
+      "manuel",
+      "jael"
+    ],
+    "compact": true
+  },
+  {
+    "id": "galaxy-s25-at-t-samsung-galaxy-s25",
     "date": "2026-12-25",
     "model_id": "galaxy-s25",
     "model_name": "Samsung Galaxy S25",
