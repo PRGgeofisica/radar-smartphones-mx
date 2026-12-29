@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T00:30:44Z",
-  "updated_at_mx": "28/12/2026 18:30 hrs (CDMX)",
+  "updated_at_utc": "2026-12-29T22:03:14Z",
+  "updated_at_mx": "29/12/2026 16:03 hrs (CDMX)",
   "profiles": {
     "manuel": {
       "name": "Manuel",
@@ -228,7 +228,7 @@
         "compact": true
       },
       "observations_count": 1,
-      "live_deals_count": 37
+      "live_deals_count": 35
     },
     {
       "id": "galaxy-s26",
@@ -311,7 +311,7 @@
         "compact": true
       },
       "observations_count": 13,
-      "live_deals_count": 12
+      "live_deals_count": 13
     },
     {
       "id": "xiaomi-17",
@@ -481,7 +481,7 @@
       "best_mx_observed": null,
       "best_official_observed": null,
       "observations_count": 0,
-      "live_deals_count": 2
+      "live_deals_count": 3
     },
     {
       "id": "pixel-12-pro",
@@ -1031,22 +1031,22 @@
       "compact": true
     },
     {
-      "id": "galaxy-s26-as-conseguimos-el-samsung-galaxy-s26-por-menos",
+      "id": "galaxy-s26-as-es-el-nuevo-samsung-galaxy-s26-caracter-sti",
       "date": "2026-12-29",
-      "pub_date": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "pub_date": "Mon, 02 Mar 2026 08:00:00 GMT",
       "kind": "noticia",
       "model_id": "galaxy-s26",
       "model_name": "Samsung Galaxy S26",
-      "title": "Así conseguimos el Samsung Galaxy S26 por menos de $16,300: el gama premium a 24 MSI en México - Debate",
+      "title": "Así es el nuevo Samsung Galaxy S26: características y precio - Tus Buenas Noticias",
       "store": "Samsung",
       "price_mxn": null,
       "warranty_mx": "oficial",
       "banamex_mention": false,
       "bbva_mention": false,
-      "bank_promo_mention": true,
+      "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Galaxy S MX",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSzlWdTFwdFFTMW13TV9vWmhhY2lrUk04QzhaaXJVVTYwZjhoSUJGdXFpcDM5dFVSX25ITWM3SC10TF9pYnVqYTA5SFZ2N0FYZ2lUZWV5MmNYV25KM3dfMDBPWVpyWTdFREZCS0dSRzNkTG02MTZfbVgyck1XbHI5Qjk2NS1oZjBrRDlZX1BFM0xpQlNkdDRsV2FJaTdkb1AxYVpIbDZaTmNsOXZXUkVpa1J1X0NMS0ZmZG9VT01NT2p4ZnplT004OGJYaGd2N1hmUWFMRExCSUpsZ0RfdWFrRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHBzekZFUWRQeDcxYkw0QTdLbGZFZm41djJWMHkwOGlIT21xWmE5Q3pTNGpEZEhROVk2cmFMWWxSQWxMWXJWODdrYlo2alJWcW14SkFUb0Yya0s4LUdpRXdCRnJRR2JhZ1dsZzlHRnZ1enBOVVhQb214RUVxZjRqdmVpd3c3TXBOYzB1dmJhTE5SVGc4ejV3U2hCaXowSkpKNGE1RTExNFFBZ3o0ZTRPNGZ3Q0RmSjdTZ0FRcmlKemIyLWFWVUdtSzhmaUc4NDTSAdQBQVVfeXFMUG5ud3ExdnBEVGNRb1hIZzA1WDVZRW45TlNWcU1WYzVwYmFRcEljekY4RERtcG9CeWtfbTFuZnVzbmlrOG51VVJrZ0pVeVdkcjY2OFpDdGxiSVFodXZoVVBMV2NsYWo1S21JY0ltMS1VS29jcU5EV2JWWFRCY1I1UW4xRnlUbHB2cjEzcktnazVSVkdyVVJyakVaV2VwSkR3WTZIdWJDVTU2blFGSURxWXZyTDE0a3BPbDlra1lIejhyaUJRa0JZbmMzbU9WbjNjaWktSWo?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -1093,6 +1093,29 @@
       "temperature": null,
       "source": "Google News · Ofertas Xiaomi 17 MX",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMklYaERWTmwwM1dzSms2TnVMWlNoVWtZUHJUbklCUHAxNm9iY1VIdmdReWdSWmcwVTYyYjNDTWNsaHgtRlpuVUNzSmNvX3BUdjEzTmFMcm9HUmF5V1VaWmlKd3BZN3ZVVDRGczhjZHJEaGVZMUNvS1NYMGd4RFlWQWFnQ2g1SXFLM0F6Z3hEbkNTZ0N1NlFSaDNrLVc4dllZazZnZzhkNG1YdzliX2lLRUsyeWpZS3FXTHI4aFdvV1BmQ1dmSDd3VXRObGJQd9IB0wFBVV95cUxOUE9aN0xuai0tdE1pSWE4SF9pUml3ejluMXlJcUJtWWxpdklHdXdBUlVBMEpuSnFoODcwemtQX3k3Vjh5eE9fX1VMeDRkTEo4Yzg2alIyX1RXWEJHSGEzcXlQRUZBY0pWa29PbTNPSXVyNlY4cU5hY013M0NQZWRZZVZZWG1zSkFlSVJOSFlNVmhfMEswVk55UmdjOF9rQThJajhCTmdEYnJ0V3FKRXJFb1RPMDQ2SFlNLXlSWDZDNTVrRWY2MjN6Nl9RTXZ4VWE0QXpZ?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "xiaomi-17-mientras-todos-esperan-el-nuevo-xiaomi-18-pro-w",
+      "date": "2026-12-29",
+      "pub_date": "Sun, 27 Sep 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "Mientras todos esperan el nuevo Xiaomi 18 Pro, Walmart remata el Xiaomi 17 de 512 GB con $5,000 pesos de descuento y hasta 15 MSI - ADN 40",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": true,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT1p2MC05N0JwdXdhNjBvVmpiaWFtd3QxR3BWZVpSb1FjekJYSDlhX1o2ZmJfU0VtS2swWEc3RERpSGdzUDBsY0JFbmc0N19yWEdWbzFEOW5UamFZNmRQMk9mOWJoOTl1MTZRQWpoclcwNGFQSmJYNG90QV9rMjdFVndaYnZScnNHalh0cWpEdEN4Y3k0VFN4Z1JIdV9ESm9uQkRSYnVJS1FQZjlPQk9mN3J0eHFZMG4xbzB4M2drSlV4cE91OWlLYVpLcUN6MGoyM1F4VVJVQjU4OWFRbE01SDdzVk9pNnhfeTJNZEQ1T21Md055SUZ0cjFKUlNBX3Z1T0E?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -1169,29 +1192,6 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-mientras-todos-esperan-el-nuevo-xiaomi-18-pro-w",
-      "date": "2026-12-29",
-      "pub_date": "Sun, 27 Sep 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Mientras todos esperan el nuevo Xiaomi 18 Pro, Walmart remata el Xiaomi 17 de 512 GB con $5,000 pesos de descuento y hasta 15 MSI - ADN 40",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": true,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT1p2MC05N0JwdXdhNjBvVmpiaWFtd3QxR3BWZVpSb1FjekJYSDlhX1o2ZmJfU0VtS2swWEc3RERpSGdzUDBsY0JFbmc0N19yWEdWbzFEOW5UamFZNmRQMk9mOWJoOTl1MTZRQWpoclcwNGFQSmJYNG90QV9rMjdFVndaYnZScnNHalh0cWpEdEN4Y3k0VFN4Z1JIdV9ESm9uQkRSYnVJS1FQZjlPQk9mN3J0eHFZMG4xbzB4M2drSlV4cE91OWlLYVpLcUN6MGoyM1F4VVJVQjU4OWFRbE01SDdzVk9pNnhfeTJNZEQ1T21Md055SUZ0cjFKUlNBX3Z1T0E?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "pixel-10-pro-revent-n-en-el-precio-del-google-pixel-10-pro-e",
       "date": "2026-12-29",
       "pub_date": "Fri, 24 Jul 2026 07:00:00 GMT",
@@ -1260,29 +1260,6 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-ahorra-xiaomi-17-rebaja-5-mil-pesos-en-walmart",
-      "date": "2026-12-29",
-      "pub_date": "Mon, 21 Sep 2026 07:00:00 GMT",
-      "kind": "noticia",
-      "model_id": "xiaomi-17",
-      "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Ahorra. Xiaomi 17 rebaja 5 mil pesos en Walmart: así puedes aprovechar la oferta de este celular de alta gama - MILENIO",
-      "store": "Xiaomi",
-      "price_mxn": null,
-      "warranty_mx": "oficial",
-      "banamex_mention": false,
-      "bbva_mention": false,
-      "bank_promo_mention": false,
-      "temperature": null,
-      "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZ3QVo2YWI2MGhVcG9QTktLaWN5ZWRvNER0QjNNcm9MRVFJNTJOQzhPaXR6NDJsMUZpRENWcE5HdVJOVkU4Y0hCTDIxTW8tR21jTVByQWEwSktGZUtpajZ2RkdjYzFncUZGMWllWEEydldCY1c5dHNheVZXQzI4MlZR0gGCAUFVX3lxTE1pRTFnNVFmY0pzWXREeUtialB1R0lRTjdsVHhiblVpQnhkaHlVTldYVGx0YWxRV0p5ZWpqaTJWakxNcmQzbjR6ZHFSb3lYVGx4dmNERVpSdklDYjFvSUIwdWJZcGxRODNIV2Y5Wk5XSl85Y1Myd1hFd0tBd24ybnFzV1E?oc=5",
-      "lines": [
-        "jael",
-        "manuel"
-      ],
-      "compact": true
-    },
-    {
       "id": "xiaomi-17-el-xiaomi-17-baja-de-precio-este-verano-convirti",
       "date": "2026-12-29",
       "pub_date": "Wed, 19 Aug 2026 07:00:00 GMT",
@@ -1306,13 +1283,13 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-as-es-el-nuevo-m-vil-xiaomi-17-max-el-nombre-q",
+      "id": "xiaomi-17-ahorra-xiaomi-17-rebaja-5-mil-pesos-en-walmart",
       "date": "2026-12-29",
-      "pub_date": "Thu, 21 May 2026 07:00:00 GMT",
+      "pub_date": "Mon, 21 Sep 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
       "model_name": "Xiaomi 17 (Compacto)",
-      "title": "Así es el nuevo móvil Xiaomi 17 MAX, el nombre que lo describe a la perfección: MAX en pantalla (con cristal de dragón) y max en batería - Mundo Xiaomi",
+      "title": "Ahorra. Xiaomi 17 rebaja 5 mil pesos en Walmart: así puedes aprovechar la oferta de este celular de alta gama - Milenio",
       "store": "Xiaomi",
       "price_mxn": null,
       "warranty_mx": "oficial",
@@ -1321,7 +1298,7 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGtSZW5salBEd1hjX01ZcnlRejlyX0FsN1NJaEV1OTFITUZkVi1kSk12Q0VrRlBsVjNremZRZGNlbWxVQmJEMG9SNlRkSGotV1RETU8yajZWcjI5bVduelV4b0ZuOXFOaEVyelh0NWlTV1NXSGphSGc3VTBGbFBFMW9DVDdQcldJdXZGV29FWm1DNExONkREZC1QeVdQaEFyY0swWVhfaXNyTUNEbUJFVWQyNGxld1JQR0psYTNBY2dKVHNjdENmMzZLZzQ0RmJXQXduetIB2gFBVV95cUxNa1ZpcXhrOGh5a1BEMkNLX014SGFMWEtpRm45ZkZWWkU3ZDgteTJrSm5lckJsTTFNUjJra0ZyYWVtYUFwWEw1N044T19VR1N3eV9faWJOc180RzlvQ29FcFVnaENLLXFYS0QtZGlxZEhmeTgtZ1NuRUpuM2d5QThzZlZqY2tYQ1M3Z0xFbGM4T3oxbXdmVm9fWVFHNzg0QzRJVXJCYzZMUHZHQ1hDaXJSdDFkUzZ6ZzB6RHBuMGEzbTdoM2ZzWEJpRF9KZmFPTHFBazdfUjhKRm5oUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZDZ3QVo2YWI2MGhVcG9QTktLaWN5ZWRvNER0QjNNcm9MRVFJNTJOQzhPaXR6NDJsMUZpRENWcE5HdVJOVkU4Y0hCTDIxTW8tR21jTVByQWEwSktGZUtpajZ2RkdjYzFncUZGMWllWEEydldCY1c5dHNheVZXQzI4MlZR0gGCAUFVX3lxTE1pRTFnNVFmY0pzWXREeUtialB1R0lRTjdsVHhiblVpQnhkaHlVTldYVGx0YWxRV0p5ZWpqaTJWakxNcmQzbjR6ZHFSb3lYVGx4dmNERVpSdklDYjFvSUIwdWJZcGxRODNIV2Y5Wk5XSl85Y1Myd1hFd0tBd24ybnFzV1E?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -1421,13 +1398,13 @@
       "compact": true
     },
     {
-      "id": "xiaomi-17-la-mejor-fotograf-a-m-vil-baja-de-precio-con-los",
+      "id": "xiaomi-17-as-es-el-nuevo-m-vil-xiaomi-17-max-el-nombre-q",
       "date": "2026-12-29",
-      "pub_date": "Fri, 15 May 2026 07:00:00 GMT",
+      "pub_date": "Thu, 21 May 2026 07:00:00 GMT",
       "kind": "noticia",
       "model_id": "xiaomi-17",
       "model_name": "Xiaomi 17 (Compacto)",
-      "title": "La mejor fotografía móvil baja de precio con los Xiaomi 17, el iPhone Air sigue en caída libre y más ofertas, Cazando Gangas - Xataka Móvil",
+      "title": "Así es el nuevo móvil Xiaomi 17 MAX, el nombre que lo describe a la perfección: MAX en pantalla (con cristal de dragón) y max en batería - Mundo Xiaomi",
       "store": "Xiaomi",
       "price_mxn": null,
       "warranty_mx": "oficial",
@@ -1436,7 +1413,7 @@
       "bank_promo_mention": false,
       "temperature": null,
       "source": "Google News · Ofertas Xiaomi 17 MX",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUxaWmUyY3BWMUFpQ1JIRHByT1NCVUZnRlkzbGRGcWlSU2ZUakpMU2JKQXhibXZzN2stSVV3VkVOME5mLU95ckhwcFAxUl9WX1hXVVd4eV94YmZva09Cci0weTJVaTZDUGFXUm5yV3djb3hHSk9zZ1hmS29VSzA4d3o1cUo0bG1pYjN4QkRaenhtQWJQUWRyUUJDZk1DazRyVkpOMTl5aWdJVjZUUHlVVUUtc0gzX0xVdTNwMklDNmt3UGxZSkdDeV80azlGSVVncjJscVI2WdIB3AFBVV95cUxPdnVtSGY2b2xZclh3ZDZKenhJbTVKT2JyNGMyLXRMZ0Jtel84T0ZfQk9MYmNRdVRhR2JFLXVMNWQ1TXVlazdTUUtvRHBwMDNhZXFkNDJPMmF3YjRDbENWRzFsLVV2eVAzNWV1Y2lCRXRvbHhzQW1MSjJnS1NyR093Wk5sUmxEUEJicVVrM21oUjM0SFNjR3NnMl82WUlzV2N6dDJDMVR5OUtWWFYzamRRcUhOb3BzYkRKVVlNV25IYUc2UlZpX2F3N1JBeFZleE1wanptZjNKa09xQmNC?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUGtSZW5salBEd1hjX01ZcnlRejlyX0FsN1NJaEV1OTFITUZkVi1kSk12Q0VrRlBsVjNremZRZGNlbWxVQmJEMG9SNlRkSGotV1RETU8yajZWcjI5bVduelV4b0ZuOXFOaEVyelh0NWlTV1NXSGphSGc3VTBGbFBFMW9DVDdQcldJdXZGV29FWm1DNExONkREZC1QeVdQaEFyY0swWVhfaXNyTUNEbUJFVWQyNGxld1JQR0psYTNBY2dKVHNjdENmMzZLZzQ0RmJXQXduetIB2gFBVV95cUxNa1ZpcXhrOGh5a1BEMkNLX014SGFMWEtpRm45ZkZWWkU3ZDgteTJrSm5lckJsTTFNUjJra0ZyYWVtYUFwWEw1N044T19VR1N3eV9faWJOc180RzlvQ29FcFVnaENLLXFYS0QtZGlxZEhmeTgtZ1NuRUpuM2d5QThzZlZqY2tYQ1M3Z0xFbGM4T3oxbXdmVm9fWVFHNzg0QzRJVXJCYzZMUHZHQ1hDaXJSdDFkUzZ6ZzB6RHBuMGEzbTdoM2ZzWEJpRF9KZmFPTHFBazdfUjhKRm5oUQ?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -1506,6 +1483,29 @@
       "temperature": null,
       "source": "Google News · Ofertas Xiaomi 17 MX",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2UmtjRHV3SnZzbWwtd2pVYjVUZjRFODNqRFhqSzUtamRFOWJSR2RsOXpYWDd0X2FLc2lIcE1vV010dzJIcGtGSUZaRXpjMDBmbWRNQXpPZy1SYTFiYWdKVERaZUpqdTlXUnp4VWJINDVreHQ4WWV3NmFrcE9sMG8?oc=5",
+      "lines": [
+        "jael",
+        "manuel"
+      ],
+      "compact": true
+    },
+    {
+      "id": "xiaomi-17-la-mejor-fotograf-a-m-vil-baja-de-precio-con-los",
+      "date": "2026-12-29",
+      "pub_date": "Fri, 15 May 2026 07:00:00 GMT",
+      "kind": "noticia",
+      "model_id": "xiaomi-17",
+      "model_name": "Xiaomi 17 (Compacto)",
+      "title": "La mejor fotografía móvil baja de precio con los Xiaomi 17, el iPhone Air sigue en caída libre y más ofertas, Cazando Gangas - Xataka Móvil",
+      "store": "Xiaomi",
+      "price_mxn": null,
+      "warranty_mx": "oficial",
+      "banamex_mention": false,
+      "bbva_mention": false,
+      "bank_promo_mention": false,
+      "temperature": null,
+      "source": "Google News · Ofertas Xiaomi 17 MX",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSUxaWmUyY3BWMUFpQ1JIRHByT1NCVUZnRlkzbGRGcWlSU2ZUakpMU2JKQXhibXZzN2stSVV3VkVOME5mLU95ckhwcFAxUl9WX1hXVVd4eV94YmZva09Cci0weTJVaTZDUGFXUm5yV3djb3hHSk9zZ1hmS29VSzA4d3o1cUo0bG1pYjN4QkRaenhtQWJQUWRyUUJDZk1DazRyVkpOMTl5aWdJVjZUUHlVVUUtc0gzX0xVdTNwMklDNmt3UGxZSkdDeV80azlGSVVncjJscVI2WdIB3AFBVV95cUxPdnVtSGY2b2xZclh3ZDZKenhJbTVKT2JyNGMyLXRMZ0Jtel84T0ZfQk9MYmNRdVRhR2JFLXVMNWQ1TXVlazdTUUtvRHBwMDNhZXFkNDJPMmF3YjRDbENWRzFsLVV2eVAzNWV1Y2lCRXRvbHhzQW1MSjJnS1NyR093Wk5sUmxEUEJicVVrM21oUjM0SFNjR3NnMl82WUlzV2N6dDJDMVR5OUtWWFYzamRRcUhOb3BzYkRKVVlNV25IYUc2UlZpX2F3N1JBeFZleE1wanptZjNKa09xQmNC?oc=5",
       "lines": [
         "jael",
         "manuel"
@@ -2539,14 +2539,14 @@
     {
       "id": "bank-mercado-libre-mercado-libre-cupones-del-d-a",
       "date": "2026-12-29",
-      "pub_date": "Mon, 28 Dec 2026 08:41:10 -0600",
+      "pub_date": "Tue, 29 Dec 2026 08:57:51 -0600",
       "title": "Mercado Libre: Cupones del Día",
       "store": "Mercado Libre",
       "banks": [
         "general"
       ],
       "is_coupon": true,
-      "code": "NAVIDADAHORRO",
+      "code": "EXTRAQUINCENA",
       "discount": "10%",
       "temperature": null,
       "source": "Promodescuentos Cupones",
@@ -2944,22 +2944,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3pLRDlqbld6TVFLbi1qNlBYNlE5WkJ2XzZ4TlBJYnZwalNLc3BDdkJkX1U1LTdXcy15WXl0NGFTN04xZm1vdjRkQktTamRkUTNDVFBLMl9jTU5yNnlRWm5mSTlVU25qcG85Y0ZpSDlQZnV0Vmo3cVZ6bk5Xdy1RU2RYMk52Z2hINnpNV3h1dHQtX0ZSdEJENDlGN2xqLXdZc0FXMGJ2eE50SUhkTzVrMl9JOWNJUy1ZRmJGT2dn0gHDAUFVX3lxTE9DYVVJYWppNlVLTUMzakItdFVYWXI1VTRra0VIeDNPcHk4YnRoZ1h1dG5sal9PQ0RnUjBJVnkzWHFJeXRxWVZKb0o0MkcteE5NcWdCTmo5bXZLNHVNNDVWek4yS2RObW9FaU5hTzQzSXFXS2hYU0VIWnBwaDd1WXpmV1hvUDFCeWRUMkNyOEd0cVhkS3FQaEFTd0V3eTNEVnV4QUNJeEVEaVhuejR6bE5XNW1yUVBySjJmVkljbjFnTGZvMA?oc=5"
     },
     {
-      "id": "bank-tienda-mx-banamex-ofrecer-bonificaci-n-hist-rica-de",
-      "date": "2026-12-29",
-      "pub_date": "Thu, 13 Nov 2025 08:00:00 GMT",
-      "title": "Banamex ofrecerá bonificación histórica de hasta 30% durante el Buen Fin 2025 - La Razón de México",
-      "store": "Tienda MX",
-      "banks": [
-        "banamex"
-      ],
-      "is_coupon": false,
-      "code": null,
-      "discount": "30% OFF",
-      "temperature": null,
-      "source": "Google News · Promos Banamex MX",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVRIV21NQWJoWTFVN1p6YWZDQ0o3QURDSnhXem4xNktZU2pRWDFLc2Y4RVFnRjhUcjZNNWFtYm1WLWUzT2h2ZVhFbVRBeVRKdkl6eE44dUZrZTF3cHNwTnpTQTVua1l2UTB2eTBzeTFuc3hRU3oySGxQZFF2aTI3amJlLWVpOGlULVlaY2t5YXZCRWdaRHgtdFZaWEZrdmZrZHRMT2tCNHJfdE1zLWtTb1hvVlhLYUYxaGhzclNyRdIB2gFBVV95cUxPMTJBOEZjYU85ajNnSWx5TGdJMG1LbGtjaTNKSnY4TjBvTm1WVGNzMDhaeTVCTjFNUWt6SmdaQVp6UEFnNmNfSEFDWUgyZUQxY001NEYyUnBUYjNILXMydkc4WlIyNks1MWRmakNfTnJXZWg1Mm91TUktV0RLazhlak9feEdNRDR6TmN2OS1rUjZzODA0Q3NZWjNERGJMUEtNYktmN0ltSmQ2VjRtSWZJT0hucU4yb2pQY01heVJkQ2hTTFhkRTk5cWxMcWM1MU5oenJNdUEtNE94dw?oc=5"
-    },
-    {
       "id": "bank-tienda-mx-banamex-tiene-hasta-15-de-bonificaci-n-en",
       "date": "2026-12-29",
       "pub_date": "Thu, 22 May 2025 07:00:00 GMT",
@@ -2974,6 +2958,22 @@
       "temperature": null,
       "source": "Google News · Promos Banamex MX",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVk0TmtmeDA4X2U4bExfMENsNlRCbHRMLVdaRUdzSzNWWGU5NVQyMUdCV2RaNTNNNVc0MVJzUzY4cEJVMVhHaTZadE9wUVlZdFYwbWotUDFsZFlUbnh3SHBhaTRwTjJFTWp1R3JDYnd6eWtPT2RhX1FFelA4YzBNNUR0VjAwcG5UdHY1LXFHLUcwTW0xb291U3pqZjh3aU5zU0HSAacBQVVfeXFMT3NVamVLM0xtalVnNW53NzhjeUg2aEhGMnB4a1RPUThyQUFIR1BMQlhwQ1REVWtPT29oMjlhcUVRLUpKckVyb2pRNjNTTFlaby1nblJzNUJTdVpVMUhtekFwSzNraE5wakwyQ09GUVJ2UEk0eWhTcndFMXZnRFZWa1E3aS1TMHVJVmNIWjhtVlEzZE9uVVAweWlha3pUczhTOUtkSmIydzg?oc=5"
+    },
+    {
+      "id": "bank-tienda-mx-banamex-ofrecer-bonificaci-n-hist-rica-de",
+      "date": "2026-12-29",
+      "pub_date": "Fri, 14 Nov 2025 08:00:00 GMT",
+      "title": "Banamex ofrecerá bonificación histórica de hasta 30% en El Buen Fin 2025 - Grupo en Concreto",
+      "store": "Tienda MX",
+      "banks": [
+        "banamex"
+      ],
+      "is_coupon": false,
+      "code": null,
+      "discount": "30% OFF",
+      "temperature": null,
+      "source": "Google News · Promos Banamex MX",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFJSYmZ2VVJieG5YSV9TcjY1SWYwUVZseTRVal9qNjF0U05wOVdLTVRzdXBrSmRjYU9IcnVGeDFMZjR3U2JJeHRMLTV4c3RKZm5laThIS1duMkw0QWJRNVhwVlozbGp1WUdoVzFhZTBnVVJNYkdfRl9VNnhsVkxxWFpGdmVOSVUzd2NDbGlVbVBLYVZUVXhqLWczMHd4aHk5VmhLeEZvVjc1bWExRUE?oc=5"
     }
   ],
   "banamex_promos": [
@@ -3413,12 +3413,12 @@
     },
     {
       "name": "Google News · Ofertas Pixel MX",
-      "deals_found": 48,
+      "deals_found": 46,
       "bank_items": 0
     },
     {
       "name": "Google News · Ofertas Galaxy S MX",
-      "deals_found": 14,
+      "deals_found": 16,
       "bank_items": 0
     },
     {
@@ -3429,7 +3429,7 @@
     {
       "name": "Google News · Promos Banamex MX",
       "deals_found": 0,
-      "bank_items": 29
+      "bank_items": 28
     },
     {
       "name": "Google News · Promos BBVA Bancomer MX",
