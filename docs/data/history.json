@@ -1,6 +1,24 @@
 [
   {
     "id": "galaxy-s25-at-t-samsung-galaxy-s25",
+    "date": "2027-01-01",
+    "model_id": "galaxy-s25",
+    "model_name": "Samsung Galaxy S25",
+    "title": "AT&T: Samsung Galaxy s25",
+    "store": "AT&amp;T",
+    "price_mxn": 10049,
+    "warranty_mx": "oficial",
+    "banamex_mention": false,
+    "bbva_mention": false,
+    "source": "Promodescuentos Celulares",
+    "url": "https://www.promodescuentos.com/ofertas/galaxy-s25-1221094?utm_source=rss&utm_medium=rss&utm_campaign=group-celulares&utm_content=galaxy-s25-1221094",
+    "lines": [
+      "jael"
+    ],
+    "compact": true
+  },
+  {
+    "id": "galaxy-s25-at-t-samsung-galaxy-s25",
     "date": "2026-12-31",
     "model_id": "galaxy-s25",
     "model_name": "Samsung Galaxy S25",
